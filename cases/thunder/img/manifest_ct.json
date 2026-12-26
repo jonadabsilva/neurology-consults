@@ -1,0 +1,549 @@
+[
+ {
+  "file": "img/ct4_ax_sella.webp",
+  "study": "ct4",
+  "series": "ct4",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   -22.6
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "horns",
+    "t": "Both frontal horns wider than on day 2",
+    "x": 684.7,
+    "y": 548.5,
+    "off_plane_mm": 26.5
+   },
+   {
+    "id": "third",
+    "t": "Third ventricle round",
+    "x": 700.0,
+    "y": 743.5,
+    "off_plane_mm": 15.7
+   },
+   {
+    "id": "temp",
+    "t": "Left temporal horn open",
+    "x": 993.4,
+    "y": 756.7,
+    "off_plane_mm": -0.3
+   },
+   {
+    "id": "coils",
+    "t": "Coils in the aneurysm",
+    "x": 633.1,
+    "y": 765.2,
+    "off_plane_mm": -4.9
+   }
+  ]
+ },
+ {
+  "file": "img/ct4_ax_amb.webp",
+  "study": "ct4",
+  "series": "ct4",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   -12.6
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "horns",
+    "t": "Both frontal horns wider than on day 2",
+    "x": 691.9,
+    "y": 562.7,
+    "off_plane_mm": 16.6
+   },
+   {
+    "id": "third",
+    "t": "Third ventricle round",
+    "x": 707.3,
+    "y": 757.7,
+    "off_plane_mm": 5.9
+   },
+   {
+    "id": "temp",
+    "t": "Left temporal horn open",
+    "x": 1000.6,
+    "y": 771.0,
+    "off_plane_mm": -10.1
+   },
+   {
+    "id": "coils",
+    "t": "Coils in the aneurysm",
+    "x": 640.3,
+    "y": 779.5,
+    "off_plane_mm": -14.7
+   }
+  ]
+ },
+ {
+  "file": "img/ct4_ax_mid.webp",
+  "study": "ct4",
+  "series": "ct4",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   -6.6
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "horns",
+    "t": "Both frontal horns wider than on day 2",
+    "x": 696.2,
+    "y": 571.3,
+    "off_plane_mm": 10.7
+   },
+   {
+    "id": "third",
+    "t": "Third ventricle round",
+    "x": 711.6,
+    "y": 766.2,
+    "off_plane_mm": 0.0
+   },
+   {
+    "id": "temp",
+    "t": "Left temporal horn open",
+    "x": 1004.9,
+    "y": 779.5,
+    "off_plane_mm": -16.0
+   },
+   {
+    "id": "coils",
+    "t": "Coils in the aneurysm",
+    "x": 644.7,
+    "y": 788.0,
+    "off_plane_mm": -20.6
+   }
+  ]
+ },
+ {
+  "file": "img/ct4_ax_bg.webp",
+  "study": "ct4",
+  "series": "ct4",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   3.4
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "horns",
+    "t": "Both frontal horns wider than on day 2",
+    "x": 703.5,
+    "y": 585.5,
+    "off_plane_mm": 0.9
+   },
+   {
+    "id": "third",
+    "t": "Third ventricle round",
+    "x": 718.8,
+    "y": 780.5,
+    "off_plane_mm": -9.8
+   },
+   {
+    "id": "temp",
+    "t": "Left temporal horn open",
+    "x": 1012.2,
+    "y": 793.8,
+    "off_plane_mm": -25.8
+   },
+   {
+    "id": "coils",
+    "t": "Coils in the aneurysm",
+    "x": 651.9,
+    "y": 802.3,
+    "off_plane_mm": -30.4
+   }
+  ]
+ },
+ {
+  "file": "img/ct4_ax_lv.webp",
+  "study": "ct4",
+  "series": "ct4",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   14.4
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "horns",
+    "t": "Both frontal horns wider than on day 2",
+    "x": 711.4,
+    "y": 601.2,
+    "off_plane_mm": -9.9
+   },
+   {
+    "id": "third",
+    "t": "Third ventricle round",
+    "x": 726.8,
+    "y": 796.2,
+    "off_plane_mm": -20.6
+   },
+   {
+    "id": "temp",
+    "t": "Left temporal horn open",
+    "x": 1020.1,
+    "y": 809.4,
+    "off_plane_mm": -36.6
+   },
+   {
+    "id": "coils",
+    "t": "Coils in the aneurysm",
+    "x": 659.9,
+    "y": 817.9,
+    "off_plane_mm": -41.2
+   }
+  ]
+ },
+ {
+  "file": "img/ct4_ax_cr.webp",
+  "study": "ct4",
+  "series": "ct4",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   26.4
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "horns",
+    "t": "Both frontal horns wider than on day 2",
+    "x": 720.1,
+    "y": 618.3,
+    "off_plane_mm": -21.6
+   },
+   {
+    "id": "third",
+    "t": "Third ventricle round",
+    "x": 735.4,
+    "y": 813.3,
+    "off_plane_mm": -32.4
+   },
+   {
+    "id": "temp",
+    "t": "Left temporal horn open",
+    "x": 1028.8,
+    "y": 826.5,
+    "off_plane_mm": -48.3
+   },
+   {
+    "id": "coils",
+    "t": "Coils in the aneurysm",
+    "x": 668.5,
+    "y": 835.0,
+    "off_plane_mm": -53.0
+   }
+  ]
+ },
+ {
+  "file": "img/ct4_zoom_cist.webp",
+  "study": "ct4",
+  "series": "ct4",
+  "plane": "ax",
+  "w": 1680,
+  "h": 1440,
+  "mm_per_px": 0.06666666666666667,
+  "center": [
+   0.0,
+   -6.0,
+   -17.6
+  ],
+  "window": [
+   40,
+   70
+  ],
+  "findings": [
+   {
+    "id": "horns",
+    "t": "Both frontal horns wider than on day 2",
+    "x": 786.7,
+    "y": 290.2,
+    "off_plane_mm": 23.5
+   },
+   {
+    "id": "third",
+    "t": "Third ventricle round",
+    "x": 814.3,
+    "y": 641.1,
+    "off_plane_mm": 12.8
+   },
+   {
+    "id": "temp",
+    "t": "Left temporal horn open",
+    "x": 1342.4,
+    "y": 665.0,
+    "off_plane_mm": -3.2
+   },
+   {
+    "id": "coils",
+    "t": "Coils in the aneurysm",
+    "x": 693.9,
+    "y": 680.3,
+    "off_plane_mm": -7.9
+   }
+  ]
+ },
+ {
+  "file": "img/ct4_zoom_amb.webp",
+  "study": "ct4",
+  "series": "ct4",
+  "plane": "ax",
+  "w": 1680,
+  "h": 1440,
+  "mm_per_px": 0.06666666666666667,
+  "center": [
+   0.0,
+   -14.0,
+   -11.1
+  ],
+  "window": [
+   40,
+   70
+  ],
+  "findings": [
+   {
+    "id": "horns",
+    "t": "Both frontal horns wider than on day 2",
+    "x": 775.1,
+    "y": 190.6,
+    "off_plane_mm": 15.7
+   },
+   {
+    "id": "third",
+    "t": "Third ventricle round",
+    "x": 802.7,
+    "y": 541.5,
+    "off_plane_mm": 4.9
+   },
+   {
+    "id": "temp",
+    "t": "Left temporal horn open",
+    "x": 1330.8,
+    "y": 565.4,
+    "off_plane_mm": -11.1
+   },
+   {
+    "id": "coils",
+    "t": "Coils in the aneurysm",
+    "x": 682.3,
+    "y": 580.7,
+    "off_plane_mm": -15.7
+   }
+  ]
+ },
+ {
+  "file": "img/ct4_zoom_horns.webp",
+  "study": "ct4",
+  "series": "ct4",
+  "plane": "ax",
+  "w": 1680,
+  "h": 1440,
+  "mm_per_px": 0.06666666666666667,
+  "center": [
+   0.0,
+   6.0,
+   8.7
+  ],
+  "window": [
+   40,
+   70
+  ],
+  "findings": [
+   {
+    "id": "horns",
+    "t": "Both frontal horns wider than on day 2",
+    "x": 851.0,
+    "y": 531.8,
+    "off_plane_mm": -0.0
+   },
+   {
+    "id": "third",
+    "t": "Third ventricle round",
+    "x": 878.6,
+    "y": 882.8,
+    "off_plane_mm": -10.8
+   },
+   {
+    "id": "temp",
+    "t": "Left temporal horn open",
+    "x": 1406.6,
+    "y": 906.7,
+    "off_plane_mm": -26.8
+   },
+   {
+    "id": "coils",
+    "t": "Coils in the aneurysm",
+    "x": 758.1,
+    "y": 921.9,
+    "off_plane_mm": -31.4
+   }
+  ]
+ },
+ {
+  "file": "img/ct4_zoom_temp.webp",
+  "study": "ct4",
+  "series": "ct4",
+  "plane": "ax",
+  "w": 1680,
+  "h": 1440,
+  "mm_per_px": 0.06666666666666667,
+  "center": [
+   -6.0,
+   -10.0,
+   -20.2
+  ],
+  "window": [
+   40,
+   70
+  ],
+  "findings": [
+   {
+    "id": "horns",
+    "t": "Both frontal horns wider than on day 2",
+    "x": 684.9,
+    "y": 241.6,
+    "off_plane_mm": 25.0
+   },
+   {
+    "id": "third",
+    "t": "Third ventricle round",
+    "x": 712.5,
+    "y": 592.6,
+    "off_plane_mm": 14.2
+   },
+   {
+    "id": "temp",
+    "t": "Left temporal horn open",
+    "x": 1240.6,
+    "y": 616.5,
+    "off_plane_mm": -1.7
+   },
+   {
+    "id": "coils",
+    "t": "Coils in the aneurysm",
+    "x": 592.1,
+    "y": 631.7,
+    "off_plane_mm": -6.4
+   }
+  ]
+ },
+ {
+  "file": "img/ct4_cor_horns.webp",
+  "study": "ct4",
+  "series": "ct4",
+  "plane": "cor",
+  "w": 1720,
+  "h": 1500,
+  "mm_per_px": 0.1,
+  "center": [
+   0.0,
+   9.0,
+   14.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "horns",
+    "t": "Both frontal horns wider than on day 2",
+    "x": 876.8,
+    "y": 796.7,
+    "off_plane_mm": -8.7
+   },
+   {
+    "id": "third",
+    "t": "Third ventricle round",
+    "x": 895.2,
+    "y": 904.1,
+    "off_plane_mm": 14.7
+   },
+   {
+    "id": "temp",
+    "t": "Left temporal horn open",
+    "x": 1247.2,
+    "y": 1063.8,
+    "off_plane_mm": 16.3
+   },
+   {
+    "id": "coils",
+    "t": "Coils in the aneurysm",
+    "x": 814.9,
+    "y": 1110.5,
+    "off_plane_mm": 17.3
+   }
+  ]
+ },
+ {
+  "file": "img/ct_zoom_temp.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1680,
+  "h": 1440,
+  "mm_per_px": 0.06666666666666667,
+  "center": [
+   -6.0,
+   -10.0,
+   -20.2
+  ],
+  "window": [
+   40,
+   70
+  ],
+  "findings": []
+ }
+]
