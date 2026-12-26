@@ -1,0 +1,1171 @@
+{
+ "case": "hsv",
+ "part": "mr",
+ "frame": "all files with the same plane, centre and size are co-registered pixel by pixel",
+ "panels": [
+  {
+   "file": "img/mri_temp_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -14.0,
+    -22.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    700.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Medial temporal lobe, left",
+     "px": [
+      982.9,
+      685.7
+     ],
+     "w": [
+      -22.4,
+      -0.0,
+      -22.4
+     ]
+    }
+   ],
+   "note": "level of the temporal lobes"
+  },
+  {
+   "file": "img/mri_ins_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -14.0,
+    -4.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    700.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Insula, left",
+     "px": [
+      1093.9,
+      718.4
+     ],
+     "w": [
+      -36.0,
+      -4.0,
+      -4.0
+     ]
+    },
+    {
+     "t": "Orbitofrontal cortex, left",
+     "px": [
+      995.9,
+      483.3
+     ],
+     "w": [
+      -24.0,
+      24.8,
+      -8.0
+     ]
+    },
+    {
+     "t": "Putamen, left (spared)",
+     "px": [
+      1012.2,
+      653.1
+     ],
+     "w": [
+      -26,
+      4,
+      -2
+     ]
+    }
+   ],
+   "note": "level of the insula and the basal ganglia"
+  },
+  {
+   "file": "img/mri_cor_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -9.0,
+    0.0
+   ],
+   "size_px": [
+    1723,
+    1600
+   ],
+   "mm_per_px": 0.0975,
+   "window": [
+    0.0,
+    700.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hippocampus and amygdala, left",
+     "px": [
+      1099.5,
+      1005.1
+     ],
+     "w": [
+      -23.2,
+      -9.6,
+      -20.0
+     ]
+    },
+    {
+     "t": "Insula, left",
+     "px": [
+      1214.4,
+      816.4
+     ],
+     "w": [
+      -34.4,
+      -8.8,
+      -1.6
+     ]
+    },
+    {
+     "t": "Hippocampus, right (faint)",
+     "px": [
+      656.4,
+      1013.3
+     ],
+     "w": [
+      20.0,
+      -8.8,
+      -20.8
+     ]
+    }
+   ],
+   "note": "coronal through the hippocampal heads"
+  },
+  {
+   "file": "img/mri_temp_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -14.0,
+    -22.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Medial temporal lobe, left",
+     "px": [
+      982.9,
+      685.7
+     ],
+     "w": [
+      -22.4,
+      -0.0,
+      -22.4
+     ]
+    }
+   ],
+   "note": "level of the temporal lobes"
+  },
+  {
+   "file": "img/mri_ins_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -14.0,
+    -4.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Insula, left",
+     "px": [
+      1093.9,
+      718.4
+     ],
+     "w": [
+      -36.0,
+      -4.0,
+      -4.0
+     ]
+    },
+    {
+     "t": "Orbitofrontal cortex, left",
+     "px": [
+      995.9,
+      483.3
+     ],
+     "w": [
+      -24.0,
+      24.8,
+      -8.0
+     ]
+    },
+    {
+     "t": "Putamen, left (spared)",
+     "px": [
+      1012.2,
+      653.1
+     ],
+     "w": [
+      -26,
+      4,
+      -2
+     ]
+    }
+   ],
+   "note": "level of the insula and the basal ganglia"
+  },
+  {
+   "file": "img/mri_cor_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -9.0,
+    0.0
+   ],
+   "size_px": [
+    1723,
+    1600
+   ],
+   "mm_per_px": 0.0975,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hippocampus and amygdala, left",
+     "px": [
+      1099.5,
+      1005.1
+     ],
+     "w": [
+      -23.2,
+      -9.6,
+      -20.0
+     ]
+    },
+    {
+     "t": "Insula, left",
+     "px": [
+      1214.4,
+      816.4
+     ],
+     "w": [
+      -34.4,
+      -8.8,
+      -1.6
+     ]
+    },
+    {
+     "t": "Hippocampus, right (faint)",
+     "px": [
+      656.4,
+      1013.3
+     ],
+     "w": [
+      20.0,
+      -8.8,
+      -20.8
+     ]
+    }
+   ],
+   "note": "coronal through the hippocampal heads"
+  },
+  {
+   "file": "img/mri_temp_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -14.0,
+    -22.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Medial temporal lobe, left",
+     "px": [
+      982.9,
+      685.7
+     ],
+     "w": [
+      -22.4,
+      -0.0,
+      -22.4
+     ]
+    }
+   ],
+   "note": "level of the temporal lobes"
+  },
+  {
+   "file": "img/mri_ins_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -14.0,
+    -4.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Insula, left",
+     "px": [
+      1093.9,
+      718.4
+     ],
+     "w": [
+      -36.0,
+      -4.0,
+      -4.0
+     ]
+    },
+    {
+     "t": "Orbitofrontal cortex, left",
+     "px": [
+      995.9,
+      483.3
+     ],
+     "w": [
+      -24.0,
+      24.8,
+      -8.0
+     ]
+    },
+    {
+     "t": "Putamen, left (spared)",
+     "px": [
+      1012.2,
+      653.1
+     ],
+     "w": [
+      -26,
+      4,
+      -2
+     ]
+    }
+   ],
+   "note": "level of the insula and the basal ganglia"
+  },
+  {
+   "file": "img/mri_cor_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -9.0,
+    0.0
+   ],
+   "size_px": [
+    1723,
+    1600
+   ],
+   "mm_per_px": 0.0975,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hippocampus and amygdala, left",
+     "px": [
+      1099.5,
+      1005.1
+     ],
+     "w": [
+      -23.2,
+      -9.6,
+      -20.0
+     ]
+    },
+    {
+     "t": "Insula, left",
+     "px": [
+      1214.4,
+      816.4
+     ],
+     "w": [
+      -34.4,
+      -8.8,
+      -1.6
+     ]
+    },
+    {
+     "t": "Hippocampus, right (faint)",
+     "px": [
+      656.4,
+      1013.3
+     ],
+     "w": [
+      20.0,
+      -8.8,
+      -20.8
+     ]
+    }
+   ],
+   "note": "coronal through the hippocampal heads"
+  },
+  {
+   "file": "img/mri_temp_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -14.0,
+    -22.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Medial temporal lobe, left",
+     "px": [
+      982.9,
+      685.7
+     ],
+     "w": [
+      -22.4,
+      -0.0,
+      -22.4
+     ]
+    }
+   ],
+   "note": "level of the temporal lobes"
+  },
+  {
+   "file": "img/mri_ins_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -14.0,
+    -4.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Insula, left",
+     "px": [
+      1093.9,
+      718.4
+     ],
+     "w": [
+      -36.0,
+      -4.0,
+      -4.0
+     ]
+    },
+    {
+     "t": "Orbitofrontal cortex, left",
+     "px": [
+      995.9,
+      483.3
+     ],
+     "w": [
+      -24.0,
+      24.8,
+      -8.0
+     ]
+    },
+    {
+     "t": "Putamen, left (spared)",
+     "px": [
+      1012.2,
+      653.1
+     ],
+     "w": [
+      -26,
+      4,
+      -2
+     ]
+    }
+   ],
+   "note": "level of the insula and the basal ganglia"
+  },
+  {
+   "file": "img/mri_cor_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -9.0,
+    0.0
+   ],
+   "size_px": [
+    1723,
+    1600
+   ],
+   "mm_per_px": 0.0975,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hippocampus and amygdala, left",
+     "px": [
+      1099.5,
+      1005.1
+     ],
+     "w": [
+      -23.2,
+      -9.6,
+      -20.0
+     ]
+    },
+    {
+     "t": "Insula, left",
+     "px": [
+      1214.4,
+      816.4
+     ],
+     "w": [
+      -34.4,
+      -8.8,
+      -1.6
+     ]
+    },
+    {
+     "t": "Hippocampus, right (faint)",
+     "px": [
+      656.4,
+      1013.3
+     ],
+     "w": [
+      20.0,
+      -8.8,
+      -20.8
+     ]
+    }
+   ],
+   "note": "coronal through the hippocampal heads"
+  },
+  {
+   "file": "img/mri_temp_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -14.0,
+    -22.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Medial temporal lobe, left",
+     "px": [
+      982.9,
+      685.7
+     ],
+     "w": [
+      -22.4,
+      -0.0,
+      -22.4
+     ]
+    }
+   ],
+   "note": "level of the temporal lobes"
+  },
+  {
+   "file": "img/mri_ins_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -14.0,
+    -4.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Insula, left",
+     "px": [
+      1093.9,
+      718.4
+     ],
+     "w": [
+      -36.0,
+      -4.0,
+      -4.0
+     ]
+    },
+    {
+     "t": "Orbitofrontal cortex, left",
+     "px": [
+      995.9,
+      483.3
+     ],
+     "w": [
+      -24.0,
+      24.8,
+      -8.0
+     ]
+    },
+    {
+     "t": "Putamen, left (spared)",
+     "px": [
+      1012.2,
+      653.1
+     ],
+     "w": [
+      -26,
+      4,
+      -2
+     ]
+    }
+   ],
+   "note": "level of the insula and the basal ganglia"
+  },
+  {
+   "file": "img/mri_cor_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -9.0,
+    0.0
+   ],
+   "size_px": [
+    1723,
+    1600
+   ],
+   "mm_per_px": 0.0975,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hippocampus and amygdala, left",
+     "px": [
+      1099.5,
+      1005.1
+     ],
+     "w": [
+      -23.2,
+      -9.6,
+      -20.0
+     ]
+    },
+    {
+     "t": "Insula, left",
+     "px": [
+      1214.4,
+      816.4
+     ],
+     "w": [
+      -34.4,
+      -8.8,
+      -1.6
+     ]
+    },
+    {
+     "t": "Hippocampus, right (faint)",
+     "px": [
+      656.4,
+      1013.3
+     ],
+     "w": [
+      20.0,
+      -8.8,
+      -20.8
+     ]
+    }
+   ],
+   "note": "coronal through the hippocampal heads"
+  },
+  {
+   "file": "img/mri_temp_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -14.0,
+    -22.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Medial temporal lobe, left",
+     "px": [
+      982.9,
+      685.7
+     ],
+     "w": [
+      -22.4,
+      -0.0,
+      -22.4
+     ]
+    }
+   ],
+   "note": "level of the temporal lobes"
+  },
+  {
+   "file": "img/mri_ins_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -14.0,
+    -4.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Insula, left",
+     "px": [
+      1093.9,
+      718.4
+     ],
+     "w": [
+      -36.0,
+      -4.0,
+      -4.0
+     ]
+    },
+    {
+     "t": "Orbitofrontal cortex, left",
+     "px": [
+      995.9,
+      483.3
+     ],
+     "w": [
+      -24.0,
+      24.8,
+      -8.0
+     ]
+    },
+    {
+     "t": "Putamen, left (spared)",
+     "px": [
+      1012.2,
+      653.1
+     ],
+     "w": [
+      -26,
+      4,
+      -2
+     ]
+    }
+   ],
+   "note": "level of the insula and the basal ganglia"
+  },
+  {
+   "file": "img/mri_cor_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -9.0,
+    0.0
+   ],
+   "size_px": [
+    1723,
+    1600
+   ],
+   "mm_per_px": 0.0975,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hippocampus and amygdala, left",
+     "px": [
+      1099.5,
+      1005.1
+     ],
+     "w": [
+      -23.2,
+      -9.6,
+      -20.0
+     ]
+    },
+    {
+     "t": "Insula, left",
+     "px": [
+      1214.4,
+      816.4
+     ],
+     "w": [
+      -34.4,
+      -8.8,
+      -1.6
+     ]
+    },
+    {
+     "t": "Hippocampus, right (faint)",
+     "px": [
+      656.4,
+      1013.3
+     ],
+     "w": [
+      20.0,
+      -8.8,
+      -20.8
+     ]
+    }
+   ],
+   "note": "coronal through the hippocampal heads"
+  },
+  {
+   "file": "img/mri_temp_t1post.webp",
+   "study": "mri",
+   "series": "T1post",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -14.0,
+    -22.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Medial temporal lobe, left",
+     "px": [
+      982.9,
+      685.7
+     ],
+     "w": [
+      -22.4,
+      -0.0,
+      -22.4
+     ]
+    }
+   ],
+   "note": "level of the temporal lobes"
+  },
+  {
+   "file": "img/mri_ins_t1post.webp",
+   "study": "mri",
+   "series": "T1post",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -14.0,
+    -4.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Insula, left",
+     "px": [
+      1093.9,
+      718.4
+     ],
+     "w": [
+      -36.0,
+      -4.0,
+      -4.0
+     ]
+    },
+    {
+     "t": "Orbitofrontal cortex, left",
+     "px": [
+      995.9,
+      483.3
+     ],
+     "w": [
+      -24.0,
+      24.8,
+      -8.0
+     ]
+    },
+    {
+     "t": "Putamen, left (spared)",
+     "px": [
+      1012.2,
+      653.1
+     ],
+     "w": [
+      -26,
+      4,
+      -2
+     ]
+    }
+   ],
+   "note": "level of the insula and the basal ganglia"
+  },
+  {
+   "file": "img/mri_cor_t1post.webp",
+   "study": "mri",
+   "series": "T1post",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -9.0,
+    0.0
+   ],
+   "size_px": [
+    1723,
+    1600
+   ],
+   "mm_per_px": 0.0975,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hippocampus and amygdala, left",
+     "px": [
+      1099.5,
+      1005.1
+     ],
+     "w": [
+      -23.2,
+      -9.6,
+      -20.0
+     ]
+    },
+    {
+     "t": "Insula, left",
+     "px": [
+      1214.4,
+      816.4
+     ],
+     "w": [
+      -34.4,
+      -8.8,
+      -1.6
+     ]
+    },
+    {
+     "t": "Hippocampus, right (faint)",
+     "px": [
+      656.4,
+      1013.3
+     ],
+     "w": [
+      20.0,
+      -8.8,
+      -20.8
+     ]
+    }
+   ],
+   "note": "coronal through the hippocampal heads"
+  },
+  {
+   "file": "img/mri_microbleed1_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "ax",
+   "center_mm": [
+    -31.2,
+    -11.2,
+    -22.4
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.0375,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Microbleed",
+     "px": [
+      800.0,
+      800.0
+     ],
+     "w": [
+      -31.2,
+      -11.2,
+      -22.4
+     ]
+    }
+   ],
+   "note": "zoom on a small bleed"
+  },
+  {
+   "file": "img/mri_microbleed2_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "ax",
+   "center_mm": [
+    -40.8,
+    6.4,
+    -29.6
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.0375,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Microbleed",
+     "px": [
+      800.0,
+      800.0
+     ],
+     "w": [
+      -40.8,
+      6.4,
+      -29.6
+     ]
+    }
+   ],
+   "note": "zoom on a small bleed"
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+[
+ {
+  "file": "img/ct_ax_base.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 688,
+  "h": 832,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -14.0,
+   -32.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": []
+ },
+ {
+  "file": "img/ct_ax_temp.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 688,
+  "h": 832,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -14.0,
+   -23.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": []
+ },
+ {
+  "file": "img/ct_ax_mid.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 688,
+  "h": 832,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -14.0,
+   -14.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": []
+ },
+ {
+  "file": "img/ct_ax_bg.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 688,
+  "h": 832,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -14.0,
+   2.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": []
+ },
+ {
+  "file": "img/ct_ax_lv.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 688,
+  "h": 832,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -14.0,
+   18.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": []
+ },
+ {
+  "file": "img/ct_ax_top.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 688,
+  "h": 832,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -14.0,
+   46.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": []
+ },
+ {
+  "file": "img/ct_temp.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 688,
+  "h": 832,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -14.0,
+   -23.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "temp",
+    "t": "Low density, left anteromedial temporal lobe",
+    "x": 451.5,
+    "y": 367.5,
+    "off_plane_mm": 0.0
+   }
+  ]
+ },
+ {
+  "file": "img/ct_temp_narrow.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 688,
+  "h": 832,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -14.0,
+   -23.0
+  ],
+  "window": [
+   35,
+   35
+  ],
+  "findings": [
+   {
+    "id": "temp",
+    "t": "Low density, left anteromedial temporal lobe",
+    "x": 451.5,
+    "y": 367.5,
+    "off_plane_mm": 0.0
+   },
+   {
+    "id": "sulc",
+    "t": "Left temporal sulci effaced",
+    "x": 519.5,
+    "y": 351.5,
+    "off_plane_mm": -1.0
+   }
+  ]
+ },
+ {
+  "file": "img/ct_ins_narrow.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 688,
+  "h": 832,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -14.0,
+   -8.0
+  ],
+  "window": [
+   35,
+   35
+  ],
+  "findings": [
+   {
+    "id": "ins",
+    "t": "Left anterior insula low",
+    "x": 487.5,
+    "y": 339.5,
+    "off_plane_mm": 0.0
+   }
+  ]
+ },
+ {
+  "file": "img/ct_cor_narrow.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "cor",
+  "w": 688,
+  "h": 680,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -1.0,
+   2.0
+  ],
+  "window": [
+   35,
+   35
+  ],
+  "findings": [
+   {
+    "id": "temp",
+    "t": "Low density, left anteromedial temporal lobe",
+    "x": 451.5,
+    "y": 439.5,
+    "off_plane_mm": 1.0
+   },
+   {
+    "id": "ins",
+    "t": "Left anterior insula low",
+    "x": 487.5,
+    "y": 379.5,
+    "off_plane_mm": -6.0
+   }
+  ]
+ }
+]
