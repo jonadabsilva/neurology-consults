@@ -1,0 +1,773 @@
+{
+ "s_dat_normal_zm6": {
+  "file": "img/s_dat_normal_zm6.webp",
+  "series": "dat_normal",
+  "plane": "ax",
+  "at": -6.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   2.0,
+   4.0
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": "value = uptake divided by the occipital cortex; SBR {\"L_caudate\": 2.92, \"R_caudate\": 2.88, \"L_putamen\": 2.58, \"R_putamen\": 2.71}"
+ },
+ "s_dat_normal_z0": {
+  "file": "img/s_dat_normal_z0.webp",
+  "series": "dat_normal",
+  "plane": "ax",
+  "at": 0.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   2.0,
+   4.0
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {
+   "L_put": [
+    [
+     985.5,
+     756.0
+    ]
+   ],
+   "R_put": [
+    [
+     499.5,
+     756.0
+    ]
+   ],
+   "L_caud": [
+    [
+     855.0,
+     621.0
+    ]
+   ],
+   "R_caud": [
+    [
+     621.0,
+     621.0
+    ]
+   ]
+  },
+  "note": "value = uptake divided by the occipital cortex; SBR {\"L_caudate\": 2.92, \"R_caudate\": 2.88, \"L_putamen\": 2.58, \"R_putamen\": 2.71}"
+ },
+ "s_dat_normal_z5": {
+  "file": "img/s_dat_normal_z5.webp",
+  "series": "dat_normal",
+  "plane": "ax",
+  "at": 5.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   2.0,
+   4.0
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {
+   "L_put": [
+    [
+     985.5,
+     756.0
+    ]
+   ],
+   "R_put": [
+    [
+     499.5,
+     756.0
+    ]
+   ],
+   "L_caud": [
+    [
+     855.0,
+     621.0
+    ]
+   ],
+   "R_caud": [
+    [
+     621.0,
+     621.0
+    ]
+   ]
+  },
+  "note": "value = uptake divided by the occipital cortex; SBR {\"L_caudate\": 2.92, \"R_caudate\": 2.88, \"L_putamen\": 2.58, \"R_putamen\": 2.71}"
+ },
+ "s_dat_normal_z10": {
+  "file": "img/s_dat_normal_z10.webp",
+  "series": "dat_normal",
+  "plane": "ax",
+  "at": 10.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   2.0,
+   4.0
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": "value = uptake divided by the occipital cortex; SBR {\"L_caudate\": 2.92, \"R_caudate\": 2.88, \"L_putamen\": 2.58, \"R_putamen\": 2.71}"
+ },
+ "s_dat_pd_zm6": {
+  "file": "img/s_dat_pd_zm6.webp",
+  "series": "dat_pd",
+  "plane": "ax",
+  "at": -6.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   2.0,
+   4.0
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": "value = uptake divided by the occipital cortex; SBR {\"L_caudate\": 1.98, \"R_caudate\": 2.24, \"L_putamen\": 0.93, \"R_putamen\": 1.42}"
+ },
+ "s_dat_pd_z0": {
+  "file": "img/s_dat_pd_z0.webp",
+  "series": "dat_pd",
+  "plane": "ax",
+  "at": 0.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   2.0,
+   4.0
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {
+   "L_put": [
+    [
+     985.5,
+     756.0
+    ]
+   ],
+   "R_put": [
+    [
+     499.5,
+     756.0
+    ]
+   ],
+   "L_caud": [
+    [
+     855.0,
+     621.0
+    ]
+   ],
+   "R_caud": [
+    [
+     621.0,
+     621.0
+    ]
+   ]
+  },
+  "note": "value = uptake divided by the occipital cortex; SBR {\"L_caudate\": 1.98, \"R_caudate\": 2.24, \"L_putamen\": 0.93, \"R_putamen\": 1.42}"
+ },
+ "s_dat_pd_z5": {
+  "file": "img/s_dat_pd_z5.webp",
+  "series": "dat_pd",
+  "plane": "ax",
+  "at": 5.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   2.0,
+   4.0
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {
+   "L_put": [
+    [
+     985.5,
+     756.0
+    ]
+   ],
+   "R_put": [
+    [
+     499.5,
+     756.0
+    ]
+   ],
+   "L_caud": [
+    [
+     855.0,
+     621.0
+    ]
+   ],
+   "R_caud": [
+    [
+     621.0,
+     621.0
+    ]
+   ]
+  },
+  "note": "value = uptake divided by the occipital cortex; SBR {\"L_caudate\": 1.98, \"R_caudate\": 2.24, \"L_putamen\": 0.93, \"R_putamen\": 1.42}"
+ },
+ "s_dat_pd_z10": {
+  "file": "img/s_dat_pd_z10.webp",
+  "series": "dat_pd",
+  "plane": "ax",
+  "at": 10.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   2.0,
+   4.0
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": "value = uptake divided by the occipital cortex; SBR {\"L_caudate\": 1.98, \"R_caudate\": 2.24, \"L_putamen\": 0.93, \"R_putamen\": 1.42}"
+ },
+ "s_dat_psp_zm6": {
+  "file": "img/s_dat_psp_zm6.webp",
+  "series": "dat",
+  "plane": "ax",
+  "at": -6.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   2.0,
+   4.0
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": "value = uptake divided by the occipital cortex; SBR {\"L_caudate\": 1.31, \"R_caudate\": 1.45, \"L_putamen\": 0.91, \"R_putamen\": 0.99}"
+ },
+ "s_dat_psp_z0": {
+  "file": "img/s_dat_psp_z0.webp",
+  "series": "dat",
+  "plane": "ax",
+  "at": 0.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   2.0,
+   4.0
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {
+   "L_put": [
+    [
+     985.5,
+     756.0
+    ]
+   ],
+   "R_put": [
+    [
+     499.5,
+     756.0
+    ]
+   ],
+   "L_caud": [
+    [
+     855.0,
+     621.0
+    ]
+   ],
+   "R_caud": [
+    [
+     621.0,
+     621.0
+    ]
+   ]
+  },
+  "note": "value = uptake divided by the occipital cortex; SBR {\"L_caudate\": 1.31, \"R_caudate\": 1.45, \"L_putamen\": 0.91, \"R_putamen\": 0.99}"
+ },
+ "s_dat_psp_z5": {
+  "file": "img/s_dat_psp_z5.webp",
+  "series": "dat",
+  "plane": "ax",
+  "at": 5.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   2.0,
+   4.0
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {
+   "L_put": [
+    [
+     985.5,
+     756.0
+    ]
+   ],
+   "R_put": [
+    [
+     499.5,
+     756.0
+    ]
+   ],
+   "L_caud": [
+    [
+     855.0,
+     621.0
+    ]
+   ],
+   "R_caud": [
+    [
+     621.0,
+     621.0
+    ]
+   ]
+  },
+  "note": "value = uptake divided by the occipital cortex; SBR {\"L_caudate\": 1.31, \"R_caudate\": 1.45, \"L_putamen\": 0.91, \"R_putamen\": 0.99}"
+ },
+ "s_dat_psp_z10": {
+  "file": "img/s_dat_psp_z10.webp",
+  "series": "dat",
+  "plane": "ax",
+  "at": 10.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   2.0,
+   4.0
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": "value = uptake divided by the occipital cortex; SBR {\"L_caudate\": 1.31, \"R_caudate\": 1.45, \"L_putamen\": 0.91, \"R_putamen\": 0.99}"
+ },
+ "s_pet_normal_zm14": {
+  "file": "img/s_pet_normal_zm14.webp",
+  "series": "pet_normal",
+  "plane": "ax",
+  "at": -14.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_normal_z4": {
+  "file": "img/s_pet_normal_z4.webp",
+  "series": "pet_normal",
+  "plane": "ax",
+  "at": 4.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_normal_z22": {
+  "file": "img/s_pet_normal_z22.webp",
+  "series": "pet_normal",
+  "plane": "ax",
+  "at": 22.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_normal_z44": {
+  "file": "img/s_pet_normal_z44.webp",
+  "series": "pet_normal",
+  "plane": "ax",
+  "at": 44.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_normal_sag": {
+  "file": "img/s_pet_normal_sag.webp",
+  "series": "pet_normal",
+  "plane": "sag",
+  "at": -3.0,
+  "size": [
+   2134,
+   1584
+  ],
+  "mm_per_px": 0.0909,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -112.0,
+   82.0,
+   -62.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_patient_zm14": {
+  "file": "img/s_pet_patient_zm14.webp",
+  "series": "pet",
+  "plane": "ax",
+  "at": -14.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_patient_z4": {
+  "file": "img/s_pet_patient_z4.webp",
+  "series": "pet",
+  "plane": "ax",
+  "at": 4.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_patient_z22": {
+  "file": "img/s_pet_patient_z22.webp",
+  "series": "pet",
+  "plane": "ax",
+  "at": 22.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_patient_z44": {
+  "file": "img/s_pet_patient_z44.webp",
+  "series": "pet",
+  "plane": "ax",
+  "at": 44.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_patient_sag": {
+  "file": "img/s_pet_patient_sag.webp",
+  "series": "pet",
+  "plane": "sag",
+  "at": -3.0,
+  "size": [
+   2134,
+   1584
+  ],
+  "mm_per_px": 0.0909,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -112.0,
+   82.0,
+   -62.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_z_zm14": {
+  "file": "img/s_pet_z_zm14.webp",
+  "series": "pet_z",
+  "plane": "ax",
+  "at": -14.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   3,
+   6
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_z_z4": {
+  "file": "img/s_pet_z_z4.webp",
+  "series": "pet_z",
+  "plane": "ax",
+  "at": 4.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   3,
+   6
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_z_z22": {
+  "file": "img/s_pet_z_z22.webp",
+  "series": "pet_z",
+  "plane": "ax",
+  "at": 22.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   3,
+   6
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_z_z44": {
+  "file": "img/s_pet_z_z44.webp",
+  "series": "pet_z",
+  "plane": "ax",
+  "at": 44.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   3,
+   6
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_z_sag": {
+  "file": "img/s_pet_z_sag.webp",
+  "series": "pet_z",
+  "plane": "sag",
+  "at": -3.0,
+  "size": [
+   2134,
+   1584
+  ],
+  "mm_per_px": 0.0909,
+  "window": [
+   3,
+   6
+  ],
+  "box": [
+   82.0,
+   -112.0,
+   82.0,
+   -62.0
+  ],
+  "marks": {},
+  "note": ""
+ }
+}
