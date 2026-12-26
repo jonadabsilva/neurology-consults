@@ -1,0 +1,559 @@
+{
+ "case": "mg",
+ "part": "mr",
+ "frame": "all files with the same plane, centre and size are co-registered pixel by pixel",
+ "panels": [
+  {
+   "file": "img/mri_pons_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -24.0,
+    -30.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "level of the pons"
+  },
+  {
+   "file": "img/mri_bg_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    4.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "level of the basal ganglia"
+  },
+  {
+   "file": "img/mri_cr_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    26.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "corona radiata"
+  },
+  {
+   "file": "img/mri_sag_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "sag",
+   "center_mm": [
+    0.0,
+    -18.0,
+    -8.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "anterior",
+   "findings": [],
+   "note": "midsagittal"
+  },
+  {
+   "file": "img/mri_pons_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -24.0,
+    -30.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "level of the pons"
+  },
+  {
+   "file": "img/mri_bg_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    4.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "level of the basal ganglia"
+  },
+  {
+   "file": "img/mri_cr_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    26.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "corona radiata"
+  },
+  {
+   "file": "img/mri_sag_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "sag",
+   "center_mm": [
+    0.0,
+    -18.0,
+    -8.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "anterior",
+   "findings": [],
+   "note": "midsagittal"
+  },
+  {
+   "file": "img/mri_pons_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -24.0,
+    -30.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "level of the pons"
+  },
+  {
+   "file": "img/mri_bg_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    4.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "level of the basal ganglia"
+  },
+  {
+   "file": "img/mri_cr_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    26.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "corona radiata"
+  },
+  {
+   "file": "img/mri_sag_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "sag",
+   "center_mm": [
+    0.0,
+    -18.0,
+    -8.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "anterior",
+   "findings": [],
+   "note": "midsagittal"
+  },
+  {
+   "file": "img/mri_pons_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -24.0,
+    -30.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "level of the pons"
+  },
+  {
+   "file": "img/mri_bg_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    4.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "level of the basal ganglia"
+  },
+  {
+   "file": "img/mri_cr_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    26.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "corona radiata"
+  },
+  {
+   "file": "img/mri_sag_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "sag",
+   "center_mm": [
+    0.0,
+    -18.0,
+    -8.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "anterior",
+   "findings": [],
+   "note": "midsagittal"
+  },
+  {
+   "file": "img/mri_pons_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -24.0,
+    -30.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "level of the pons"
+  },
+  {
+   "file": "img/mri_bg_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    4.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "level of the basal ganglia"
+  },
+  {
+   "file": "img/mri_cr_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    26.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "corona radiata"
+  },
+  {
+   "file": "img/mri_sag_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "sag",
+   "center_mm": [
+    0.0,
+    -18.0,
+    -8.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "anterior",
+   "findings": [],
+   "note": "midsagittal"
+  },
+  {
+   "file": "img/mri_pons_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -24.0,
+    -30.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "level of the pons"
+  },
+  {
+   "file": "img/mri_bg_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    4.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "level of the basal ganglia"
+  },
+  {
+   "file": "img/mri_cr_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    26.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "corona radiata"
+  },
+  {
+   "file": "img/mri_sag_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "sag",
+   "center_mm": [
+    0.0,
+    -18.0,
+    -8.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "anterior",
+   "findings": [],
+   "note": "midsagittal"
+  }
+ ]
+}

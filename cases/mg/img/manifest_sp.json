@@ -1,0 +1,212 @@
+{
+ "s_chest_ax": {
+  "file": "img/s_chest_ax.webp",
+  "series": "chest_ct",
+  "plane": "ax",
+  "at": 24.5,
+  "size": [
+   2858,
+   2067
+  ],
+  "mm_per_px": 0.1316,
+  "window": [
+   50,
+   350
+  ],
+  "box": [
+   186.0,
+   -190.0,
+   168.0,
+   -104.0
+  ],
+  "marks": {
+   "mass": [
+    [
+     1558.2,
+     775.1
+    ]
+   ],
+   "diameter": [
+    [
+     1664.0,
+     839.2
+    ],
+    [
+     1457.4,
+     728.7
+    ]
+   ]
+  },
+  "note": ""
+ },
+ "s_chest_ax_lung": {
+  "file": "img/s_chest_ax_lung.webp",
+  "series": "chest_ct",
+  "plane": "ax",
+  "at": 24.5,
+  "size": [
+   2858,
+   2067
+  ],
+  "mm_per_px": 0.1316,
+  "window": [
+   -600,
+   1500
+  ],
+  "box": [
+   186.0,
+   -190.0,
+   168.0,
+   -104.0
+  ],
+  "marks": {
+   "mass": [
+    [
+     1558.2,
+     775.1
+    ]
+   ],
+   "diameter": [
+    [
+     1664.0,
+     839.2
+    ],
+    [
+     1457.4,
+     728.7
+    ]
+   ]
+  },
+  "note": ""
+ },
+ "s_chest_ax_zoom": {
+  "file": "img/s_chest_ax_zoom.webp",
+  "series": "chest_ct",
+  "plane": "ax",
+  "at": 24.5,
+  "size": [
+   2088,
+   1908
+  ],
+  "mm_per_px": 0.0556,
+  "window": [
+   50,
+   350
+  ],
+  "box": [
+   43.0,
+   -73.0,
+   110.0,
+   4.0
+  ],
+  "marks": {
+   "mass": [
+    [
+     1116.0,
+     792.0
+    ]
+   ],
+   "diameter": [
+    [
+     1366.6,
+     943.8
+    ],
+    [
+     877.4,
+     681.9
+    ]
+   ]
+  },
+  "note": ""
+ },
+ "s_chest_cor": {
+  "file": "img/s_chest_cor.webp",
+  "series": "chest_ct",
+  "plane": "cor",
+  "at": 66.0,
+  "size": [
+   2858,
+   1991
+  ],
+  "mm_per_px": 0.1316,
+  "window": [
+   50,
+   350
+  ],
+  "box": [
+   186.0,
+   -190.0,
+   112.0,
+   -150.0
+  ],
+  "marks": {
+   "mass": [
+    [
+     1558.2,
+     653.5
+    ]
+   ]
+  },
+  "note": ""
+ },
+ "s_chest_sag": {
+  "file": "img/s_chest_sag.webp",
+  "series": "chest_ct",
+  "plane": "sag",
+  "at": -19.0,
+  "size": [
+   2067,
+   1991
+  ],
+  "mm_per_px": 0.1316,
+  "window": [
+   50,
+   350
+  ],
+  "box": [
+   168.0,
+   -104.0,
+   112.0,
+   -150.0
+  ],
+  "marks": {
+   "mass": [
+    [
+     775.1,
+     653.5
+    ]
+   ]
+  },
+  "note": ""
+ },
+ "s_chest_base_lung": {
+  "file": "img/s_chest_base_lung.webp",
+  "series": "chest_ct",
+  "plane": "ax",
+  "at": -114.0,
+  "size": [
+   2858,
+   2067
+  ],
+  "mm_per_px": 0.1316,
+  "window": [
+   -600,
+   1500
+  ],
+  "box": [
+   186.0,
+   -190.0,
+   168.0,
+   -104.0
+  ],
+  "marks": {
+   "atelectasis": [
+    [
+     2173.9,
+     1466.7
+    ]
+   ]
+  },
+  "note": ""
+ }
+}
