@@ -1,0 +1,1271 @@
+[
+ {
+  "file": "img/ct_ax_mca.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   -24.4
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "mca",
+    "t": "Dense left middle cerebral artery",
+    "x": 911.0,
+    "y": 613.8,
+    "off_plane_mm": 0.0
+   }
+  ]
+ },
+ {
+  "file": "img/ct_ax_mca_narrow.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   -24.4
+  ],
+  "window": [
+   45,
+   60
+  ],
+  "findings": [
+   {
+    "id": "mca",
+    "t": "Dense left middle cerebral artery",
+    "x": 911.0,
+    "y": 613.8,
+    "off_plane_mm": 0.0
+   }
+  ]
+ },
+ {
+  "file": "img/ct_ax_bg.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   -2.6
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "ins",
+    "t": "Left insular ribbon lost",
+    "x": 1013.5,
+    "y": 639.6,
+    "off_plane_mm": -4.6
+   },
+   {
+    "id": "len",
+    "t": "Left lentiform nucleus faint",
+    "x": 931.2,
+    "y": 681.8,
+    "off_plane_mm": 0.0
+   }
+  ]
+ },
+ {
+  "file": "img/ct_ax_bg_narrow.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   -2.6
+  ],
+  "window": [
+   35,
+   35
+  ],
+  "findings": [
+   {
+    "id": "ins",
+    "t": "Left insular ribbon lost",
+    "x": 1013.5,
+    "y": 639.6,
+    "off_plane_mm": -4.6
+   },
+   {
+    "id": "len",
+    "t": "Left lentiform nucleus faint",
+    "x": 931.2,
+    "y": 681.8,
+    "off_plane_mm": 0.0
+   }
+  ]
+ },
+ {
+  "file": "img/ct_ax_cr.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   27.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": []
+ },
+ {
+  "file": "img/ct_ax_cr_narrow.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   27.0
+  ],
+  "window": [
+   35,
+   35
+  ],
+  "findings": []
+ },
+ {
+  "file": "img/ct_zoom_mca.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1680,
+  "h": 1440,
+  "mm_per_px": 0.05,
+  "center": [
+   -16.0,
+   8.0,
+   -17.0
+  ],
+  "window": [
+   45,
+   60
+  ],
+  "findings": [
+   {
+    "id": "mca",
+    "t": "Dense left middle cerebral artery",
+    "x": 1051.7,
+    "y": 745.5,
+    "off_plane_mm": -0.0
+   }
+  ]
+ },
+ {
+  "file": "img/ct_zoom_bg_narrow.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1679,
+  "h": 1439,
+  "mm_per_px": 0.0667,
+  "center": [
+   -6.0,
+   -4.0,
+   1.5
+  ],
+  "window": [
+   35,
+   32
+  ],
+  "findings": [
+   {
+    "id": "ins",
+    "t": "Left insular ribbon lost",
+    "x": 1310.7,
+    "y": 582.9,
+    "off_plane_mm": -4.6
+   },
+   {
+    "id": "len",
+    "t": "Left lentiform nucleus faint",
+    "x": 1162.7,
+    "y": 658.9,
+    "off_plane_mm": 0.0
+   }
+  ]
+ },
+ {
+  "file": "img/ct_zoom_bg.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1679,
+  "h": 1439,
+  "mm_per_px": 0.0667,
+  "center": [
+   -6.0,
+   -4.0,
+   1.5
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "ins",
+    "t": "Left insular ribbon lost",
+    "x": 1310.7,
+    "y": 582.9,
+    "off_plane_mm": -4.6
+   },
+   {
+    "id": "len",
+    "t": "Left lentiform nucleus faint",
+    "x": 1162.7,
+    "y": 658.9,
+    "off_plane_mm": 0.0
+   }
+  ]
+ },
+ {
+  "file": "img/ct_ax_pf.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   -34.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": []
+ },
+ {
+  "file": "img/ct_ax_top.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   52.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": []
+ },
+ {
+  "file": "img/cta_sag_left.webp",
+  "study": "cta",
+  "series": "cta",
+  "plane": "sag",
+  "w": 1583,
+  "h": 1250,
+  "mm_per_px": 0.12,
+  "center": [
+   -38.0,
+   -18.0,
+   14.0
+  ],
+  "window": [
+   170,
+   300
+  ],
+  "findings": [],
+  "note": "bone removed, left hemisphere, 44 mm slab"
+ },
+ {
+  "file": "img/cta_sag_right.webp",
+  "study": "cta",
+  "series": "cta",
+  "plane": "sag",
+  "w": 1583,
+  "h": 1250,
+  "mm_per_px": 0.12,
+  "center": [
+   38.0,
+   -18.0,
+   14.0
+  ],
+  "window": [
+   170,
+   300
+  ],
+  "findings": [],
+  "note": "bone removed, right hemisphere, 44 mm slab"
+ },
+ {
+  "file": "img/cta_ax_mip.webp",
+  "study": "cta",
+  "series": "cta",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   -20.6
+  ],
+  "window": [
+   190,
+   360
+  ],
+  "findings": [
+   {
+    "id": "cut",
+    "t": "Left M1 cut-off",
+    "x": 876.0,
+    "y": 646.9,
+    "off_plane_mm": -2.9
+   }
+  ],
+  "note": "16 mm maximum-intensity slab"
+ },
+ {
+  "file": "img/cta_zoom_cut.webp",
+  "study": "cta",
+  "series": "cta",
+  "plane": "ax",
+  "w": 1800,
+  "h": 1500,
+  "mm_per_px": 0.05,
+  "center": [
+   -10.0,
+   4.0,
+   -17.4
+  ],
+  "window": [
+   190,
+   360
+  ],
+  "findings": [
+   {
+    "id": "cut",
+    "t": "Left M1 cut-off",
+    "x": 1136.3,
+    "y": 743.6,
+    "off_plane_mm": 0.0
+   }
+  ],
+  "note": "6 mm maximum-intensity slab"
+ },
+ {
+  "file": "img/cta_cor_mip.webp",
+  "study": "cta",
+  "series": "cta",
+  "plane": "cor",
+  "w": 1433,
+  "h": 1250,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   2.0,
+   16.0
+  ],
+  "window": [
+   190,
+   360
+  ],
+  "findings": [
+   {
+    "id": "cut",
+    "t": "Left M1 cut-off",
+    "x": 902.3,
+    "y": 898.0,
+    "off_plane_mm": 5.3
+   }
+  ],
+  "note": "18 mm maximum-intensity slab"
+ },
+ {
+  "file": "img/cta_ax_mip_upper.webp",
+  "study": "cta",
+  "series": "cta",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   -4.0
+  ],
+  "window": [
+   190,
+   360
+  ],
+  "findings": [
+   {
+    "id": "coll",
+    "t": "Left middle cerebral branches refilled from behind",
+    "x": 1073.4,
+    "y": 643.2,
+    "off_plane_mm": -5.8
+   }
+  ],
+  "note": "24 mm slab above the circle of Willis: branches refilled on the left"
+ },
+ {
+  "file": "img/cta_lat_left.webp",
+  "study": "cta",
+  "series": "cta",
+  "plane": "sag",
+  "w": 1727,
+  "h": 1364,
+  "mm_per_px": 0.11,
+  "center": [
+   -40.0,
+   -18.0,
+   18.0
+  ],
+  "window": [
+   215,
+   310
+  ],
+  "findings": [],
+  "note": "bone removed, left hemisphere from the side"
+ },
+ {
+  "file": "img/cta_lat_right.webp",
+  "study": "cta",
+  "series": "cta",
+  "plane": "sag",
+  "w": 1727,
+  "h": 1364,
+  "mm_per_px": 0.11,
+  "center": [
+   40.0,
+   -18.0,
+   18.0
+  ],
+  "window": [
+   215,
+   310
+  ],
+  "findings": [],
+  "note": "bone removed, right hemisphere from the side"
+ },
+ {
+  "file": "img/cta_front.webp",
+  "study": "cta",
+  "series": "cta",
+  "plane": "cor",
+  "w": 1638,
+  "h": 1429,
+  "mm_per_px": 0.105,
+  "center": [
+   0.0,
+   -10.0,
+   14.0
+  ],
+  "window": [
+   215,
+   310
+  ],
+  "findings": [
+   {
+    "id": "cut",
+    "t": "Left M1 cut-off",
+    "x": 1018.6,
+    "y": 1037.9,
+    "off_plane_mm": -6.7
+   }
+  ],
+  "note": "bone removed, whole head from the front"
+ },
+ {
+  "file": "img/cta_top.webp",
+  "study": "cta",
+  "series": "cta",
+  "plane": "ax",
+  "w": 1455,
+  "h": 1727,
+  "mm_per_px": 0.11,
+  "center": [
+   0.0,
+   -19.0,
+   10.0
+  ],
+  "window": [
+   215,
+   310
+  ],
+  "findings": [
+   {
+    "id": "cut",
+    "t": "Left M1 cut-off",
+    "x": 908.2,
+    "y": 714.1,
+    "off_plane_mm": -32.5
+   }
+  ],
+  "note": "bone removed, whole head from above"
+ },
+ {
+  "file": "img/cine_t12.webp",
+  "study": "ctp",
+  "series": "cine",
+  "plane": "ax",
+  "w": 1584,
+  "h": 1854,
+  "mm_per_px": 0.1111,
+  "window": [
+   80,
+   160
+  ],
+  "findings": [],
+  "note": "CT perfusion source data, bone subtracted, 36 mm slab through the circle of Willis, 12 s after the start of the scan"
+ },
+ {
+  "file": "img/cine_t15.webp",
+  "study": "ctp",
+  "series": "cine",
+  "plane": "ax",
+  "w": 1584,
+  "h": 1854,
+  "mm_per_px": 0.1111,
+  "window": [
+   80,
+   160
+  ],
+  "findings": [],
+  "note": "CT perfusion source data, bone subtracted, 36 mm slab through the circle of Willis, 15 s after the start of the scan"
+ },
+ {
+  "file": "img/cine_t18.webp",
+  "study": "ctp",
+  "series": "cine",
+  "plane": "ax",
+  "w": 1584,
+  "h": 1854,
+  "mm_per_px": 0.1111,
+  "window": [
+   125,
+   250
+  ],
+  "findings": [],
+  "note": "CT perfusion source data, bone subtracted, 36 mm slab through the circle of Willis, 18 s after the start of the scan"
+ },
+ {
+  "file": "img/cine_t22.webp",
+  "study": "ctp",
+  "series": "cine",
+  "plane": "ax",
+  "w": 1584,
+  "h": 1854,
+  "mm_per_px": 0.1111,
+  "window": [
+   125,
+   250
+  ],
+  "findings": [],
+  "note": "CT perfusion source data, bone subtracted, 36 mm slab through the circle of Willis, 22 s after the start of the scan"
+ },
+ {
+  "file": "img/cine_t27.webp",
+  "study": "ctp",
+  "series": "cine",
+  "plane": "ax",
+  "w": 1584,
+  "h": 1854,
+  "mm_per_px": 0.1111,
+  "window": [
+   125,
+   250
+  ],
+  "findings": [],
+  "note": "CT perfusion source data, bone subtracted, 36 mm slab through the circle of Willis, 27 s after the start of the scan"
+ },
+ {
+  "file": "img/cine_t35.webp",
+  "study": "ctp",
+  "series": "cine",
+  "plane": "ax",
+  "w": 1584,
+  "h": 1854,
+  "mm_per_px": 0.1111,
+  "window": [
+   125,
+   250
+  ],
+  "findings": [],
+  "note": "CT perfusion source data, bone subtracted, 36 mm slab through the circle of Willis, 35 s after the start of the scan"
+ },
+ {
+  "file": "img/rot/cta_{angle}.webp",
+  "study": "cta",
+  "series": "rot",
+  "frames": 36,
+  "step_deg": 10,
+  "w": 2242,
+  "h": 1400,
+  "mm_per_px": 0.1,
+  "window": [
+   190,
+   290
+  ],
+  "findings": [],
+  "note": "bone removed; angle 000 = from the front (patient right on screen left), increasing angle brings the LEFT side of the patient to the front (090 = seen from his left, 180 = from behind, 270 = seen from his right); nearer vessels are brighter"
+ },
+ {
+  "file": "img/ctp_tmax_bg.webp",
+  "study": "ctp",
+  "series": "tmax",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   -1.6
+  ],
+  "window": [
+   6,
+   12
+  ],
+  "findings": [
+   {
+    "id": "core",
+    "t": "Core: flow below 30% of normal",
+    "x": 945.1,
+    "y": 684.8,
+    "off_plane_mm": 2.6
+   },
+   {
+    "id": "pen",
+    "t": "Penumbra: Tmax above 6 s outside the core",
+    "x": 1152.6,
+    "y": 790.9,
+    "off_plane_mm": 8.3
+   }
+  ]
+ },
+ {
+  "file": "img/ctp_tmax_bg_on_ct.webp",
+  "study": "ctp",
+  "series": "tmax",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   -1.6
+  ],
+  "window": [
+   6,
+   12
+  ],
+  "findings": [
+   {
+    "id": "core",
+    "t": "Core: flow below 30% of normal",
+    "x": 945.1,
+    "y": 684.8,
+    "off_plane_mm": 2.6
+   },
+   {
+    "id": "pen",
+    "t": "Penumbra: Tmax above 6 s outside the core",
+    "x": 1152.6,
+    "y": 790.9,
+    "off_plane_mm": 8.3
+   }
+  ],
+  "note": "over the plain CT"
+ },
+ {
+  "file": "img/ctp_cbf_bg.webp",
+  "study": "ctp",
+  "series": "cbf",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   -1.6
+  ],
+  "window": [
+   30,
+   60
+  ],
+  "findings": [
+   {
+    "id": "core",
+    "t": "Core: flow below 30% of normal",
+    "x": 945.1,
+    "y": 684.8,
+    "off_plane_mm": 2.6
+   },
+   {
+    "id": "pen",
+    "t": "Penumbra: Tmax above 6 s outside the core",
+    "x": 1152.6,
+    "y": 790.9,
+    "off_plane_mm": 8.3
+   }
+  ]
+ },
+ {
+  "file": "img/ctp_cbf_bg_on_ct.webp",
+  "study": "ctp",
+  "series": "cbf",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   -1.6
+  ],
+  "window": [
+   30,
+   60
+  ],
+  "findings": [
+   {
+    "id": "core",
+    "t": "Core: flow below 30% of normal",
+    "x": 945.1,
+    "y": 684.8,
+    "off_plane_mm": 2.6
+   },
+   {
+    "id": "pen",
+    "t": "Penumbra: Tmax above 6 s outside the core",
+    "x": 1152.6,
+    "y": 790.9,
+    "off_plane_mm": 8.3
+   }
+  ],
+  "note": "over the plain CT"
+ },
+ {
+  "file": "img/ctp_cbv_bg.webp",
+  "study": "ctp",
+  "series": "cbv",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   -1.6
+  ],
+  "window": [
+   3,
+   6
+  ],
+  "findings": [
+   {
+    "id": "core",
+    "t": "Core: flow below 30% of normal",
+    "x": 945.1,
+    "y": 684.8,
+    "off_plane_mm": 2.6
+   },
+   {
+    "id": "pen",
+    "t": "Penumbra: Tmax above 6 s outside the core",
+    "x": 1152.6,
+    "y": 790.9,
+    "off_plane_mm": 8.3
+   }
+  ]
+ },
+ {
+  "file": "img/ctp_cbv_bg_on_ct.webp",
+  "study": "ctp",
+  "series": "cbv",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   -1.6
+  ],
+  "window": [
+   3,
+   6
+  ],
+  "findings": [
+   {
+    "id": "core",
+    "t": "Core: flow below 30% of normal",
+    "x": 945.1,
+    "y": 684.8,
+    "off_plane_mm": 2.6
+   },
+   {
+    "id": "pen",
+    "t": "Penumbra: Tmax above 6 s outside the core",
+    "x": 1152.6,
+    "y": 790.9,
+    "off_plane_mm": 8.3
+   }
+  ],
+  "note": "over the plain CT"
+ },
+ {
+  "file": "img/ctp_mtt_bg.webp",
+  "study": "ctp",
+  "series": "mtt",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   -1.6
+  ],
+  "window": [
+   6,
+   12
+  ],
+  "findings": [
+   {
+    "id": "core",
+    "t": "Core: flow below 30% of normal",
+    "x": 945.1,
+    "y": 684.8,
+    "off_plane_mm": 2.6
+   },
+   {
+    "id": "pen",
+    "t": "Penumbra: Tmax above 6 s outside the core",
+    "x": 1152.6,
+    "y": 790.9,
+    "off_plane_mm": 8.3
+   }
+  ]
+ },
+ {
+  "file": "img/ctp_mtt_bg_on_ct.webp",
+  "study": "ctp",
+  "series": "mtt",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   -1.6
+  ],
+  "window": [
+   6,
+   12
+  ],
+  "findings": [
+   {
+    "id": "core",
+    "t": "Core: flow below 30% of normal",
+    "x": 945.1,
+    "y": 684.8,
+    "off_plane_mm": 2.6
+   },
+   {
+    "id": "pen",
+    "t": "Penumbra: Tmax above 6 s outside the core",
+    "x": 1152.6,
+    "y": 790.9,
+    "off_plane_mm": 8.3
+   }
+  ],
+  "note": "over the plain CT"
+ },
+ {
+  "file": "img/ctp_mask_bg.webp",
+  "study": "ctp",
+  "series": "mask",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   -1.6
+  ],
+  "window": [
+   1,
+   2
+  ],
+  "findings": [
+   {
+    "id": "core",
+    "t": "Core: flow below 30% of normal",
+    "x": 945.1,
+    "y": 684.8,
+    "off_plane_mm": 2.6
+   },
+   {
+    "id": "pen",
+    "t": "Penumbra: Tmax above 6 s outside the core",
+    "x": 1152.6,
+    "y": 790.9,
+    "off_plane_mm": 8.3
+   }
+  ],
+  "note": "core crimson, penumbra blue, over the plain CT"
+ },
+ {
+  "file": "img/ctp_tmax_cr.webp",
+  "study": "ctp",
+  "series": "tmax",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   20.0
+  ],
+  "window": [
+   6,
+   12
+  ],
+  "findings": [
+   {
+    "id": "core",
+    "t": "Core: flow below 30% of normal",
+    "x": 949.4,
+    "y": 731.4,
+    "off_plane_mm": -18.2
+   },
+   {
+    "id": "pen",
+    "t": "Penumbra: Tmax above 6 s outside the core",
+    "x": 1156.9,
+    "y": 837.5,
+    "off_plane_mm": -12.5
+   }
+  ]
+ },
+ {
+  "file": "img/ctp_tmax_cr_on_ct.webp",
+  "study": "ctp",
+  "series": "tmax",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   20.0
+  ],
+  "window": [
+   6,
+   12
+  ],
+  "findings": [
+   {
+    "id": "core",
+    "t": "Core: flow below 30% of normal",
+    "x": 949.4,
+    "y": 731.4,
+    "off_plane_mm": -18.2
+   },
+   {
+    "id": "pen",
+    "t": "Penumbra: Tmax above 6 s outside the core",
+    "x": 1156.9,
+    "y": 837.5,
+    "off_plane_mm": -12.5
+   }
+  ],
+  "note": "over the plain CT"
+ },
+ {
+  "file": "img/ctp_cbf_cr.webp",
+  "study": "ctp",
+  "series": "cbf",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   20.0
+  ],
+  "window": [
+   30,
+   60
+  ],
+  "findings": [
+   {
+    "id": "core",
+    "t": "Core: flow below 30% of normal",
+    "x": 949.4,
+    "y": 731.4,
+    "off_plane_mm": -18.2
+   },
+   {
+    "id": "pen",
+    "t": "Penumbra: Tmax above 6 s outside the core",
+    "x": 1156.9,
+    "y": 837.5,
+    "off_plane_mm": -12.5
+   }
+  ]
+ },
+ {
+  "file": "img/ctp_cbf_cr_on_ct.webp",
+  "study": "ctp",
+  "series": "cbf",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   20.0
+  ],
+  "window": [
+   30,
+   60
+  ],
+  "findings": [
+   {
+    "id": "core",
+    "t": "Core: flow below 30% of normal",
+    "x": 949.4,
+    "y": 731.4,
+    "off_plane_mm": -18.2
+   },
+   {
+    "id": "pen",
+    "t": "Penumbra: Tmax above 6 s outside the core",
+    "x": 1156.9,
+    "y": 837.5,
+    "off_plane_mm": -12.5
+   }
+  ],
+  "note": "over the plain CT"
+ },
+ {
+  "file": "img/ctp_cbv_cr.webp",
+  "study": "ctp",
+  "series": "cbv",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   20.0
+  ],
+  "window": [
+   3,
+   6
+  ],
+  "findings": [
+   {
+    "id": "core",
+    "t": "Core: flow below 30% of normal",
+    "x": 949.4,
+    "y": 731.4,
+    "off_plane_mm": -18.2
+   },
+   {
+    "id": "pen",
+    "t": "Penumbra: Tmax above 6 s outside the core",
+    "x": 1156.9,
+    "y": 837.5,
+    "off_plane_mm": -12.5
+   }
+  ]
+ },
+ {
+  "file": "img/ctp_cbv_cr_on_ct.webp",
+  "study": "ctp",
+  "series": "cbv",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   20.0
+  ],
+  "window": [
+   3,
+   6
+  ],
+  "findings": [
+   {
+    "id": "core",
+    "t": "Core: flow below 30% of normal",
+    "x": 949.4,
+    "y": 731.4,
+    "off_plane_mm": -18.2
+   },
+   {
+    "id": "pen",
+    "t": "Penumbra: Tmax above 6 s outside the core",
+    "x": 1156.9,
+    "y": 837.5,
+    "off_plane_mm": -12.5
+   }
+  ],
+  "note": "over the plain CT"
+ },
+ {
+  "file": "img/ctp_mtt_cr.webp",
+  "study": "ctp",
+  "series": "mtt",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   20.0
+  ],
+  "window": [
+   6,
+   12
+  ],
+  "findings": [
+   {
+    "id": "core",
+    "t": "Core: flow below 30% of normal",
+    "x": 949.4,
+    "y": 731.4,
+    "off_plane_mm": -18.2
+   },
+   {
+    "id": "pen",
+    "t": "Penumbra: Tmax above 6 s outside the core",
+    "x": 1156.9,
+    "y": 837.5,
+    "off_plane_mm": -12.5
+   }
+  ]
+ },
+ {
+  "file": "img/ctp_mtt_cr_on_ct.webp",
+  "study": "ctp",
+  "series": "mtt",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   20.0
+  ],
+  "window": [
+   6,
+   12
+  ],
+  "findings": [
+   {
+    "id": "core",
+    "t": "Core: flow below 30% of normal",
+    "x": 949.4,
+    "y": 731.4,
+    "off_plane_mm": -18.2
+   },
+   {
+    "id": "pen",
+    "t": "Penumbra: Tmax above 6 s outside the core",
+    "x": 1156.9,
+    "y": 837.5,
+    "off_plane_mm": -12.5
+   }
+  ],
+  "note": "over the plain CT"
+ },
+ {
+  "file": "img/ctp_mask_cr.webp",
+  "study": "ctp",
+  "series": "mask",
+  "plane": "ax",
+  "w": 1433,
+  "h": 1700,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -19.0,
+   20.0
+  ],
+  "window": [
+   1,
+   2
+  ],
+  "findings": [
+   {
+    "id": "core",
+    "t": "Core: flow below 30% of normal",
+    "x": 949.4,
+    "y": 731.4,
+    "off_plane_mm": -18.2
+   },
+   {
+    "id": "pen",
+    "t": "Penumbra: Tmax above 6 s outside the core",
+    "x": 1156.9,
+    "y": 837.5,
+    "off_plane_mm": -12.5
+   }
+  ],
+  "note": "core crimson, penumbra blue, over the plain CT"
+ }
+]

@@ -1,0 +1,727 @@
+{
+ "case": "stroke",
+ "part": "mr",
+ "frame": "all files with the same plane, centre and size are co-registered pixel by pixel",
+ "panels": [
+  {
+   "file": "img/mri_ax_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    4.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Lentiform nucleus, left",
+     "px": [
+      1048.2,
+      679.2
+     ],
+     "w": [
+      -30.4,
+      -3.2,
+      4.0
+     ]
+    },
+    {
+     "t": "Insula, left",
+     "px": [
+      1048.2,
+      640.0
+     ],
+     "w": [
+      -30.4,
+      1.6,
+      1.6
+     ]
+    }
+   ],
+   "note": "level of the insula and lentiform nucleus"
+  },
+  {
+   "file": "img/mri_ax2_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    18.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Corona radiata, left",
+     "px": [
+      982.9,
+      731.4
+     ],
+     "w": [
+      -22.4,
+      -9.6,
+      17.6
+     ]
+    }
+   ],
+   "note": "level of the corona radiata"
+  },
+  {
+   "file": "img/mri_cor_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -2.2,
+    10.0
+   ],
+   "size_px": [
+    1680,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Lentiform nucleus, left",
+     "px": [
+      1144.0,
+      892.0
+     ],
+     "w": [
+      -30.4,
+      -2.4,
+      0.8
+     ]
+    }
+   ],
+   "note": "coronal through the infarct"
+  },
+  {
+   "file": "img/mri_ax_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    4.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Lentiform nucleus, left",
+     "px": [
+      1048.2,
+      679.2
+     ],
+     "w": [
+      -30.4,
+      -3.2,
+      4.0
+     ]
+    },
+    {
+     "t": "Insula, left",
+     "px": [
+      1048.2,
+      640.0
+     ],
+     "w": [
+      -30.4,
+      1.6,
+      1.6
+     ]
+    }
+   ],
+   "note": "level of the insula and lentiform nucleus"
+  },
+  {
+   "file": "img/mri_ax2_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    18.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Corona radiata, left",
+     "px": [
+      982.9,
+      731.4
+     ],
+     "w": [
+      -22.4,
+      -9.6,
+      17.6
+     ]
+    }
+   ],
+   "note": "level of the corona radiata"
+  },
+  {
+   "file": "img/mri_cor_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -2.2,
+    10.0
+   ],
+   "size_px": [
+    1680,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Lentiform nucleus, left",
+     "px": [
+      1144.0,
+      892.0
+     ],
+     "w": [
+      -30.4,
+      -2.4,
+      0.8
+     ]
+    }
+   ],
+   "note": "coronal through the infarct"
+  },
+  {
+   "file": "img/mri_ax_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    4.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Lentiform nucleus, left",
+     "px": [
+      1048.2,
+      679.2
+     ],
+     "w": [
+      -30.4,
+      -3.2,
+      4.0
+     ]
+    },
+    {
+     "t": "Insula, left",
+     "px": [
+      1048.2,
+      640.0
+     ],
+     "w": [
+      -30.4,
+      1.6,
+      1.6
+     ]
+    }
+   ],
+   "note": "level of the insula and lentiform nucleus"
+  },
+  {
+   "file": "img/mri_ax2_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    18.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Corona radiata, left",
+     "px": [
+      982.9,
+      731.4
+     ],
+     "w": [
+      -22.4,
+      -9.6,
+      17.6
+     ]
+    }
+   ],
+   "note": "level of the corona radiata"
+  },
+  {
+   "file": "img/mri_cor_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -2.2,
+    10.0
+   ],
+   "size_px": [
+    1680,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Lentiform nucleus, left",
+     "px": [
+      1144.0,
+      892.0
+     ],
+     "w": [
+      -30.4,
+      -2.4,
+      0.8
+     ]
+    }
+   ],
+   "note": "coronal through the infarct"
+  },
+  {
+   "file": "img/mri_ax_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    4.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Lentiform nucleus, left",
+     "px": [
+      1048.2,
+      679.2
+     ],
+     "w": [
+      -30.4,
+      -3.2,
+      4.0
+     ]
+    },
+    {
+     "t": "Insula, left",
+     "px": [
+      1048.2,
+      640.0
+     ],
+     "w": [
+      -30.4,
+      1.6,
+      1.6
+     ]
+    }
+   ],
+   "note": "level of the insula and lentiform nucleus"
+  },
+  {
+   "file": "img/mri_ax2_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    18.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Corona radiata, left",
+     "px": [
+      982.9,
+      731.4
+     ],
+     "w": [
+      -22.4,
+      -9.6,
+      17.6
+     ]
+    }
+   ],
+   "note": "level of the corona radiata"
+  },
+  {
+   "file": "img/mri_cor_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -2.2,
+    10.0
+   ],
+   "size_px": [
+    1680,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Lentiform nucleus, left",
+     "px": [
+      1144.0,
+      892.0
+     ],
+     "w": [
+      -30.4,
+      -2.4,
+      0.8
+     ]
+    }
+   ],
+   "note": "coronal through the infarct"
+  },
+  {
+   "file": "img/mri_ax_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    4.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Lentiform nucleus, left",
+     "px": [
+      1048.2,
+      679.2
+     ],
+     "w": [
+      -30.4,
+      -3.2,
+      4.0
+     ]
+    },
+    {
+     "t": "Insula, left",
+     "px": [
+      1048.2,
+      640.0
+     ],
+     "w": [
+      -30.4,
+      1.6,
+      1.6
+     ]
+    }
+   ],
+   "note": "level of the insula and lentiform nucleus"
+  },
+  {
+   "file": "img/mri_ax2_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    18.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Corona radiata, left",
+     "px": [
+      982.9,
+      731.4
+     ],
+     "w": [
+      -22.4,
+      -9.6,
+      17.6
+     ]
+    }
+   ],
+   "note": "level of the corona radiata"
+  },
+  {
+   "file": "img/mri_cor_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -2.2,
+    10.0
+   ],
+   "size_px": [
+    1680,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Lentiform nucleus, left",
+     "px": [
+      1144.0,
+      892.0
+     ],
+     "w": [
+      -30.4,
+      -2.4,
+      0.8
+     ]
+    }
+   ],
+   "note": "coronal through the infarct"
+  },
+  {
+   "file": "img/mri_ax_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    4.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Lentiform nucleus, left",
+     "px": [
+      1048.2,
+      679.2
+     ],
+     "w": [
+      -30.4,
+      -3.2,
+      4.0
+     ]
+    },
+    {
+     "t": "Insula, left",
+     "px": [
+      1048.2,
+      640.0
+     ],
+     "w": [
+      -30.4,
+      1.6,
+      1.6
+     ]
+    }
+   ],
+   "note": "level of the insula and lentiform nucleus"
+  },
+  {
+   "file": "img/mri_ax2_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    18.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Corona radiata, left",
+     "px": [
+      982.9,
+      731.4
+     ],
+     "w": [
+      -22.4,
+      -9.6,
+      17.6
+     ]
+    }
+   ],
+   "note": "level of the corona radiata"
+  },
+  {
+   "file": "img/mri_cor_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -2.2,
+    10.0
+   ],
+   "size_px": [
+    1680,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Lentiform nucleus, left",
+     "px": [
+      1144.0,
+      892.0
+     ],
+     "w": [
+      -30.4,
+      -2.4,
+      0.8
+     ]
+    }
+   ],
+   "note": "coronal through the infarct"
+  }
+ ]
+}
