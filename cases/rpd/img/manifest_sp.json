@@ -1,0 +1,347 @@
+{
+ "s_pet_normal_zm8": {
+  "file": "img/s_pet_normal_zm8.webp",
+  "series": "pet_normal",
+  "plane": "ax",
+  "at": -8.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_normal_z8": {
+  "file": "img/s_pet_normal_z8.webp",
+  "series": "pet_normal",
+  "plane": "ax",
+  "at": 8.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_normal_z26": {
+  "file": "img/s_pet_normal_z26.webp",
+  "series": "pet_normal",
+  "plane": "ax",
+  "at": 26.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_normal_z46": {
+  "file": "img/s_pet_normal_z46.webp",
+  "series": "pet_normal",
+  "plane": "ax",
+  "at": 46.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_normal_sag": {
+  "file": "img/s_pet_normal_sag.webp",
+  "series": "pet_normal",
+  "plane": "sag",
+  "at": -6.0,
+  "size": [
+   2134,
+   1584
+  ],
+  "mm_per_px": 0.0909,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -112.0,
+   82.0,
+   -62.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_patient_zm8": {
+  "file": "img/s_pet_patient_zm8.webp",
+  "series": "pet",
+  "plane": "ax",
+  "at": -8.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_patient_z8": {
+  "file": "img/s_pet_patient_z8.webp",
+  "series": "pet",
+  "plane": "ax",
+  "at": 8.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_patient_z26": {
+  "file": "img/s_pet_patient_z26.webp",
+  "series": "pet",
+  "plane": "ax",
+  "at": 26.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_patient_z46": {
+  "file": "img/s_pet_patient_z46.webp",
+  "series": "pet",
+  "plane": "ax",
+  "at": 46.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_patient_sag": {
+  "file": "img/s_pet_patient_sag.webp",
+  "series": "pet",
+  "plane": "sag",
+  "at": -6.0,
+  "size": [
+   2134,
+   1584
+  ],
+  "mm_per_px": 0.0909,
+  "window": [
+   4,
+   8
+  ],
+  "box": [
+   82.0,
+   -112.0,
+   82.0,
+   -62.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_z_zm8": {
+  "file": "img/s_pet_z_zm8.webp",
+  "series": "pet_z",
+  "plane": "ax",
+  "at": -8.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   3,
+   6
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_z_z8": {
+  "file": "img/s_pet_z_z8.webp",
+  "series": "pet_z",
+  "plane": "ax",
+  "at": 8.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   3,
+   6
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_z_z26": {
+  "file": "img/s_pet_z_z26.webp",
+  "series": "pet_z",
+  "plane": "ax",
+  "at": 26.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   3,
+   6
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_z_z46": {
+  "file": "img/s_pet_z_z46.webp",
+  "series": "pet_z",
+  "plane": "ax",
+  "at": 46.0,
+  "size": [
+   1476,
+   1746
+  ],
+  "mm_per_px": 0.1111,
+  "window": [
+   3,
+   6
+  ],
+  "box": [
+   82.0,
+   -82.0,
+   82.0,
+   -112.0
+  ],
+  "marks": {},
+  "note": ""
+ },
+ "s_pet_z_sag": {
+  "file": "img/s_pet_z_sag.webp",
+  "series": "pet_z",
+  "plane": "sag",
+  "at": -6.0,
+  "size": [
+   2134,
+   1584
+  ],
+  "mm_per_px": 0.0909,
+  "window": [
+   3,
+   6
+  ],
+  "box": [
+   82.0,
+   -112.0,
+   82.0,
+   -62.0
+  ],
+  "marks": {},
+  "note": ""
+ }
+}

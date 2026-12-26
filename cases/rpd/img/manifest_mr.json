@@ -1,0 +1,1687 @@
+{
+ "case": "rpd",
+ "part": "mr",
+ "frame": "all files with the same plane, centre and size are co-registered pixel by pixel",
+ "panels": [
+  {
+   "file": "img/mri0_ax10_dwi.webp",
+   "study": "mri0",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    10.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Caudate head, left",
+     "px": [
+      943.7,
+      548.6
+     ],
+     "w": [
+      -17.6,
+      12.8,
+      9.6
+     ]
+    },
+    {
+     "t": "Caudate head, right",
+     "px": [
+      669.4,
+      574.7
+     ],
+     "w": [
+      16.0,
+      9.6,
+      9.6
+     ]
+    },
+    {
+     "t": "Occipital cortex, left",
+     "px": [
+      1152.7,
+      1306.1
+     ],
+     "w": [
+      -43.2,
+      -80.0,
+      9.6
+     ]
+    }
+   ],
+   "note": "level of the caudate heads"
+  },
+  {
+   "file": "img/mri0_ax36_dwi.webp",
+   "study": "mri0",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    36.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1237.6,
+      1116.7
+     ],
+     "w": [
+      -53.6,
+      -56.8,
+      36.0
+     ]
+    },
+    {
+     "t": "Parietal cortex, right",
+     "px": [
+      369.0,
+      1110.2
+     ],
+     "w": [
+      52.8,
+      -56.0,
+      36.0
+     ]
+    },
+    {
+     "t": "Posterior cingulate",
+     "px": [
+      852.2,
+      1025.3
+     ],
+     "w": [
+      -6.4,
+      -45.6,
+      36.0
+     ]
+    }
+   ],
+   "note": "level of the parietal lobes and posterior cingulate"
+  },
+  {
+   "file": "img/mri0_cor_dwi.webp",
+   "study": "mri0",
+   "series": "DWI",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -66.0,
+    14.0
+   ],
+   "size_px": [
+    1760,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1360.0,
+      620.0
+     ],
+     "w": [
+      -48.0,
+      -66.4,
+      32.0
+     ]
+    }
+   ],
+   "note": "coronal through the parieto-occipital lobes"
+  },
+  {
+   "file": "img/mri0_ax10_adc.webp",
+   "study": "mri0",
+   "series": "ADC",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    10.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Caudate head, left",
+     "px": [
+      943.7,
+      548.6
+     ],
+     "w": [
+      -17.6,
+      12.8,
+      9.6
+     ]
+    },
+    {
+     "t": "Caudate head, right",
+     "px": [
+      669.4,
+      574.7
+     ],
+     "w": [
+      16.0,
+      9.6,
+      9.6
+     ]
+    },
+    {
+     "t": "Occipital cortex, left",
+     "px": [
+      1152.7,
+      1306.1
+     ],
+     "w": [
+      -43.2,
+      -80.0,
+      9.6
+     ]
+    }
+   ],
+   "note": "level of the caudate heads"
+  },
+  {
+   "file": "img/mri0_ax36_adc.webp",
+   "study": "mri0",
+   "series": "ADC",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    36.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1237.6,
+      1116.7
+     ],
+     "w": [
+      -53.6,
+      -56.8,
+      36.0
+     ]
+    },
+    {
+     "t": "Parietal cortex, right",
+     "px": [
+      369.0,
+      1110.2
+     ],
+     "w": [
+      52.8,
+      -56.0,
+      36.0
+     ]
+    },
+    {
+     "t": "Posterior cingulate",
+     "px": [
+      852.2,
+      1025.3
+     ],
+     "w": [
+      -6.4,
+      -45.6,
+      36.0
+     ]
+    }
+   ],
+   "note": "level of the parietal lobes and posterior cingulate"
+  },
+  {
+   "file": "img/mri0_cor_adc.webp",
+   "study": "mri0",
+   "series": "ADC",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -66.0,
+    14.0
+   ],
+   "size_px": [
+    1760,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1360.0,
+      620.0
+     ],
+     "w": [
+      -48.0,
+      -66.4,
+      32.0
+     ]
+    }
+   ],
+   "note": "coronal through the parieto-occipital lobes"
+  },
+  {
+   "file": "img/mri0_ax10_flair.webp",
+   "study": "mri0",
+   "series": "FLAIR",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    10.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Caudate head, left",
+     "px": [
+      943.7,
+      548.6
+     ],
+     "w": [
+      -17.6,
+      12.8,
+      9.6
+     ]
+    },
+    {
+     "t": "Caudate head, right",
+     "px": [
+      669.4,
+      574.7
+     ],
+     "w": [
+      16.0,
+      9.6,
+      9.6
+     ]
+    },
+    {
+     "t": "Occipital cortex, left",
+     "px": [
+      1152.7,
+      1306.1
+     ],
+     "w": [
+      -43.2,
+      -80.0,
+      9.6
+     ]
+    }
+   ],
+   "note": "level of the caudate heads"
+  },
+  {
+   "file": "img/mri0_ax36_flair.webp",
+   "study": "mri0",
+   "series": "FLAIR",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    36.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1237.6,
+      1116.7
+     ],
+     "w": [
+      -53.6,
+      -56.8,
+      36.0
+     ]
+    },
+    {
+     "t": "Parietal cortex, right",
+     "px": [
+      369.0,
+      1110.2
+     ],
+     "w": [
+      52.8,
+      -56.0,
+      36.0
+     ]
+    },
+    {
+     "t": "Posterior cingulate",
+     "px": [
+      852.2,
+      1025.3
+     ],
+     "w": [
+      -6.4,
+      -45.6,
+      36.0
+     ]
+    }
+   ],
+   "note": "level of the parietal lobes and posterior cingulate"
+  },
+  {
+   "file": "img/mri0_cor_flair.webp",
+   "study": "mri0",
+   "series": "FLAIR",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -66.0,
+    14.0
+   ],
+   "size_px": [
+    1760,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1360.0,
+      620.0
+     ],
+     "w": [
+      -48.0,
+      -66.4,
+      32.0
+     ]
+    }
+   ],
+   "note": "coronal through the parieto-occipital lobes"
+  },
+  {
+   "file": "img/mri0_ax10_t1.webp",
+   "study": "mri0",
+   "series": "T1",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    10.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Caudate head, left",
+     "px": [
+      943.7,
+      548.6
+     ],
+     "w": [
+      -17.6,
+      12.8,
+      9.6
+     ]
+    },
+    {
+     "t": "Caudate head, right",
+     "px": [
+      669.4,
+      574.7
+     ],
+     "w": [
+      16.0,
+      9.6,
+      9.6
+     ]
+    },
+    {
+     "t": "Occipital cortex, left",
+     "px": [
+      1152.7,
+      1306.1
+     ],
+     "w": [
+      -43.2,
+      -80.0,
+      9.6
+     ]
+    }
+   ],
+   "note": "level of the caudate heads"
+  },
+  {
+   "file": "img/mri0_ax36_t1.webp",
+   "study": "mri0",
+   "series": "T1",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    36.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1237.6,
+      1116.7
+     ],
+     "w": [
+      -53.6,
+      -56.8,
+      36.0
+     ]
+    },
+    {
+     "t": "Parietal cortex, right",
+     "px": [
+      369.0,
+      1110.2
+     ],
+     "w": [
+      52.8,
+      -56.0,
+      36.0
+     ]
+    },
+    {
+     "t": "Posterior cingulate",
+     "px": [
+      852.2,
+      1025.3
+     ],
+     "w": [
+      -6.4,
+      -45.6,
+      36.0
+     ]
+    }
+   ],
+   "note": "level of the parietal lobes and posterior cingulate"
+  },
+  {
+   "file": "img/mri0_cor_t1.webp",
+   "study": "mri0",
+   "series": "T1",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -66.0,
+    14.0
+   ],
+   "size_px": [
+    1760,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1360.0,
+      620.0
+     ],
+     "w": [
+      -48.0,
+      -66.4,
+      32.0
+     ]
+    }
+   ],
+   "note": "coronal through the parieto-occipital lobes"
+  },
+  {
+   "file": "img/mri_ax10_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    10.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Caudate head, left",
+     "px": [
+      943.7,
+      548.6
+     ],
+     "w": [
+      -17.6,
+      12.8,
+      9.6
+     ]
+    },
+    {
+     "t": "Caudate head, right",
+     "px": [
+      669.4,
+      574.7
+     ],
+     "w": [
+      16.0,
+      9.6,
+      9.6
+     ]
+    },
+    {
+     "t": "Occipital cortex, left",
+     "px": [
+      1152.7,
+      1306.1
+     ],
+     "w": [
+      -43.2,
+      -80.0,
+      9.6
+     ]
+    }
+   ],
+   "note": "level of the caudate heads"
+  },
+  {
+   "file": "img/mri_ax36_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    36.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1237.6,
+      1116.7
+     ],
+     "w": [
+      -53.6,
+      -56.8,
+      36.0
+     ]
+    },
+    {
+     "t": "Parietal cortex, right",
+     "px": [
+      369.0,
+      1110.2
+     ],
+     "w": [
+      52.8,
+      -56.0,
+      36.0
+     ]
+    },
+    {
+     "t": "Posterior cingulate",
+     "px": [
+      852.2,
+      1025.3
+     ],
+     "w": [
+      -6.4,
+      -45.6,
+      36.0
+     ]
+    }
+   ],
+   "note": "level of the parietal lobes and posterior cingulate"
+  },
+  {
+   "file": "img/mri_cor_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -66.0,
+    14.0
+   ],
+   "size_px": [
+    1760,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1360.0,
+      620.0
+     ],
+     "w": [
+      -48.0,
+      -66.4,
+      32.0
+     ]
+    }
+   ],
+   "note": "coronal through the parieto-occipital lobes"
+  },
+  {
+   "file": "img/mri_ax10_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    10.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Caudate head, left",
+     "px": [
+      943.7,
+      548.6
+     ],
+     "w": [
+      -17.6,
+      12.8,
+      9.6
+     ]
+    },
+    {
+     "t": "Caudate head, right",
+     "px": [
+      669.4,
+      574.7
+     ],
+     "w": [
+      16.0,
+      9.6,
+      9.6
+     ]
+    },
+    {
+     "t": "Occipital cortex, left",
+     "px": [
+      1152.7,
+      1306.1
+     ],
+     "w": [
+      -43.2,
+      -80.0,
+      9.6
+     ]
+    }
+   ],
+   "note": "level of the caudate heads"
+  },
+  {
+   "file": "img/mri_ax36_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    36.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1237.6,
+      1116.7
+     ],
+     "w": [
+      -53.6,
+      -56.8,
+      36.0
+     ]
+    },
+    {
+     "t": "Parietal cortex, right",
+     "px": [
+      369.0,
+      1110.2
+     ],
+     "w": [
+      52.8,
+      -56.0,
+      36.0
+     ]
+    },
+    {
+     "t": "Posterior cingulate",
+     "px": [
+      852.2,
+      1025.3
+     ],
+     "w": [
+      -6.4,
+      -45.6,
+      36.0
+     ]
+    }
+   ],
+   "note": "level of the parietal lobes and posterior cingulate"
+  },
+  {
+   "file": "img/mri_cor_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -66.0,
+    14.0
+   ],
+   "size_px": [
+    1760,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1360.0,
+      620.0
+     ],
+     "w": [
+      -48.0,
+      -66.4,
+      32.0
+     ]
+    }
+   ],
+   "note": "coronal through the parieto-occipital lobes"
+  },
+  {
+   "file": "img/mri_ax10_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    10.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Caudate head, left",
+     "px": [
+      943.7,
+      548.6
+     ],
+     "w": [
+      -17.6,
+      12.8,
+      9.6
+     ]
+    },
+    {
+     "t": "Caudate head, right",
+     "px": [
+      669.4,
+      574.7
+     ],
+     "w": [
+      16.0,
+      9.6,
+      9.6
+     ]
+    },
+    {
+     "t": "Occipital cortex, left",
+     "px": [
+      1152.7,
+      1306.1
+     ],
+     "w": [
+      -43.2,
+      -80.0,
+      9.6
+     ]
+    }
+   ],
+   "note": "level of the caudate heads"
+  },
+  {
+   "file": "img/mri_ax36_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    36.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1237.6,
+      1116.7
+     ],
+     "w": [
+      -53.6,
+      -56.8,
+      36.0
+     ]
+    },
+    {
+     "t": "Parietal cortex, right",
+     "px": [
+      369.0,
+      1110.2
+     ],
+     "w": [
+      52.8,
+      -56.0,
+      36.0
+     ]
+    },
+    {
+     "t": "Posterior cingulate",
+     "px": [
+      852.2,
+      1025.3
+     ],
+     "w": [
+      -6.4,
+      -45.6,
+      36.0
+     ]
+    }
+   ],
+   "note": "level of the parietal lobes and posterior cingulate"
+  },
+  {
+   "file": "img/mri_cor_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -66.0,
+    14.0
+   ],
+   "size_px": [
+    1760,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1360.0,
+      620.0
+     ],
+     "w": [
+      -48.0,
+      -66.4,
+      32.0
+     ]
+    }
+   ],
+   "note": "coronal through the parieto-occipital lobes"
+  },
+  {
+   "file": "img/mri_ax10_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    10.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Caudate head, left",
+     "px": [
+      943.7,
+      548.6
+     ],
+     "w": [
+      -17.6,
+      12.8,
+      9.6
+     ]
+    },
+    {
+     "t": "Caudate head, right",
+     "px": [
+      669.4,
+      574.7
+     ],
+     "w": [
+      16.0,
+      9.6,
+      9.6
+     ]
+    },
+    {
+     "t": "Occipital cortex, left",
+     "px": [
+      1152.7,
+      1306.1
+     ],
+     "w": [
+      -43.2,
+      -80.0,
+      9.6
+     ]
+    }
+   ],
+   "note": "level of the caudate heads"
+  },
+  {
+   "file": "img/mri_ax36_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    36.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1237.6,
+      1116.7
+     ],
+     "w": [
+      -53.6,
+      -56.8,
+      36.0
+     ]
+    },
+    {
+     "t": "Parietal cortex, right",
+     "px": [
+      369.0,
+      1110.2
+     ],
+     "w": [
+      52.8,
+      -56.0,
+      36.0
+     ]
+    },
+    {
+     "t": "Posterior cingulate",
+     "px": [
+      852.2,
+      1025.3
+     ],
+     "w": [
+      -6.4,
+      -45.6,
+      36.0
+     ]
+    }
+   ],
+   "note": "level of the parietal lobes and posterior cingulate"
+  },
+  {
+   "file": "img/mri_cor_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -66.0,
+    14.0
+   ],
+   "size_px": [
+    1760,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1360.0,
+      620.0
+     ],
+     "w": [
+      -48.0,
+      -66.4,
+      32.0
+     ]
+    }
+   ],
+   "note": "coronal through the parieto-occipital lobes"
+  },
+  {
+   "file": "img/mri_ax10_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    10.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Caudate head, left",
+     "px": [
+      943.7,
+      548.6
+     ],
+     "w": [
+      -17.6,
+      12.8,
+      9.6
+     ]
+    },
+    {
+     "t": "Caudate head, right",
+     "px": [
+      669.4,
+      574.7
+     ],
+     "w": [
+      16.0,
+      9.6,
+      9.6
+     ]
+    },
+    {
+     "t": "Occipital cortex, left",
+     "px": [
+      1152.7,
+      1306.1
+     ],
+     "w": [
+      -43.2,
+      -80.0,
+      9.6
+     ]
+    }
+   ],
+   "note": "level of the caudate heads"
+  },
+  {
+   "file": "img/mri_ax36_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    36.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1237.6,
+      1116.7
+     ],
+     "w": [
+      -53.6,
+      -56.8,
+      36.0
+     ]
+    },
+    {
+     "t": "Parietal cortex, right",
+     "px": [
+      369.0,
+      1110.2
+     ],
+     "w": [
+      52.8,
+      -56.0,
+      36.0
+     ]
+    },
+    {
+     "t": "Posterior cingulate",
+     "px": [
+      852.2,
+      1025.3
+     ],
+     "w": [
+      -6.4,
+      -45.6,
+      36.0
+     ]
+    }
+   ],
+   "note": "level of the parietal lobes and posterior cingulate"
+  },
+  {
+   "file": "img/mri_cor_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -66.0,
+    14.0
+   ],
+   "size_px": [
+    1760,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1360.0,
+      620.0
+     ],
+     "w": [
+      -48.0,
+      -66.4,
+      32.0
+     ]
+    }
+   ],
+   "note": "coronal through the parieto-occipital lobes"
+  },
+  {
+   "file": "img/mri_ax10_t1post.webp",
+   "study": "mri",
+   "series": "T1post",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    10.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Caudate head, left",
+     "px": [
+      943.7,
+      548.6
+     ],
+     "w": [
+      -17.6,
+      12.8,
+      9.6
+     ]
+    },
+    {
+     "t": "Caudate head, right",
+     "px": [
+      669.4,
+      574.7
+     ],
+     "w": [
+      16.0,
+      9.6,
+      9.6
+     ]
+    },
+    {
+     "t": "Occipital cortex, left",
+     "px": [
+      1152.7,
+      1306.1
+     ],
+     "w": [
+      -43.2,
+      -80.0,
+      9.6
+     ]
+    }
+   ],
+   "note": "level of the caudate heads"
+  },
+  {
+   "file": "img/mri_ax36_t1post.webp",
+   "study": "mri",
+   "series": "T1post",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    36.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1237.6,
+      1116.7
+     ],
+     "w": [
+      -53.6,
+      -56.8,
+      36.0
+     ]
+    },
+    {
+     "t": "Parietal cortex, right",
+     "px": [
+      369.0,
+      1110.2
+     ],
+     "w": [
+      52.8,
+      -56.0,
+      36.0
+     ]
+    },
+    {
+     "t": "Posterior cingulate",
+     "px": [
+      852.2,
+      1025.3
+     ],
+     "w": [
+      -6.4,
+      -45.6,
+      36.0
+     ]
+    }
+   ],
+   "note": "level of the parietal lobes and posterior cingulate"
+  },
+  {
+   "file": "img/mri_cor_t1post.webp",
+   "study": "mri",
+   "series": "T1post",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -66.0,
+    14.0
+   ],
+   "size_px": [
+    1760,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Parietal cortex, left",
+     "px": [
+      1360.0,
+      620.0
+     ],
+     "w": [
+      -48.0,
+      -66.4,
+      32.0
+     ]
+    }
+   ],
+   "note": "coronal through the parieto-occipital lobes"
+  },
+  {
+   "file": "img/pattern_cjd_dwi.webp",
+   "study": "slide extra",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0,
+    -18,
+    10
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "Creutzfeldt-Jakob disease: cortical ribbon plus caudate and putamen",
+   "source": "rpd_m66"
+  },
+  {
+   "file": "img/pattern_encephalitis_dwi.webp",
+   "study": "slide extra",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0,
+    -18,
+    -4
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "herpes encephalitis: one temporal lobe, insula, cingulate; basal ganglia spared",
+   "source": "hsv_f59"
+  },
+  {
+   "file": "img/pattern_seizure_dwi.webp",
+   "study": "slide extra",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0,
+    -18,
+    10
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "focal status epilepticus: one side, cortex of several territories, pulvinar of the same side",
+   "source": "vertigo_m61"
+  },
+  {
+   "file": "img/pattern_hypoxia_dwi.webp",
+   "study": "slide extra",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0,
+    -18,
+    10
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "lack of oxygen after cardiac arrest: both sides, cortex including the motor strip and occipital lobes, caudate, putamen, thalamus",
+   "source": "park_m68"
+  },
+  {
+   "file": "img/pattern_ammonia_dwi.webp",
+   "study": "slide extra",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0,
+    -18,
+    10
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [],
+   "note": "high ammonia: insula and cingulate cortex on both sides, occipital cortex and motor strip spared",
+   "source": "mg_m71"
+  }
+ ]
+}
