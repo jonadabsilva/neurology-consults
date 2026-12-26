@@ -1,0 +1,215 @@
+[
+ {
+  "file": "img/ct_ax_base.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 688,
+  "h": 832,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -14.0,
+   -32.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": []
+ },
+ {
+  "file": "img/ct_ax_temp.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 688,
+  "h": 832,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -14.0,
+   -14.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": []
+ },
+ {
+  "file": "img/ct_ax_bg.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 688,
+  "h": 832,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -14.0,
+   3.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": []
+ },
+ {
+  "file": "img/ct_ax_atria.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 688,
+  "h": 832,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -14.0,
+   11.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": []
+ },
+ {
+  "file": "img/ct_ax_lv.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 688,
+  "h": 832,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -14.0,
+   24.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": []
+ },
+ {
+  "file": "img/ct_ax_top.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 688,
+  "h": 832,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -14.0,
+   44.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": []
+ },
+ {
+  "file": "img/ct_scar.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 688,
+  "h": 832,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -20.0,
+   11.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "old",
+    "t": "Old infarct, left temporal and parietal lobe",
+    "x": 527.5,
+    "y": 463.5,
+    "off_plane_mm": 0.0
+   },
+   {
+    "id": "atr",
+    "t": "Back of the left lateral ventricle slightly wide",
+    "x": 447.5,
+    "y": 511.5,
+    "off_plane_mm": 0.0
+   }
+  ]
+ },
+ {
+  "file": "img/ct_scar_low.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 688,
+  "h": 832,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -20.0,
+   -2.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": []
+ },
+ {
+  "file": "img/ct_scar_high.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 688,
+  "h": 832,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -20.0,
+   30.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": []
+ },
+ {
+  "file": "img/ct_scar_cor.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "cor",
+  "w": 688,
+  "h": 680,
+  "mm_per_px": 0.25,
+  "center": [
+   0.0,
+   -30.0,
+   5.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "old",
+    "t": "Old infarct, left temporal and parietal lobe",
+    "x": 527.5,
+    "y": 315.5,
+    "off_plane_mm": 2.0
+   }
+  ]
+ }
+]

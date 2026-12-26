@@ -1,0 +1,931 @@
+{
+ "case": "status",
+ "part": "mr",
+ "frame": "all files with the same plane, centre and size are co-registered pixel by pixel",
+ "panels": [
+  {
+   "file": "img/mri_ax3_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -20.0,
+    3.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Old cavity, left temporal and parietal",
+     "px": [
+      1224.5,
+      898.0
+     ],
+     "w": [
+      -52.0,
+      -32.0,
+      10.0
+     ]
+    },
+    {
+     "t": "Pulvinar, left",
+     "px": [
+      914.3,
+      849.0
+     ],
+     "w": [
+      -14.0,
+      -26.0,
+      3.0
+     ]
+    },
+    {
+     "t": "Cortex, left occipital and temporal",
+     "px": [
+      1113.5,
+      1270.2
+     ],
+     "w": [
+      -38.4,
+      -77.6,
+      4.0
+     ]
+    }
+   ],
+   "note": "level of the pulvinar and the old cavity"
+  },
+  {
+   "file": "img/mri_ax26_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -20.0,
+    26.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Cortex, left angular gyrus",
+     "px": [
+      1100.4,
+      1191.8
+     ],
+     "w": [
+      -36.8,
+      -68.0,
+      29.6
+     ]
+    }
+   ],
+   "note": "level of the parietal lobes"
+  },
+  {
+   "file": "img/mri_cor_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -27.0,
+    8.0
+   ],
+   "size_px": [
+    1676,
+    1600
+   ],
+   "mm_per_px": 0.105,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Pulvinar, left",
+     "px": [
+      971.4,
+      847.6
+     ],
+     "w": [
+      -14,
+      -27,
+      3
+     ]
+    }
+   ],
+   "note": "coronal through the pulvinar"
+  },
+  {
+   "file": "img/mri_ax3_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -20.0,
+    3.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Old cavity, left temporal and parietal",
+     "px": [
+      1224.5,
+      898.0
+     ],
+     "w": [
+      -52.0,
+      -32.0,
+      10.0
+     ]
+    },
+    {
+     "t": "Pulvinar, left",
+     "px": [
+      914.3,
+      849.0
+     ],
+     "w": [
+      -14.0,
+      -26.0,
+      3.0
+     ]
+    },
+    {
+     "t": "Cortex, left occipital and temporal",
+     "px": [
+      1113.5,
+      1270.2
+     ],
+     "w": [
+      -38.4,
+      -77.6,
+      4.0
+     ]
+    }
+   ],
+   "note": "level of the pulvinar and the old cavity"
+  },
+  {
+   "file": "img/mri_ax26_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -20.0,
+    26.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Cortex, left angular gyrus",
+     "px": [
+      1100.4,
+      1191.8
+     ],
+     "w": [
+      -36.8,
+      -68.0,
+      29.6
+     ]
+    }
+   ],
+   "note": "level of the parietal lobes"
+  },
+  {
+   "file": "img/mri_cor_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -27.0,
+    8.0
+   ],
+   "size_px": [
+    1676,
+    1600
+   ],
+   "mm_per_px": 0.105,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Pulvinar, left",
+     "px": [
+      971.4,
+      847.6
+     ],
+     "w": [
+      -14,
+      -27,
+      3
+     ]
+    }
+   ],
+   "note": "coronal through the pulvinar"
+  },
+  {
+   "file": "img/mri_ax3_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -20.0,
+    3.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Old cavity, left temporal and parietal",
+     "px": [
+      1224.5,
+      898.0
+     ],
+     "w": [
+      -52.0,
+      -32.0,
+      10.0
+     ]
+    },
+    {
+     "t": "Pulvinar, left",
+     "px": [
+      914.3,
+      849.0
+     ],
+     "w": [
+      -14.0,
+      -26.0,
+      3.0
+     ]
+    },
+    {
+     "t": "Cortex, left occipital and temporal",
+     "px": [
+      1113.5,
+      1270.2
+     ],
+     "w": [
+      -38.4,
+      -77.6,
+      4.0
+     ]
+    }
+   ],
+   "note": "level of the pulvinar and the old cavity"
+  },
+  {
+   "file": "img/mri_ax26_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -20.0,
+    26.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Cortex, left angular gyrus",
+     "px": [
+      1100.4,
+      1191.8
+     ],
+     "w": [
+      -36.8,
+      -68.0,
+      29.6
+     ]
+    }
+   ],
+   "note": "level of the parietal lobes"
+  },
+  {
+   "file": "img/mri_cor_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -27.0,
+    8.0
+   ],
+   "size_px": [
+    1676,
+    1600
+   ],
+   "mm_per_px": 0.105,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Pulvinar, left",
+     "px": [
+      971.4,
+      847.6
+     ],
+     "w": [
+      -14,
+      -27,
+      3
+     ]
+    }
+   ],
+   "note": "coronal through the pulvinar"
+  },
+  {
+   "file": "img/mri_ax3_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -20.0,
+    3.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Old cavity, left temporal and parietal",
+     "px": [
+      1224.5,
+      898.0
+     ],
+     "w": [
+      -52.0,
+      -32.0,
+      10.0
+     ]
+    },
+    {
+     "t": "Pulvinar, left",
+     "px": [
+      914.3,
+      849.0
+     ],
+     "w": [
+      -14.0,
+      -26.0,
+      3.0
+     ]
+    },
+    {
+     "t": "Cortex, left occipital and temporal",
+     "px": [
+      1113.5,
+      1270.2
+     ],
+     "w": [
+      -38.4,
+      -77.6,
+      4.0
+     ]
+    }
+   ],
+   "note": "level of the pulvinar and the old cavity"
+  },
+  {
+   "file": "img/mri_ax26_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -20.0,
+    26.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Cortex, left angular gyrus",
+     "px": [
+      1100.4,
+      1191.8
+     ],
+     "w": [
+      -36.8,
+      -68.0,
+      29.6
+     ]
+    }
+   ],
+   "note": "level of the parietal lobes"
+  },
+  {
+   "file": "img/mri_cor_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -27.0,
+    8.0
+   ],
+   "size_px": [
+    1676,
+    1600
+   ],
+   "mm_per_px": 0.105,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Pulvinar, left",
+     "px": [
+      971.4,
+      847.6
+     ],
+     "w": [
+      -14,
+      -27,
+      3
+     ]
+    }
+   ],
+   "note": "coronal through the pulvinar"
+  },
+  {
+   "file": "img/mri_ax3_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -20.0,
+    3.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Old cavity, left temporal and parietal",
+     "px": [
+      1224.5,
+      898.0
+     ],
+     "w": [
+      -52.0,
+      -32.0,
+      10.0
+     ]
+    },
+    {
+     "t": "Pulvinar, left",
+     "px": [
+      914.3,
+      849.0
+     ],
+     "w": [
+      -14.0,
+      -26.0,
+      3.0
+     ]
+    },
+    {
+     "t": "Cortex, left occipital and temporal",
+     "px": [
+      1113.5,
+      1270.2
+     ],
+     "w": [
+      -38.4,
+      -77.6,
+      4.0
+     ]
+    }
+   ],
+   "note": "level of the pulvinar and the old cavity"
+  },
+  {
+   "file": "img/mri_ax26_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -20.0,
+    26.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Cortex, left angular gyrus",
+     "px": [
+      1100.4,
+      1191.8
+     ],
+     "w": [
+      -36.8,
+      -68.0,
+      29.6
+     ]
+    }
+   ],
+   "note": "level of the parietal lobes"
+  },
+  {
+   "file": "img/mri_cor_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -27.0,
+    8.0
+   ],
+   "size_px": [
+    1676,
+    1600
+   ],
+   "mm_per_px": 0.105,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Pulvinar, left",
+     "px": [
+      971.4,
+      847.6
+     ],
+     "w": [
+      -14,
+      -27,
+      3
+     ]
+    }
+   ],
+   "note": "coronal through the pulvinar"
+  },
+  {
+   "file": "img/mri_ax3_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -20.0,
+    3.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Old cavity, left temporal and parietal",
+     "px": [
+      1224.5,
+      898.0
+     ],
+     "w": [
+      -52.0,
+      -32.0,
+      10.0
+     ]
+    },
+    {
+     "t": "Pulvinar, left",
+     "px": [
+      914.3,
+      849.0
+     ],
+     "w": [
+      -14.0,
+      -26.0,
+      3.0
+     ]
+    },
+    {
+     "t": "Cortex, left occipital and temporal",
+     "px": [
+      1113.5,
+      1270.2
+     ],
+     "w": [
+      -38.4,
+      -77.6,
+      4.0
+     ]
+    }
+   ],
+   "note": "level of the pulvinar and the old cavity"
+  },
+  {
+   "file": "img/mri_ax26_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -20.0,
+    26.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Cortex, left angular gyrus",
+     "px": [
+      1100.4,
+      1191.8
+     ],
+     "w": [
+      -36.8,
+      -68.0,
+      29.6
+     ]
+    }
+   ],
+   "note": "level of the parietal lobes"
+  },
+  {
+   "file": "img/mri_cor_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -27.0,
+    8.0
+   ],
+   "size_px": [
+    1676,
+    1600
+   ],
+   "mm_per_px": 0.105,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Pulvinar, left",
+     "px": [
+      971.4,
+      847.6
+     ],
+     "w": [
+      -14,
+      -27,
+      3
+     ]
+    }
+   ],
+   "note": "coronal through the pulvinar"
+  },
+  {
+   "file": "img/mri_ax3_t1post.webp",
+   "study": "mri",
+   "series": "T1post",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -20.0,
+    3.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Old cavity, left temporal and parietal",
+     "px": [
+      1224.5,
+      898.0
+     ],
+     "w": [
+      -52.0,
+      -32.0,
+      10.0
+     ]
+    },
+    {
+     "t": "Pulvinar, left",
+     "px": [
+      914.3,
+      849.0
+     ],
+     "w": [
+      -14.0,
+      -26.0,
+      3.0
+     ]
+    },
+    {
+     "t": "Cortex, left occipital and temporal",
+     "px": [
+      1113.5,
+      1270.2
+     ],
+     "w": [
+      -38.4,
+      -77.6,
+      4.0
+     ]
+    }
+   ],
+   "note": "level of the pulvinar and the old cavity"
+  },
+  {
+   "file": "img/mri_ax26_t1post.webp",
+   "study": "mri",
+   "series": "T1post",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -20.0,
+    26.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Cortex, left angular gyrus",
+     "px": [
+      1100.4,
+      1191.8
+     ],
+     "w": [
+      -36.8,
+      -68.0,
+      29.6
+     ]
+    }
+   ],
+   "note": "level of the parietal lobes"
+  },
+  {
+   "file": "img/mri_cor_t1post.webp",
+   "study": "mri",
+   "series": "T1post",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -27.0,
+    8.0
+   ],
+   "size_px": [
+    1676,
+    1600
+   ],
+   "mm_per_px": 0.105,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Pulvinar, left",
+     "px": [
+      971.4,
+      847.6
+     ],
+     "w": [
+      -14,
+      -27,
+      3
+     ]
+    }
+   ],
+   "note": "coronal through the pulvinar"
+  }
+ ]
+}
