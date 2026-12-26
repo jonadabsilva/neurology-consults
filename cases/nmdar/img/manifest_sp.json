@@ -1,0 +1,649 @@
+{
+ "k_pelvis": {
+  "file": "img/k_pelvis.webp",
+  "series": [
+   "pelvis/t1in",
+   "pelvis/t1fs",
+   "pelvis/t1fspost",
+   "pelvis/t2ax",
+   "pelvis/t2sag",
+   "pelvis/t2cor"
+  ],
+  "size": [
+   3568,
+   2374
+  ],
+  "note": "a T1; b T1 with fat suppression; c the same after gadolinium; d axial, e sagittal, f coronal T2. Arrow: mass in the left ovary; second arrow in d: normal right ovary"
+ },
+ "k_pelvis_zoom": {
+  "file": "img/k_pelvis_zoom.webp",
+  "series": [
+   "pelvis/t1in",
+   "pelvis/t1in",
+   "pelvis/t1fs",
+   "pelvis/t1out",
+   "pelvis/t1fspost",
+   "pelvis/t2ax"
+  ],
+  "size": [
+   3568,
+   2374
+  ],
+  "note": "a calcium in the wall; b, c fat signal and its loss with fat suppression; d opposed phase, dark line where fat meets water; e thin wall enhances; f ovary with follicles around the mass"
+ },
+ "s_pelvis_t1in": {
+  "file": "img/s_pelvis_t1in.webp",
+  "series": "pelvis/t1in",
+  "plane": "ax",
+  "at": -1.4,
+  "size": [
+   2200,
+   1716
+  ],
+  "mm_per_px": 0.0909,
+  "window": [
+   450.0,
+   900
+  ],
+  "marks": {
+   "mass": [
+    [
+     1368.3,
+     1021.6
+    ]
+   ],
+   "calcium": [
+    [
+     1305.0,
+     902.3
+    ]
+   ],
+   "right_ovary": [
+    [
+     632.3,
+     889.2
+    ]
+   ]
+  }
+ },
+ "s_pelvis_t1in_zoom": {
+  "file": "img/s_pelvis_t1in_zoom.webp",
+  "series": "pelvis/t1in",
+  "plane": "ax",
+  "at": -0.6,
+  "size": [
+   1700,
+   1700
+  ],
+  "mm_per_px": 0.0353,
+  "window": [
+   450.0,
+   900
+  ],
+  "marks": {
+   "mass": [
+    [
+     849.5,
+     849.5
+    ]
+   ],
+   "calcium": [
+    [
+     686.4,
+     542.1
+    ]
+   ],
+   "right_ovary": [
+    [
+     -1046.3,
+     508.3
+    ]
+   ]
+  }
+ },
+ "s_pelvis_t1out": {
+  "file": "img/s_pelvis_t1out.webp",
+  "series": "pelvis/t1out",
+  "plane": "ax",
+  "at": -1.4,
+  "size": [
+   2200,
+   1716
+  ],
+  "mm_per_px": 0.0909,
+  "window": [
+   450.0,
+   900
+  ],
+  "marks": {
+   "mass": [
+    [
+     1368.3,
+     1021.6
+    ]
+   ],
+   "calcium": [
+    [
+     1305.0,
+     902.3
+    ]
+   ],
+   "right_ovary": [
+    [
+     632.3,
+     889.2
+    ]
+   ]
+  }
+ },
+ "s_pelvis_t1out_zoom": {
+  "file": "img/s_pelvis_t1out_zoom.webp",
+  "series": "pelvis/t1out",
+  "plane": "ax",
+  "at": -0.6,
+  "size": [
+   1700,
+   1700
+  ],
+  "mm_per_px": 0.0353,
+  "window": [
+   450.0,
+   900
+  ],
+  "marks": {
+   "mass": [
+    [
+     849.5,
+     849.5
+    ]
+   ],
+   "calcium": [
+    [
+     686.4,
+     542.1
+    ]
+   ],
+   "right_ovary": [
+    [
+     -1046.3,
+     508.3
+    ]
+   ]
+  }
+ },
+ "s_pelvis_t1fs": {
+  "file": "img/s_pelvis_t1fs.webp",
+  "series": "pelvis/t1fs",
+  "plane": "ax",
+  "at": -1.4,
+  "size": [
+   2200,
+   1716
+  ],
+  "mm_per_px": 0.0909,
+  "window": [
+   280.0,
+   560
+  ],
+  "marks": {
+   "mass": [
+    [
+     1368.3,
+     1021.6
+    ]
+   ],
+   "calcium": [
+    [
+     1305.0,
+     902.3
+    ]
+   ],
+   "right_ovary": [
+    [
+     632.3,
+     889.2
+    ]
+   ]
+  }
+ },
+ "s_pelvis_t1fs_zoom": {
+  "file": "img/s_pelvis_t1fs_zoom.webp",
+  "series": "pelvis/t1fs",
+  "plane": "ax",
+  "at": -0.6,
+  "size": [
+   1700,
+   1700
+  ],
+  "mm_per_px": 0.0353,
+  "window": [
+   280.0,
+   560
+  ],
+  "marks": {
+   "mass": [
+    [
+     849.5,
+     849.5
+    ]
+   ],
+   "calcium": [
+    [
+     686.4,
+     542.1
+    ]
+   ],
+   "right_ovary": [
+    [
+     -1046.3,
+     508.3
+    ]
+   ]
+  }
+ },
+ "s_pelvis_t1fspost": {
+  "file": "img/s_pelvis_t1fspost.webp",
+  "series": "pelvis/t1fspost",
+  "plane": "ax",
+  "at": 2.4,
+  "size": [
+   2200,
+   1716
+  ],
+  "mm_per_px": 0.0909,
+  "window": [
+   410.0,
+   820
+  ],
+  "marks": {
+   "mass": [
+    [
+     1368.3,
+     1021.6
+    ]
+   ],
+   "calcium": [
+    [
+     1305.0,
+     902.3
+    ]
+   ],
+   "right_ovary": [
+    [
+     632.3,
+     889.2
+    ]
+   ]
+  }
+ },
+ "s_pelvis_t1fspost_zoom": {
+  "file": "img/s_pelvis_t1fspost_zoom.webp",
+  "series": "pelvis/t1fspost",
+  "plane": "ax",
+  "at": -1.5,
+  "size": [
+   1700,
+   1700
+  ],
+  "mm_per_px": 0.0353,
+  "window": [
+   410.0,
+   820
+  ],
+  "marks": {
+   "mass": [
+    [
+     849.5,
+     849.5
+    ]
+   ],
+   "calcium": [
+    [
+     686.4,
+     542.1
+    ]
+   ],
+   "right_ovary": [
+    [
+     -1046.3,
+     508.3
+    ]
+   ]
+  }
+ },
+ "s_pelvis_t2ax": {
+  "file": "img/s_pelvis_t2ax.webp",
+  "series": "pelvis/t2ax",
+  "plane": "ax",
+  "at": 9.0,
+  "size": [
+   2200,
+   1716
+  ],
+  "mm_per_px": 0.0909,
+  "window": [
+   380.0,
+   760
+  ],
+  "marks": {
+   "mass": [
+    [
+     1368.3,
+     1021.6
+    ]
+   ],
+   "calcium": [
+    [
+     1305.0,
+     902.3
+    ]
+   ],
+   "right_ovary": [
+    [
+     632.3,
+     889.1
+    ]
+   ]
+  }
+ },
+ "s_pelvis_t2ax_zoom": {
+  "file": "img/s_pelvis_t2ax_zoom.webp",
+  "series": "pelvis/t2ax",
+  "plane": "ax",
+  "at": 9.4,
+  "size": [
+   1700,
+   1700
+  ],
+  "mm_per_px": 0.0353,
+  "window": [
+   380.0,
+   760
+  ],
+  "marks": {
+   "mass": [
+    [
+     849.5,
+     849.5
+    ]
+   ],
+   "calcium": [
+    [
+     686.4,
+     542.0
+    ]
+   ],
+   "right_ovary": [
+    [
+     -1046.2,
+     508.1
+    ]
+   ]
+  }
+ },
+ "s_pelvis_t2sag": {
+  "file": "img/s_pelvis_t2sag.webp",
+  "series": "pelvis/t2sag",
+  "plane": "sag",
+  "at": -20.0,
+  "size": [
+   2200,
+   2200
+  ],
+  "mm_per_px": 0.0818,
+  "window": [
+   340.0,
+   680
+  ],
+  "marks": {
+   "mass": [
+    [
+     1197.3,
+     1123.9
+    ]
+   ],
+   "calcium": [
+    [
+     1056.9,
+     1160.8
+    ]
+   ],
+   "right_ovary": [
+    [
+     1062.8,
+     1062.8
+    ]
+   ]
+  }
+ },
+ "s_pelvis_t2sag_zoom": {
+  "file": "img/s_pelvis_t2sag_zoom.webp",
+  "series": "pelvis/t2sag",
+  "plane": "sag",
+  "at": -20.0,
+  "size": [
+   1700,
+   1700
+  ],
+  "mm_per_px": 0.0353,
+  "window": [
+   340.0,
+   680
+  ],
+  "marks": {
+   "mass": [
+    [
+     849.5,
+     849.5
+    ]
+   ],
+   "calcium": [
+    [
+     524.1,
+     934.8
+    ]
+   ],
+   "right_ovary": [
+    [
+     537.8,
+     707.8
+    ]
+   ]
+  }
+ },
+ "s_pelvis_t2cor": {
+  "file": "img/s_pelvis_t2cor.webp",
+  "series": "pelvis/t2cor",
+  "plane": "cor",
+  "at": -55.1,
+  "size": [
+   2200,
+   1716
+  ],
+  "mm_per_px": 0.0909,
+  "window": [
+   340.0,
+   680
+  ],
+  "marks": {
+   "mass": [
+    [
+     1341.5,
+     879.3
+    ]
+   ],
+   "calcium": [
+    [
+     1277.9,
+     895.4
+    ]
+   ],
+   "right_ovary": [
+    [
+     604.5,
+     808.8
+    ]
+   ]
+  }
+ },
+ "s_pelvis_t2cor_zoom": {
+  "file": "img/s_pelvis_t2cor_zoom.webp",
+  "series": "pelvis/t2cor",
+  "plane": "cor",
+  "at": -58.0,
+  "size": [
+   1700,
+   1700
+  ],
+  "mm_per_px": 0.0353,
+  "window": [
+   340.0,
+   680
+  ],
+  "marks": {
+   "mass": [
+    [
+     849.5,
+     849.5
+    ]
+   ],
+   "calcium": [
+    [
+     685.8,
+     891.0
+    ]
+   ],
+   "right_ovary": [
+    [
+     -1048.8,
+     667.8
+    ]
+   ]
+  }
+ },
+ "s_pelvis_t1sagpost": {
+  "file": "img/s_pelvis_t1sagpost.webp",
+  "series": "pelvis/t1sagpost",
+  "plane": "sag",
+  "at": -20.0,
+  "size": [
+   2200,
+   2200
+  ],
+  "mm_per_px": 0.0818,
+  "window": [
+   425.0,
+   850
+  ],
+  "marks": {
+   "mass": [
+    [
+     1197.3,
+     1123.9
+    ]
+   ],
+   "calcium": [
+    [
+     1056.9,
+     1160.8
+    ]
+   ],
+   "right_ovary": [
+    [
+     1062.8,
+     1062.8
+    ]
+   ]
+  }
+ },
+ "s_pelvis_t1sagpost_zoom": {
+  "file": "img/s_pelvis_t1sagpost_zoom.webp",
+  "series": "pelvis/t1sagpost",
+  "plane": "sag",
+  "at": -20.0,
+  "size": [
+   1700,
+   1700
+  ],
+  "mm_per_px": 0.0353,
+  "window": [
+   425.0,
+   850
+  ],
+  "marks": {
+   "mass": [
+    [
+     849.5,
+     849.5
+    ]
+   ],
+   "calcium": [
+    [
+     524.1,
+     934.8
+    ]
+   ],
+   "right_ovary": [
+    [
+     537.8,
+     707.8
+    ]
+   ]
+  }
+ },
+ "s_us_left": {
+  "file": "img/s_us_left.webp",
+  "series": "pelvis_us/us",
+  "size": [
+   2400,
+   1653
+  ],
+  "mm_per_px": 0.0987,
+  "marks": {
+   "ov": [
+    [
+     1361.7,
+     1086.3
+    ]
+   ],
+   "nod": [
+    [
+     1387.0,
+     1041.7
+    ]
+   ],
+   "shadow": [
+    [
+     1407.3,
+     1339.7
+    ]
+   ]
+  }
+ },
+ "s_us_right": {
+  "file": "img/s_us_right.webp",
+  "series": "pelvis_us/us",
+  "size": [
+   2400,
+   1653
+  ],
+  "mm_per_px": 0.0987,
+  "marks": {
+   "ov": [
+    [
+     1017.0,
+     1055.9
+    ]
+   ]
+  }
+ },
+ "k_us": {
+  "file": "img/k_us.webp",
+  "series": "pelvis_us/us",
+  "size": [
+   3600,
+   1236
+  ],
+  "note": "a left ovary 3.4 x 2.8 cm with a bright nodule and its shadow (arrow); b right ovary 2.9 x 1.8 cm with follicles"
+ }
+}
