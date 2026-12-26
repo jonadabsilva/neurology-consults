@@ -1,0 +1,1823 @@
+{
+ "case": "cvst",
+ "part": "mr",
+ "frame": "all files with the same plane, centre and size are co-registered pixel by pixel",
+ "panels": [
+  {
+   "file": "img/mri_ax_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    40.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hemorrhage, right frontal and parietal",
+     "px": [
+      653.1,
+      800.0
+     ],
+     "w": [
+      18,
+      -18,
+      40
+     ]
+    },
+    {
+     "t": "Edema",
+     "px": [
+      555.1,
+      636.7
+     ],
+     "w": [
+      30,
+      2,
+      36
+     ]
+    }
+   ],
+   "note": "through the hemorrhage"
+  },
+  {
+   "file": "img/mri_axlow_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -40.0,
+    -14.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Right transverse sinus",
+     "px": [
+      604.1,
+      1142.9
+     ],
+     "w": [
+      24,
+      -82,
+      -14
+     ]
+    },
+    {
+     "t": "Left transverse sinus (open)",
+     "px": [
+      1044.9,
+      1110.2
+     ],
+     "w": [
+      -30,
+      -78,
+      -14
+     ]
+    }
+   ],
+   "note": "level of the transverse sinuses"
+  },
+  {
+   "file": "img/mri_axv_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "ax",
+   "center_mm": [
+    18.0,
+    -44.0,
+    47.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.0625,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Clotted cortical vein",
+     "px": [
+      752.0,
+      960.0
+     ],
+     "w": [
+      21,
+      -54,
+      47
+     ]
+    }
+   ],
+   "note": "clotted cortical vein, zoom"
+  },
+  {
+   "file": "img/mri_cor_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -17.0,
+    32.0
+   ],
+   "size_px": [
+    1680,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hemorrhage",
+     "px": [
+      640.0,
+      700.0
+     ],
+     "w": [
+      20,
+      -17,
+      42
+     ]
+    }
+   ],
+   "note": "coronal through the hemorrhage"
+  },
+  {
+   "file": "img/mri_delta_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -66.0,
+    34.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.0625,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Superior sagittal sinus",
+     "px": [
+      784.0,
+      416.0
+     ],
+     "w": [
+      1,
+      -66,
+      58
+     ]
+    }
+   ],
+   "note": "coronal through the superior sagittal sinus, zoom"
+  },
+  {
+   "file": "img/mri_sag_flair.webp",
+   "study": "mri",
+   "series": "FLAIR",
+   "plane": "sag",
+   "center_mm": [
+    1.0,
+    -18.0,
+    8.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    580.0
+   ],
+   "left_of_picture": "anterior",
+   "findings": [
+    {
+     "t": "Superior sagittal sinus",
+     "px": [
+      1142.9,
+      359.2
+     ],
+     "w": [
+      1,
+      -60,
+      62
+     ]
+    }
+   ],
+   "note": "midsagittal"
+  },
+  {
+   "file": "img/mri_ax_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    40.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hemorrhage, right frontal and parietal",
+     "px": [
+      653.1,
+      800.0
+     ],
+     "w": [
+      18,
+      -18,
+      40
+     ]
+    },
+    {
+     "t": "Edema",
+     "px": [
+      555.1,
+      636.7
+     ],
+     "w": [
+      30,
+      2,
+      36
+     ]
+    }
+   ],
+   "note": "through the hemorrhage"
+  },
+  {
+   "file": "img/mri_axlow_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -40.0,
+    -14.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Right transverse sinus",
+     "px": [
+      604.1,
+      1142.9
+     ],
+     "w": [
+      24,
+      -82,
+      -14
+     ]
+    },
+    {
+     "t": "Left transverse sinus (open)",
+     "px": [
+      1044.9,
+      1110.2
+     ],
+     "w": [
+      -30,
+      -78,
+      -14
+     ]
+    }
+   ],
+   "note": "level of the transverse sinuses"
+  },
+  {
+   "file": "img/mri_axv_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "ax",
+   "center_mm": [
+    18.0,
+    -44.0,
+    47.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.0625,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Clotted cortical vein",
+     "px": [
+      752.0,
+      960.0
+     ],
+     "w": [
+      21,
+      -54,
+      47
+     ]
+    }
+   ],
+   "note": "clotted cortical vein, zoom"
+  },
+  {
+   "file": "img/mri_cor_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -17.0,
+    32.0
+   ],
+   "size_px": [
+    1680,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hemorrhage",
+     "px": [
+      640.0,
+      700.0
+     ],
+     "w": [
+      20,
+      -17,
+      42
+     ]
+    }
+   ],
+   "note": "coronal through the hemorrhage"
+  },
+  {
+   "file": "img/mri_delta_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -66.0,
+    34.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.0625,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Superior sagittal sinus",
+     "px": [
+      784.0,
+      416.0
+     ],
+     "w": [
+      1,
+      -66,
+      58
+     ]
+    }
+   ],
+   "note": "coronal through the superior sagittal sinus, zoom"
+  },
+  {
+   "file": "img/mri_sag_dwi.webp",
+   "study": "mri",
+   "series": "DWI",
+   "plane": "sag",
+   "center_mm": [
+    1.0,
+    -18.0,
+    8.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    800.0
+   ],
+   "left_of_picture": "anterior",
+   "findings": [
+    {
+     "t": "Superior sagittal sinus",
+     "px": [
+      1142.9,
+      359.2
+     ],
+     "w": [
+      1,
+      -60,
+      62
+     ]
+    }
+   ],
+   "note": "midsagittal"
+  },
+  {
+   "file": "img/mri_ax_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    40.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hemorrhage, right frontal and parietal",
+     "px": [
+      653.1,
+      800.0
+     ],
+     "w": [
+      18,
+      -18,
+      40
+     ]
+    },
+    {
+     "t": "Edema",
+     "px": [
+      555.1,
+      636.7
+     ],
+     "w": [
+      30,
+      2,
+      36
+     ]
+    }
+   ],
+   "note": "through the hemorrhage"
+  },
+  {
+   "file": "img/mri_axlow_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -40.0,
+    -14.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Right transverse sinus",
+     "px": [
+      604.1,
+      1142.9
+     ],
+     "w": [
+      24,
+      -82,
+      -14
+     ]
+    },
+    {
+     "t": "Left transverse sinus (open)",
+     "px": [
+      1044.9,
+      1110.2
+     ],
+     "w": [
+      -30,
+      -78,
+      -14
+     ]
+    }
+   ],
+   "note": "level of the transverse sinuses"
+  },
+  {
+   "file": "img/mri_axv_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "ax",
+   "center_mm": [
+    18.0,
+    -44.0,
+    47.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.0625,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Clotted cortical vein",
+     "px": [
+      752.0,
+      960.0
+     ],
+     "w": [
+      21,
+      -54,
+      47
+     ]
+    }
+   ],
+   "note": "clotted cortical vein, zoom"
+  },
+  {
+   "file": "img/mri_cor_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -17.0,
+    32.0
+   ],
+   "size_px": [
+    1680,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hemorrhage",
+     "px": [
+      640.0,
+      700.0
+     ],
+     "w": [
+      20,
+      -17,
+      42
+     ]
+    }
+   ],
+   "note": "coronal through the hemorrhage"
+  },
+  {
+   "file": "img/mri_delta_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -66.0,
+    34.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.0625,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Superior sagittal sinus",
+     "px": [
+      784.0,
+      416.0
+     ],
+     "w": [
+      1,
+      -66,
+      58
+     ]
+    }
+   ],
+   "note": "coronal through the superior sagittal sinus, zoom"
+  },
+  {
+   "file": "img/mri_sag_adc.webp",
+   "study": "mri",
+   "series": "ADC",
+   "plane": "sag",
+   "center_mm": [
+    1.0,
+    -18.0,
+    8.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.1,
+    1.8
+   ],
+   "left_of_picture": "anterior",
+   "findings": [
+    {
+     "t": "Superior sagittal sinus",
+     "px": [
+      1142.9,
+      359.2
+     ],
+     "w": [
+      1,
+      -60,
+      62
+     ]
+    }
+   ],
+   "note": "midsagittal"
+  },
+  {
+   "file": "img/mri_ax_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    40.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hemorrhage, right frontal and parietal",
+     "px": [
+      653.1,
+      800.0
+     ],
+     "w": [
+      18,
+      -18,
+      40
+     ]
+    },
+    {
+     "t": "Edema",
+     "px": [
+      555.1,
+      636.7
+     ],
+     "w": [
+      30,
+      2,
+      36
+     ]
+    }
+   ],
+   "note": "through the hemorrhage"
+  },
+  {
+   "file": "img/mri_axlow_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -40.0,
+    -14.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Right transverse sinus",
+     "px": [
+      604.1,
+      1142.9
+     ],
+     "w": [
+      24,
+      -82,
+      -14
+     ]
+    },
+    {
+     "t": "Left transverse sinus (open)",
+     "px": [
+      1044.9,
+      1110.2
+     ],
+     "w": [
+      -30,
+      -78,
+      -14
+     ]
+    }
+   ],
+   "note": "level of the transverse sinuses"
+  },
+  {
+   "file": "img/mri_axv_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "ax",
+   "center_mm": [
+    18.0,
+    -44.0,
+    47.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.0625,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Clotted cortical vein",
+     "px": [
+      752.0,
+      960.0
+     ],
+     "w": [
+      21,
+      -54,
+      47
+     ]
+    }
+   ],
+   "note": "clotted cortical vein, zoom"
+  },
+  {
+   "file": "img/mri_cor_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -17.0,
+    32.0
+   ],
+   "size_px": [
+    1680,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hemorrhage",
+     "px": [
+      640.0,
+      700.0
+     ],
+     "w": [
+      20,
+      -17,
+      42
+     ]
+    }
+   ],
+   "note": "coronal through the hemorrhage"
+  },
+  {
+   "file": "img/mri_delta_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -66.0,
+    34.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.0625,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Superior sagittal sinus",
+     "px": [
+      784.0,
+      416.0
+     ],
+     "w": [
+      1,
+      -66,
+      58
+     ]
+    }
+   ],
+   "note": "coronal through the superior sagittal sinus, zoom"
+  },
+  {
+   "file": "img/mri_sag_swi.webp",
+   "study": "mri",
+   "series": "SWI",
+   "plane": "sag",
+   "center_mm": [
+    1.0,
+    -18.0,
+    8.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    430.0
+   ],
+   "left_of_picture": "anterior",
+   "findings": [
+    {
+     "t": "Superior sagittal sinus",
+     "px": [
+      1142.9,
+      359.2
+     ],
+     "w": [
+      1,
+      -60,
+      62
+     ]
+    }
+   ],
+   "note": "midsagittal"
+  },
+  {
+   "file": "img/mri_ax_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    40.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hemorrhage, right frontal and parietal",
+     "px": [
+      653.1,
+      800.0
+     ],
+     "w": [
+      18,
+      -18,
+      40
+     ]
+    },
+    {
+     "t": "Edema",
+     "px": [
+      555.1,
+      636.7
+     ],
+     "w": [
+      30,
+      2,
+      36
+     ]
+    }
+   ],
+   "note": "through the hemorrhage"
+  },
+  {
+   "file": "img/mri_axlow_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -40.0,
+    -14.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Right transverse sinus",
+     "px": [
+      604.1,
+      1142.9
+     ],
+     "w": [
+      24,
+      -82,
+      -14
+     ]
+    },
+    {
+     "t": "Left transverse sinus (open)",
+     "px": [
+      1044.9,
+      1110.2
+     ],
+     "w": [
+      -30,
+      -78,
+      -14
+     ]
+    }
+   ],
+   "note": "level of the transverse sinuses"
+  },
+  {
+   "file": "img/mri_axv_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "ax",
+   "center_mm": [
+    18.0,
+    -44.0,
+    47.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.0625,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Clotted cortical vein",
+     "px": [
+      752.0,
+      960.0
+     ],
+     "w": [
+      21,
+      -54,
+      47
+     ]
+    }
+   ],
+   "note": "clotted cortical vein, zoom"
+  },
+  {
+   "file": "img/mri_cor_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -17.0,
+    32.0
+   ],
+   "size_px": [
+    1680,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hemorrhage",
+     "px": [
+      640.0,
+      700.0
+     ],
+     "w": [
+      20,
+      -17,
+      42
+     ]
+    }
+   ],
+   "note": "coronal through the hemorrhage"
+  },
+  {
+   "file": "img/mri_delta_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -66.0,
+    34.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.0625,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Superior sagittal sinus",
+     "px": [
+      784.0,
+      416.0
+     ],
+     "w": [
+      1,
+      -66,
+      58
+     ]
+    }
+   ],
+   "note": "coronal through the superior sagittal sinus, zoom"
+  },
+  {
+   "file": "img/mri_sag_t2.webp",
+   "study": "mri",
+   "series": "T2",
+   "plane": "sag",
+   "center_mm": [
+    1.0,
+    -18.0,
+    8.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    760.0
+   ],
+   "left_of_picture": "anterior",
+   "findings": [
+    {
+     "t": "Superior sagittal sinus",
+     "px": [
+      1142.9,
+      359.2
+     ],
+     "w": [
+      1,
+      -60,
+      62
+     ]
+    }
+   ],
+   "note": "midsagittal"
+  },
+  {
+   "file": "img/mri_ax_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    40.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hemorrhage, right frontal and parietal",
+     "px": [
+      653.1,
+      800.0
+     ],
+     "w": [
+      18,
+      -18,
+      40
+     ]
+    },
+    {
+     "t": "Edema",
+     "px": [
+      555.1,
+      636.7
+     ],
+     "w": [
+      30,
+      2,
+      36
+     ]
+    }
+   ],
+   "note": "through the hemorrhage"
+  },
+  {
+   "file": "img/mri_axlow_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -40.0,
+    -14.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Right transverse sinus",
+     "px": [
+      604.1,
+      1142.9
+     ],
+     "w": [
+      24,
+      -82,
+      -14
+     ]
+    },
+    {
+     "t": "Left transverse sinus (open)",
+     "px": [
+      1044.9,
+      1110.2
+     ],
+     "w": [
+      -30,
+      -78,
+      -14
+     ]
+    }
+   ],
+   "note": "level of the transverse sinuses"
+  },
+  {
+   "file": "img/mri_axv_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "ax",
+   "center_mm": [
+    18.0,
+    -44.0,
+    47.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.0625,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Clotted cortical vein",
+     "px": [
+      752.0,
+      960.0
+     ],
+     "w": [
+      21,
+      -54,
+      47
+     ]
+    }
+   ],
+   "note": "clotted cortical vein, zoom"
+  },
+  {
+   "file": "img/mri_cor_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -17.0,
+    32.0
+   ],
+   "size_px": [
+    1680,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hemorrhage",
+     "px": [
+      640.0,
+      700.0
+     ],
+     "w": [
+      20,
+      -17,
+      42
+     ]
+    }
+   ],
+   "note": "coronal through the hemorrhage"
+  },
+  {
+   "file": "img/mri_delta_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -66.0,
+    34.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.0625,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Superior sagittal sinus",
+     "px": [
+      784.0,
+      416.0
+     ],
+     "w": [
+      1,
+      -66,
+      58
+     ]
+    }
+   ],
+   "note": "coronal through the superior sagittal sinus, zoom"
+  },
+  {
+   "file": "img/mri_sag_t1.webp",
+   "study": "mri",
+   "series": "T1",
+   "plane": "sag",
+   "center_mm": [
+    1.0,
+    -18.0,
+    8.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "anterior",
+   "findings": [
+    {
+     "t": "Superior sagittal sinus",
+     "px": [
+      1142.9,
+      359.2
+     ],
+     "w": [
+      1,
+      -60,
+      62
+     ]
+    }
+   ],
+   "note": "midsagittal"
+  },
+  {
+   "file": "img/mri_ax_t1post.webp",
+   "study": "mri",
+   "series": "T1post",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -18.0,
+    40.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hemorrhage, right frontal and parietal",
+     "px": [
+      653.1,
+      800.0
+     ],
+     "w": [
+      18,
+      -18,
+      40
+     ]
+    },
+    {
+     "t": "Edema",
+     "px": [
+      555.1,
+      636.7
+     ],
+     "w": [
+      30,
+      2,
+      36
+     ]
+    }
+   ],
+   "note": "through the hemorrhage"
+  },
+  {
+   "file": "img/mri_axlow_t1post.webp",
+   "study": "mri",
+   "series": "T1post",
+   "plane": "ax",
+   "center_mm": [
+    0.0,
+    -40.0,
+    -14.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Right transverse sinus",
+     "px": [
+      604.1,
+      1142.9
+     ],
+     "w": [
+      24,
+      -82,
+      -14
+     ]
+    },
+    {
+     "t": "Left transverse sinus (open)",
+     "px": [
+      1044.9,
+      1110.2
+     ],
+     "w": [
+      -30,
+      -78,
+      -14
+     ]
+    }
+   ],
+   "note": "level of the transverse sinuses"
+  },
+  {
+   "file": "img/mri_axv_t1post.webp",
+   "study": "mri",
+   "series": "T1post",
+   "plane": "ax",
+   "center_mm": [
+    18.0,
+    -44.0,
+    47.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.0625,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Clotted cortical vein",
+     "px": [
+      752.0,
+      960.0
+     ],
+     "w": [
+      21,
+      -54,
+      47
+     ]
+    }
+   ],
+   "note": "clotted cortical vein, zoom"
+  },
+  {
+   "file": "img/mri_cor_t1post.webp",
+   "study": "mri",
+   "series": "T1post",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -17.0,
+    32.0
+   ],
+   "size_px": [
+    1680,
+    1600
+   ],
+   "mm_per_px": 0.1,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Hemorrhage",
+     "px": [
+      640.0,
+      700.0
+     ],
+     "w": [
+      20,
+      -17,
+      42
+     ]
+    }
+   ],
+   "note": "coronal through the hemorrhage"
+  },
+  {
+   "file": "img/mri_delta_t1post.webp",
+   "study": "mri",
+   "series": "T1post",
+   "plane": "cor",
+   "center_mm": [
+    0.0,
+    -66.0,
+    34.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.0625,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "patient's right",
+   "findings": [
+    {
+     "t": "Superior sagittal sinus",
+     "px": [
+      784.0,
+      416.0
+     ],
+     "w": [
+      1,
+      -66,
+      58
+     ]
+    }
+   ],
+   "note": "coronal through the superior sagittal sinus, zoom"
+  },
+  {
+   "file": "img/mri_sag_t1post.webp",
+   "study": "mri",
+   "series": "T1post",
+   "plane": "sag",
+   "center_mm": [
+    1.0,
+    -18.0,
+    8.0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.1225,
+   "window": [
+    0.0,
+    0.9
+   ],
+   "left_of_picture": "anterior",
+   "findings": [
+    {
+     "t": "Superior sagittal sinus",
+     "px": [
+      1142.9,
+      359.2
+     ],
+     "w": [
+      1,
+      -60,
+      62
+     ]
+    }
+   ],
+   "note": "midsagittal"
+  },
+  {
+   "file": "img/mrv_front.webp",
+   "study": "mrv",
+   "series": "MRV maximum intensity projection",
+   "plane": "front",
+   "rotation_deg": [
+    0,
+    0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.11,
+   "left_of_picture": "patient's right",
+   "findings": []
+  },
+  {
+   "file": "img/mrv_lateral.webp",
+   "study": "mrv",
+   "series": "MRV maximum intensity projection",
+   "plane": "lateral",
+   "rotation_deg": [
+    90,
+    0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.11,
+   "left_of_picture": "anterior",
+   "findings": []
+  },
+  {
+   "file": "img/mrv_oblique.webp",
+   "study": "mrv",
+   "series": "MRV maximum intensity projection",
+   "plane": "oblique",
+   "rotation_deg": [
+    40,
+    0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.11,
+   "left_of_picture": "patient's right, front",
+   "findings": []
+  },
+  {
+   "file": "img/mrv_top.webp",
+   "study": "mrv",
+   "series": "MRV maximum intensity projection",
+   "plane": "top",
+   "rotation_deg": [
+    0,
+    65
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.11,
+   "left_of_picture": "patient's right",
+   "findings": []
+  },
+  {
+   "file": "img/mrv_normal_front.webp",
+   "study": "normal comparison",
+   "series": "MRV maximum intensity projection",
+   "plane": "front",
+   "rotation_deg": [
+    0,
+    0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.11,
+   "left_of_picture": "patient's right",
+   "findings": []
+  },
+  {
+   "file": "img/mrv_normal_lateral.webp",
+   "study": "normal comparison",
+   "series": "MRV maximum intensity projection",
+   "plane": "lateral",
+   "rotation_deg": [
+    90,
+    0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.11,
+   "left_of_picture": "anterior",
+   "findings": []
+  },
+  {
+   "file": "img/mrv_normal_oblique.webp",
+   "study": "normal comparison",
+   "series": "MRV maximum intensity projection",
+   "plane": "oblique",
+   "rotation_deg": [
+    40,
+    0
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.11,
+   "left_of_picture": "patient's right, front",
+   "findings": []
+  },
+  {
+   "file": "img/mrv_normal_top.webp",
+   "study": "normal comparison",
+   "series": "MRV maximum intensity projection",
+   "plane": "top",
+   "rotation_deg": [
+    0,
+    65
+   ],
+   "size_px": [
+    1600,
+    1600
+   ],
+   "mm_per_px": 0.11,
+   "left_of_picture": "patient's right",
+   "findings": []
+  }
+ ]
+}

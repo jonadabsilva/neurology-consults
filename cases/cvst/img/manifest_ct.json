@@ -1,0 +1,3047 @@
+[
+ {
+  "file": "img/rot3d/v_{n}.webp",
+  "study": "ctv",
+  "series": "r3d",
+  "frames": 72,
+  "step_deg": 5,
+  "w": 1200,
+  "h": 1080,
+  "mm_per_px": 0.1708,
+  "findings": [
+   {
+    "id": "sss",
+    "frames": {
+     "1": [
+      600.3,
+      392.1
+     ],
+     "10": [
+      891.5,
+      417.3
+     ],
+     "19": [
+      1012.0,
+      477.8
+     ],
+     "28": [
+      891.1,
+      538.4
+     ],
+     "37": [
+      599.7,
+      563.4
+     ],
+     "46": [
+      308.5,
+      538.3
+     ],
+     "55": [
+      188.0,
+      477.7
+     ],
+     "64": [
+      308.9,
+      417.2
+     ]
+    }
+   },
+   {
+    "id": "rts",
+    "frames": {
+     "1": [
+      389.4,
+      663.3
+     ],
+     "10": [
+      715.8,
+      655.1
+     ],
+     "19": [
+      974.3,
+      697.3
+     ],
+     "28": [
+      1013.6,
+      765.2
+     ],
+     "37": [
+      810.6,
+      819.0
+     ],
+     "46": [
+      484.2,
+      827.1
+     ],
+     "55": [
+      225.7,
+      784.9
+     ],
+     "64": [
+      186.4,
+      717.1
+     ]
+    }
+   },
+   {
+    "id": "cord",
+    "frames": {
+     "1": [
+      448.2,
+      248.0
+     ],
+     "10": [
+      660.2,
+      240.1
+     ],
+     "19": [
+      836.9,
+      265.7
+     ],
+     "28": [
+      874.8,
+      309.8
+     ],
+     "37": [
+      751.8,
+      346.5
+     ],
+     "46": [
+      539.8,
+      354.4
+     ],
+     "55": [
+      363.1,
+      328.8
+     ],
+     "64": [
+      325.2,
+      284.8
+     ]
+    }
+   }
+  ],
+  "note": "shaded surface of the filled vessels, bone removed. Frame 01 from the front (her right side on the left of the picture), 19 from her left, 37 from behind, 55 from her right"
+ },
+ {
+  "file": "img/ctv_3d_front.webp",
+  "study": "ctv",
+  "series": "r3d",
+  "plane": "3d",
+  "camera": {
+   "azimuth": 0,
+   "elevation": 8,
+   "center": [
+    0,
+    -18,
+    10
+   ],
+   "fov_mm": 205
+  },
+  "w": 2000,
+  "h": 1800,
+  "mm_per_px": 0.1025,
+  "window": null,
+  "findings": [
+   {
+    "id": "sss",
+    "x": 1000.5,
+    "y": 699.4
+   },
+   {
+    "id": "rts",
+    "x": 648.9,
+    "y": 1152.6
+   },
+   {
+    "id": "cord",
+    "x": 747.1,
+    "y": 435.5
+   }
+  ],
+  "note": "shaded surface of the filled vessels"
+ },
+ {
+  "file": "img/ctv_3d_front_clot.webp",
+  "study": "ctv",
+  "series": "r3d",
+  "plane": "3d",
+  "camera": {
+   "azimuth": 0,
+   "elevation": 8,
+   "center": [
+    0,
+    -18,
+    10
+   ],
+   "fov_mm": 205
+  },
+  "w": 2000,
+  "h": 1800,
+  "mm_per_px": 0.1025,
+  "window": null,
+  "findings": [
+   {
+    "id": "sss",
+    "x": 1000.5,
+    "y": 699.4
+   },
+   {
+    "id": "rts",
+    "x": 648.9,
+    "y": 1152.6
+   },
+   {
+    "id": "cord",
+    "x": 747.1,
+    "y": 435.5
+   }
+  ],
+  "note": "shaded surface, closed segments and the clotted surface vein in crimson"
+ },
+ {
+  "file": "img/ctv_3d_back.webp",
+  "study": "ctv",
+  "series": "r3d",
+  "plane": "3d",
+  "camera": {
+   "azimuth": 180,
+   "elevation": 12,
+   "center": [
+    0,
+    -18,
+    10
+   ],
+   "fov_mm": 205
+  },
+  "w": 2000,
+  "h": 1800,
+  "mm_per_px": 0.1025,
+  "window": null,
+  "findings": [
+   {
+    "id": "sss",
+    "x": 999.5,
+    "y": 939.1
+   },
+   {
+    "id": "rts",
+    "x": 1351.1,
+    "y": 1365.0
+   },
+   {
+    "id": "cord",
+    "x": 1252.9,
+    "y": 577.5
+   }
+  ],
+  "note": "shaded surface of the filled vessels"
+ },
+ {
+  "file": "img/ctv_3d_back_clot.webp",
+  "study": "ctv",
+  "series": "r3d",
+  "plane": "3d",
+  "camera": {
+   "azimuth": 180,
+   "elevation": 12,
+   "center": [
+    0,
+    -18,
+    10
+   ],
+   "fov_mm": 205
+  },
+  "w": 2000,
+  "h": 1800,
+  "mm_per_px": 0.1025,
+  "window": null,
+  "findings": [
+   {
+    "id": "sss",
+    "x": 999.5,
+    "y": 939.1
+   },
+   {
+    "id": "rts",
+    "x": 1351.1,
+    "y": 1365.0
+   },
+   {
+    "id": "cord",
+    "x": 1252.9,
+    "y": 577.5
+   }
+  ],
+  "note": "shaded surface, closed segments and the clotted surface vein in crimson"
+ },
+ {
+  "file": "img/ctv_3d_right.webp",
+  "study": "ctv",
+  "series": "r3d",
+  "plane": "3d",
+  "camera": {
+   "azimuth": -90,
+   "elevation": 8,
+   "center": [
+    0,
+    -18,
+    10
+   ],
+   "fov_mm": 205
+  },
+  "w": 2000,
+  "h": 1800,
+  "mm_per_px": 0.1025,
+  "window": null,
+  "findings": [
+   {
+    "id": "sss",
+    "x": 313.3,
+    "y": 795.0
+   },
+   {
+    "id": "rts",
+    "x": 376.1,
+    "y": 1288.2
+   },
+   {
+    "id": "cord",
+    "x": 605.2,
+    "y": 525.6
+   }
+  ],
+  "note": "shaded surface of the filled vessels"
+ },
+ {
+  "file": "img/ctv_3d_right_clot.webp",
+  "study": "ctv",
+  "series": "r3d",
+  "plane": "3d",
+  "camera": {
+   "azimuth": -90,
+   "elevation": 8,
+   "center": [
+    0,
+    -18,
+    10
+   ],
+   "fov_mm": 205
+  },
+  "w": 2000,
+  "h": 1800,
+  "mm_per_px": 0.1025,
+  "window": null,
+  "findings": [
+   {
+    "id": "sss",
+    "x": 313.3,
+    "y": 795.0
+   },
+   {
+    "id": "rts",
+    "x": 376.1,
+    "y": 1288.2
+   },
+   {
+    "id": "cord",
+    "x": 605.2,
+    "y": 525.6
+   }
+  ],
+  "note": "shaded surface, closed segments and the clotted surface vein in crimson"
+ },
+ {
+  "file": "img/ctv_3d_left.webp",
+  "study": "ctv",
+  "series": "r3d",
+  "plane": "3d",
+  "camera": {
+   "azimuth": 90,
+   "elevation": 8,
+   "center": [
+    0,
+    -18,
+    10
+   ],
+   "fov_mm": 205
+  },
+  "w": 2000,
+  "h": 1800,
+  "mm_per_px": 0.1025,
+  "window": null,
+  "findings": [
+   {
+    "id": "sss",
+    "x": 1686.7,
+    "y": 795.1
+   },
+   {
+    "id": "rts",
+    "x": 1623.9,
+    "y": 1190.5
+   },
+   {
+    "id": "cord",
+    "x": 1394.8,
+    "y": 455.2
+   }
+  ],
+  "note": "shaded surface of the filled vessels"
+ },
+ {
+  "file": "img/ctv_3d_left_clot.webp",
+  "study": "ctv",
+  "series": "r3d",
+  "plane": "3d",
+  "camera": {
+   "azimuth": 90,
+   "elevation": 8,
+   "center": [
+    0,
+    -18,
+    10
+   ],
+   "fov_mm": 205
+  },
+  "w": 2000,
+  "h": 1800,
+  "mm_per_px": 0.1025,
+  "window": null,
+  "findings": [
+   {
+    "id": "sss",
+    "x": 1686.7,
+    "y": 795.1
+   },
+   {
+    "id": "rts",
+    "x": 1623.9,
+    "y": 1190.5
+   },
+   {
+    "id": "cord",
+    "x": 1394.8,
+    "y": 455.2
+   }
+  ],
+  "note": "shaded surface, closed segments and the clotted surface vein in crimson"
+ },
+ {
+  "file": "img/ctv_3d_top.webp",
+  "study": "ctv",
+  "series": "r3d",
+  "plane": "3d",
+  "camera": {
+   "azimuth": 180,
+   "elevation": 80,
+   "center": [
+    0,
+    -18,
+    10
+   ],
+   "fov_mm": 205
+  },
+  "w": 2000,
+  "h": 1800,
+  "mm_per_px": 0.1025,
+  "window": null,
+  "findings": [
+   {
+    "id": "sss",
+    "x": 999.5,
+    "y": 1557.9
+   },
+   {
+    "id": "rts",
+    "x": 1351.1,
+    "y": 1573.9
+   },
+   {
+    "id": "cord",
+    "x": 1252.9,
+    "y": 1217.0
+   }
+  ],
+  "note": "shaded surface of the filled vessels"
+ },
+ {
+  "file": "img/ctv_3d_top_clot.webp",
+  "study": "ctv",
+  "series": "r3d",
+  "plane": "3d",
+  "camera": {
+   "azimuth": 180,
+   "elevation": 80,
+   "center": [
+    0,
+    -18,
+    10
+   ],
+   "fov_mm": 205
+  },
+  "w": 2000,
+  "h": 1800,
+  "mm_per_px": 0.1025,
+  "window": null,
+  "findings": [
+   {
+    "id": "sss",
+    "x": 999.5,
+    "y": 1557.9
+   },
+   {
+    "id": "rts",
+    "x": 1351.1,
+    "y": 1573.9
+   },
+   {
+    "id": "cord",
+    "x": 1252.9,
+    "y": 1217.0
+   }
+  ],
+  "note": "shaded surface, closed segments and the clotted surface vein in crimson"
+ },
+ {
+  "file": "img/ctv_3d_oblique.webp",
+  "study": "ctv",
+  "series": "r3d",
+  "plane": "3d",
+  "camera": {
+   "azimuth": -140,
+   "elevation": 25,
+   "center": [
+    0,
+    -18,
+    10
+   ],
+   "fov_mm": 205
+  },
+  "w": 2000,
+  "h": 1800,
+  "mm_per_px": 0.1025,
+  "window": null,
+  "findings": [
+   {
+    "id": "sss",
+    "x": 558.2,
+    "y": 1026.1
+   },
+   {
+    "id": "rts",
+    "x": 867.9,
+    "y": 1508.0
+   },
+   {
+    "id": "cord",
+    "x": 940.0,
+    "y": 721.7
+   }
+  ],
+  "note": "shaded surface of the filled vessels"
+ },
+ {
+  "file": "img/ctv_3d_oblique_clot.webp",
+  "study": "ctv",
+  "series": "r3d",
+  "plane": "3d",
+  "camera": {
+   "azimuth": -140,
+   "elevation": 25,
+   "center": [
+    0,
+    -18,
+    10
+   ],
+   "fov_mm": 205
+  },
+  "w": 2000,
+  "h": 1800,
+  "mm_per_px": 0.1025,
+  "window": null,
+  "findings": [
+   {
+    "id": "sss",
+    "x": 558.2,
+    "y": 1026.1
+   },
+   {
+    "id": "rts",
+    "x": 867.9,
+    "y": 1508.0
+   },
+   {
+    "id": "cord",
+    "x": 940.0,
+    "y": 721.7
+   }
+  ],
+  "note": "shaded surface, closed segments and the clotted surface vein in crimson"
+ },
+ {
+  "file": "img/ct_ax_ts.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   -28.4
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem",
+    "t": "Hemorrhage beside the midline, right frontal and parietal lobes",
+    "x": 564.5,
+    "y": 985.5,
+    "off_plane_mm": 69.5
+   },
+   {
+    "id": "edema",
+    "t": "Low density around it",
+    "x": 416.1,
+    "y": 1110.6,
+    "off_plane_mm": 56.0
+   },
+   {
+    "id": "shift",
+    "t": "Midline pushed to the left",
+    "x": 757.1,
+    "y": 894.4,
+    "off_plane_mm": 45.6
+   },
+   {
+    "id": "sss",
+    "t": "Superior sagittal sinus: a white triangle at the back",
+    "x": 695.7,
+    "y": 1557.0,
+    "off_plane_mm": 8.5
+   },
+   {
+    "id": "rts",
+    "t": "Right transverse sinus dense",
+    "x": 291.1,
+    "y": 1229.8,
+    "off_plane_mm": -0.0
+   },
+   {
+    "id": "cord",
+    "t": "Dense surface vein beside the hemorrhage",
+    "x": 499.4,
+    "y": 1304.5,
+    "off_plane_mm": 74.7
+   }
+  ]
+ },
+ {
+  "file": "img/ct_ax_ts_dense.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   -28.4
+  ],
+  "window": [
+   55,
+   70
+  ],
+  "findings": [
+   {
+    "id": "hem",
+    "t": "Hemorrhage beside the midline, right frontal and parietal lobes",
+    "x": 564.5,
+    "y": 985.5,
+    "off_plane_mm": 69.5
+   },
+   {
+    "id": "edema",
+    "t": "Low density around it",
+    "x": 416.1,
+    "y": 1110.6,
+    "off_plane_mm": 56.0
+   },
+   {
+    "id": "shift",
+    "t": "Midline pushed to the left",
+    "x": 757.1,
+    "y": 894.4,
+    "off_plane_mm": 45.6
+   },
+   {
+    "id": "sss",
+    "t": "Superior sagittal sinus: a white triangle at the back",
+    "x": 695.7,
+    "y": 1557.0,
+    "off_plane_mm": 8.5
+   },
+   {
+    "id": "rts",
+    "t": "Right transverse sinus dense",
+    "x": 291.1,
+    "y": 1229.8,
+    "off_plane_mm": -0.0
+   },
+   {
+    "id": "cord",
+    "t": "Dense surface vein beside the hemorrhage",
+    "x": 499.4,
+    "y": 1304.5,
+    "off_plane_mm": 74.7
+   }
+  ],
+  "note": "window for dense vessels"
+ },
+ {
+  "file": "img/ct_ax_torc.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   -17.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem",
+    "t": "Hemorrhage beside the midline, right frontal and parietal lobes",
+    "x": 564.3,
+    "y": 972.6,
+    "off_plane_mm": 58.2
+   },
+   {
+    "id": "edema",
+    "t": "Low density around it",
+    "x": 415.8,
+    "y": 1097.7,
+    "off_plane_mm": 44.7
+   },
+   {
+    "id": "shift",
+    "t": "Midline pushed to the left",
+    "x": 756.9,
+    "y": 881.5,
+    "off_plane_mm": 34.3
+   },
+   {
+    "id": "sss",
+    "t": "Superior sagittal sinus: a white triangle at the back",
+    "x": 695.5,
+    "y": 1544.1,
+    "off_plane_mm": -2.8
+   },
+   {
+    "id": "rts",
+    "t": "Right transverse sinus dense",
+    "x": 290.9,
+    "y": 1216.9,
+    "off_plane_mm": -11.3
+   },
+   {
+    "id": "cord",
+    "t": "Dense surface vein beside the hemorrhage",
+    "x": 499.1,
+    "y": 1291.6,
+    "off_plane_mm": 63.4
+   }
+  ]
+ },
+ {
+  "file": "img/ct_ax_torc_dense.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   -17.0
+  ],
+  "window": [
+   55,
+   70
+  ],
+  "findings": [
+   {
+    "id": "hem",
+    "t": "Hemorrhage beside the midline, right frontal and parietal lobes",
+    "x": 564.3,
+    "y": 972.6,
+    "off_plane_mm": 58.2
+   },
+   {
+    "id": "edema",
+    "t": "Low density around it",
+    "x": 415.8,
+    "y": 1097.7,
+    "off_plane_mm": 44.7
+   },
+   {
+    "id": "shift",
+    "t": "Midline pushed to the left",
+    "x": 756.9,
+    "y": 881.5,
+    "off_plane_mm": 34.3
+   },
+   {
+    "id": "sss",
+    "t": "Superior sagittal sinus: a white triangle at the back",
+    "x": 695.5,
+    "y": 1544.1,
+    "off_plane_mm": -2.8
+   },
+   {
+    "id": "rts",
+    "t": "Right transverse sinus dense",
+    "x": 290.9,
+    "y": 1216.9,
+    "off_plane_mm": -11.3
+   },
+   {
+    "id": "cord",
+    "t": "Dense surface vein beside the hemorrhage",
+    "x": 499.1,
+    "y": 1291.6,
+    "off_plane_mm": 63.4
+   }
+  ],
+  "note": "window for dense vessels"
+ },
+ {
+  "file": "img/ct_ax_delta.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   -19.9
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem",
+    "t": "Hemorrhage beside the midline, right frontal and parietal lobes",
+    "x": 564.3,
+    "y": 975.9,
+    "off_plane_mm": 61.1
+   },
+   {
+    "id": "edema",
+    "t": "Low density around it",
+    "x": 415.9,
+    "y": 1101.0,
+    "off_plane_mm": 47.5
+   },
+   {
+    "id": "shift",
+    "t": "Midline pushed to the left",
+    "x": 756.9,
+    "y": 884.7,
+    "off_plane_mm": 37.2
+   },
+   {
+    "id": "sss",
+    "t": "Superior sagittal sinus: a white triangle at the back",
+    "x": 695.5,
+    "y": 1547.3,
+    "off_plane_mm": 0.0
+   },
+   {
+    "id": "rts",
+    "t": "Right transverse sinus dense",
+    "x": 290.9,
+    "y": 1220.1,
+    "off_plane_mm": -8.5
+   },
+   {
+    "id": "cord",
+    "t": "Dense surface vein beside the hemorrhage",
+    "x": 499.2,
+    "y": 1294.8,
+    "off_plane_mm": 66.2
+   }
+  ]
+ },
+ {
+  "file": "img/ct_ax_delta_dense.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   -19.9
+  ],
+  "window": [
+   55,
+   70
+  ],
+  "findings": [
+   {
+    "id": "hem",
+    "t": "Hemorrhage beside the midline, right frontal and parietal lobes",
+    "x": 564.3,
+    "y": 975.9,
+    "off_plane_mm": 61.1
+   },
+   {
+    "id": "edema",
+    "t": "Low density around it",
+    "x": 415.9,
+    "y": 1101.0,
+    "off_plane_mm": 47.5
+   },
+   {
+    "id": "shift",
+    "t": "Midline pushed to the left",
+    "x": 756.9,
+    "y": 884.7,
+    "off_plane_mm": 37.2
+   },
+   {
+    "id": "sss",
+    "t": "Superior sagittal sinus: a white triangle at the back",
+    "x": 695.5,
+    "y": 1547.3,
+    "off_plane_mm": 0.0
+   },
+   {
+    "id": "rts",
+    "t": "Right transverse sinus dense",
+    "x": 290.9,
+    "y": 1220.1,
+    "off_plane_mm": -8.5
+   },
+   {
+    "id": "cord",
+    "t": "Dense surface vein beside the hemorrhage",
+    "x": 499.2,
+    "y": 1294.8,
+    "off_plane_mm": 66.2
+   }
+  ],
+  "note": "window for dense vessels"
+ },
+ {
+  "file": "img/ct_ax_bg.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   6.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem",
+    "t": "Hemorrhage beside the midline, right frontal and parietal lobes",
+    "x": 563.8,
+    "y": 946.6,
+    "off_plane_mm": 35.4
+   },
+   {
+    "id": "edema",
+    "t": "Low density around it",
+    "x": 415.4,
+    "y": 1071.7,
+    "off_plane_mm": 21.9
+   },
+   {
+    "id": "shift",
+    "t": "Midline pushed to the left",
+    "x": 756.4,
+    "y": 855.4,
+    "off_plane_mm": 11.6
+   },
+   {
+    "id": "sss",
+    "t": "Superior sagittal sinus: a white triangle at the back",
+    "x": 695.0,
+    "y": 1518.0,
+    "off_plane_mm": -25.6
+   },
+   {
+    "id": "rts",
+    "t": "Right transverse sinus dense",
+    "x": 290.4,
+    "y": 1190.8,
+    "off_plane_mm": -34.1
+   },
+   {
+    "id": "cord",
+    "t": "Dense surface vein beside the hemorrhage",
+    "x": 498.7,
+    "y": 1265.5,
+    "off_plane_mm": 40.6
+   }
+  ]
+ },
+ {
+  "file": "img/ct_ax_lv.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   17.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem",
+    "t": "Hemorrhage beside the midline, right frontal and parietal lobes",
+    "x": 563.6,
+    "y": 934.1,
+    "off_plane_mm": 24.5
+   },
+   {
+    "id": "edema",
+    "t": "Low density around it",
+    "x": 415.2,
+    "y": 1059.2,
+    "off_plane_mm": 11.0
+   },
+   {
+    "id": "shift",
+    "t": "Midline pushed to the left",
+    "x": 756.2,
+    "y": 843.0,
+    "off_plane_mm": 0.7
+   },
+   {
+    "id": "sss",
+    "t": "Superior sagittal sinus: a white triangle at the back",
+    "x": 694.8,
+    "y": 1505.5,
+    "off_plane_mm": -36.5
+   },
+   {
+    "id": "rts",
+    "t": "Right transverse sinus dense",
+    "x": 290.2,
+    "y": 1178.4,
+    "off_plane_mm": -45.0
+   },
+   {
+    "id": "cord",
+    "t": "Dense surface vein beside the hemorrhage",
+    "x": 498.5,
+    "y": 1253.0,
+    "off_plane_mm": 29.7
+   }
+  ]
+ },
+ {
+  "file": "img/ct_ax_low.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   30.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem",
+    "t": "Hemorrhage beside the midline, right frontal and parietal lobes",
+    "x": 563.3,
+    "y": 919.4,
+    "off_plane_mm": 11.7
+   },
+   {
+    "id": "edema",
+    "t": "Low density around it",
+    "x": 414.9,
+    "y": 1044.5,
+    "off_plane_mm": -1.9
+   },
+   {
+    "id": "shift",
+    "t": "Midline pushed to the left",
+    "x": 755.9,
+    "y": 828.2,
+    "off_plane_mm": -12.2
+   },
+   {
+    "id": "sss",
+    "t": "Superior sagittal sinus: a white triangle at the back",
+    "x": 694.5,
+    "y": 1490.8,
+    "off_plane_mm": -49.4
+   },
+   {
+    "id": "rts",
+    "t": "Right transverse sinus dense",
+    "x": 289.9,
+    "y": 1163.6,
+    "off_plane_mm": -57.9
+   },
+   {
+    "id": "cord",
+    "t": "Dense surface vein beside the hemorrhage",
+    "x": 498.2,
+    "y": 1238.3,
+    "off_plane_mm": 16.8
+   }
+  ]
+ },
+ {
+  "file": "img/ct_ax_hem.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   41.7
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem",
+    "t": "Hemorrhage beside the midline, right frontal and parietal lobes",
+    "x": 563.1,
+    "y": 906.1,
+    "off_plane_mm": 0.0
+   },
+   {
+    "id": "edema",
+    "t": "Low density around it",
+    "x": 414.7,
+    "y": 1031.2,
+    "off_plane_mm": -13.5
+   },
+   {
+    "id": "shift",
+    "t": "Midline pushed to the left",
+    "x": 755.7,
+    "y": 814.9,
+    "off_plane_mm": -23.9
+   },
+   {
+    "id": "sss",
+    "t": "Superior sagittal sinus: a white triangle at the back",
+    "x": 694.3,
+    "y": 1477.5,
+    "off_plane_mm": -61.0
+   },
+   {
+    "id": "rts",
+    "t": "Right transverse sinus dense",
+    "x": 289.7,
+    "y": 1150.3,
+    "off_plane_mm": -69.5
+   },
+   {
+    "id": "cord",
+    "t": "Dense surface vein beside the hemorrhage",
+    "x": 498.0,
+    "y": 1225.0,
+    "off_plane_mm": 5.2
+   }
+  ]
+ },
+ {
+  "file": "img/ct_ax_hem_dense.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   41.7
+  ],
+  "window": [
+   55,
+   70
+  ],
+  "findings": [
+   {
+    "id": "hem",
+    "t": "Hemorrhage beside the midline, right frontal and parietal lobes",
+    "x": 563.1,
+    "y": 906.1,
+    "off_plane_mm": 0.0
+   },
+   {
+    "id": "edema",
+    "t": "Low density around it",
+    "x": 414.7,
+    "y": 1031.2,
+    "off_plane_mm": -13.5
+   },
+   {
+    "id": "shift",
+    "t": "Midline pushed to the left",
+    "x": 755.7,
+    "y": 814.9,
+    "off_plane_mm": -23.9
+   },
+   {
+    "id": "sss",
+    "t": "Superior sagittal sinus: a white triangle at the back",
+    "x": 694.3,
+    "y": 1477.5,
+    "off_plane_mm": -61.0
+   },
+   {
+    "id": "rts",
+    "t": "Right transverse sinus dense",
+    "x": 289.7,
+    "y": 1150.3,
+    "off_plane_mm": -69.5
+   },
+   {
+    "id": "cord",
+    "t": "Dense surface vein beside the hemorrhage",
+    "x": 498.0,
+    "y": 1225.0,
+    "off_plane_mm": 5.2
+   }
+  ],
+  "note": "window for dense vessels"
+ },
+ {
+  "file": "img/ct_ax_hem2.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   47.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem",
+    "t": "Hemorrhage beside the midline, right frontal and parietal lobes",
+    "x": 563.0,
+    "y": 900.1,
+    "off_plane_mm": -5.2
+   },
+   {
+    "id": "edema",
+    "t": "Low density around it",
+    "x": 414.6,
+    "y": 1025.2,
+    "off_plane_mm": -18.7
+   },
+   {
+    "id": "shift",
+    "t": "Midline pushed to the left",
+    "x": 755.6,
+    "y": 809.0,
+    "off_plane_mm": -29.1
+   },
+   {
+    "id": "sss",
+    "t": "Superior sagittal sinus: a white triangle at the back",
+    "x": 694.2,
+    "y": 1471.5,
+    "off_plane_mm": -66.2
+   },
+   {
+    "id": "rts",
+    "t": "Right transverse sinus dense",
+    "x": 289.6,
+    "y": 1144.4,
+    "off_plane_mm": -74.7
+   },
+   {
+    "id": "cord",
+    "t": "Dense surface vein beside the hemorrhage",
+    "x": 497.9,
+    "y": 1219.0,
+    "off_plane_mm": -0.0
+   }
+  ]
+ },
+ {
+  "file": "img/ct_ax_cord.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   47.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem",
+    "t": "Hemorrhage beside the midline, right frontal and parietal lobes",
+    "x": 563.0,
+    "y": 900.1,
+    "off_plane_mm": -5.2
+   },
+   {
+    "id": "edema",
+    "t": "Low density around it",
+    "x": 414.6,
+    "y": 1025.2,
+    "off_plane_mm": -18.7
+   },
+   {
+    "id": "shift",
+    "t": "Midline pushed to the left",
+    "x": 755.6,
+    "y": 809.0,
+    "off_plane_mm": -29.1
+   },
+   {
+    "id": "sss",
+    "t": "Superior sagittal sinus: a white triangle at the back",
+    "x": 694.2,
+    "y": 1471.6,
+    "off_plane_mm": -66.2
+   },
+   {
+    "id": "rts",
+    "t": "Right transverse sinus dense",
+    "x": 289.6,
+    "y": 1144.4,
+    "off_plane_mm": -74.7
+   },
+   {
+    "id": "cord",
+    "t": "Dense surface vein beside the hemorrhage",
+    "x": 497.9,
+    "y": 1219.1,
+    "off_plane_mm": 0.0
+   }
+  ]
+ },
+ {
+  "file": "img/ct_ax_cord_dense.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   47.0
+  ],
+  "window": [
+   55,
+   70
+  ],
+  "findings": [
+   {
+    "id": "hem",
+    "t": "Hemorrhage beside the midline, right frontal and parietal lobes",
+    "x": 563.0,
+    "y": 900.1,
+    "off_plane_mm": -5.2
+   },
+   {
+    "id": "edema",
+    "t": "Low density around it",
+    "x": 414.6,
+    "y": 1025.2,
+    "off_plane_mm": -18.7
+   },
+   {
+    "id": "shift",
+    "t": "Midline pushed to the left",
+    "x": 755.6,
+    "y": 809.0,
+    "off_plane_mm": -29.1
+   },
+   {
+    "id": "sss",
+    "t": "Superior sagittal sinus: a white triangle at the back",
+    "x": 694.2,
+    "y": 1471.6,
+    "off_plane_mm": -66.2
+   },
+   {
+    "id": "rts",
+    "t": "Right transverse sinus dense",
+    "x": 289.6,
+    "y": 1144.4,
+    "off_plane_mm": -74.7
+   },
+   {
+    "id": "cord",
+    "t": "Dense surface vein beside the hemorrhage",
+    "x": 497.9,
+    "y": 1219.1,
+    "off_plane_mm": 0.0
+   }
+  ],
+  "note": "window for dense vessels"
+ },
+ {
+  "file": "img/ct_ax_top.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   61.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem",
+    "t": "Hemorrhage beside the midline, right frontal and parietal lobes",
+    "x": 562.7,
+    "y": 884.3,
+    "off_plane_mm": -19.0
+   },
+   {
+    "id": "edema",
+    "t": "Low density around it",
+    "x": 414.3,
+    "y": 1009.3,
+    "off_plane_mm": -32.6
+   },
+   {
+    "id": "shift",
+    "t": "Midline pushed to the left",
+    "x": 755.3,
+    "y": 793.1,
+    "off_plane_mm": -42.9
+   },
+   {
+    "id": "sss",
+    "t": "Superior sagittal sinus: a white triangle at the back",
+    "x": 693.9,
+    "y": 1455.7,
+    "off_plane_mm": -80.1
+   },
+   {
+    "id": "rts",
+    "t": "Right transverse sinus dense",
+    "x": 289.3,
+    "y": 1128.5,
+    "off_plane_mm": -88.6
+   },
+   {
+    "id": "cord",
+    "t": "Dense surface vein beside the hemorrhage",
+    "x": 497.6,
+    "y": 1203.2,
+    "off_plane_mm": -13.9
+   }
+  ]
+ },
+ {
+  "file": "img/ct_cor_hem.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "cor",
+  "w": 1720,
+  "h": 1520,
+  "mm_per_px": 0.1,
+  "center": [
+   0.0,
+   -20.9,
+   18.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem",
+    "t": "Hemorrhage beside the midline, right frontal and parietal lobes",
+    "x": 658.4,
+    "y": 518.7,
+    "off_plane_mm": 2.2
+   },
+   {
+    "id": "edema",
+    "t": "Low density around it",
+    "x": 480.3,
+    "y": 654.0,
+    "off_plane_mm": 17.2
+   },
+   {
+    "id": "shift",
+    "t": "Midline pushed to the left",
+    "x": 889.5,
+    "y": 757.6,
+    "off_plane_mm": -8.8
+   },
+   {
+    "id": "sss",
+    "t": "Superior sagittal sinus: a white triangle at the back",
+    "x": 815.8,
+    "y": 1129.0,
+    "off_plane_mm": 70.7
+   },
+   {
+    "id": "rts",
+    "t": "Right transverse sinus dense",
+    "x": 330.3,
+    "y": 1214.3,
+    "off_plane_mm": 31.5
+   },
+   {
+    "id": "cord",
+    "t": "Dense surface vein beside the hemorrhage",
+    "x": 580.2,
+    "y": 467.1,
+    "off_plane_mm": 40.4
+   }
+  ]
+ },
+ {
+  "file": "img/ct_cor_delta.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "cor",
+  "w": 1720,
+  "h": 1520,
+  "mm_per_px": 0.1,
+  "center": [
+   0.0,
+   -68.0,
+   18.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem",
+    "t": "Hemorrhage beside the midline, right frontal and parietal lobes",
+    "x": 685.3,
+    "y": 454.8,
+    "off_plane_mm": -44.4
+   },
+   {
+    "id": "edema",
+    "t": "Low density around it",
+    "x": 507.2,
+    "y": 590.1,
+    "off_plane_mm": -29.4
+   },
+   {
+    "id": "shift",
+    "t": "Midline pushed to the left",
+    "x": 916.4,
+    "y": 693.7,
+    "off_plane_mm": -55.4
+   },
+   {
+    "id": "sss",
+    "t": "Superior sagittal sinus: a white triangle at the back",
+    "x": 842.8,
+    "y": 1065.1,
+    "off_plane_mm": 24.1
+   },
+   {
+    "id": "rts",
+    "t": "Right transverse sinus dense",
+    "x": 357.2,
+    "y": 1150.3,
+    "off_plane_mm": -15.1
+   },
+   {
+    "id": "cord",
+    "t": "Dense surface vein beside the hemorrhage",
+    "x": 607.2,
+    "y": 403.2,
+    "off_plane_mm": -6.2
+   }
+  ]
+ },
+ {
+  "file": "img/ct_sag_mid.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "sag",
+  "w": 1818,
+  "h": 1509,
+  "mm_per_px": 0.11,
+  "center": [
+   0.5,
+   -18.0,
+   16.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem",
+    "t": "Hemorrhage beside the midline, right frontal and parietal lobes",
+    "x": 956.8,
+    "y": 520.7,
+    "off_plane_mm": 19.8
+   },
+   {
+    "id": "edema",
+    "t": "Low density around it",
+    "x": 1093.2,
+    "y": 643.6,
+    "off_plane_mm": 37.6
+   },
+   {
+    "id": "shift",
+    "t": "Midline pushed to the left",
+    "x": 857.3,
+    "y": 737.9,
+    "off_plane_mm": -3.3
+   },
+   {
+    "id": "sss",
+    "t": "Superior sagittal sinus: a white triangle at the back",
+    "x": 1580.1,
+    "y": 1075.5,
+    "off_plane_mm": 4.0
+   },
+   {
+    "id": "rts",
+    "t": "Right transverse sinus dense",
+    "x": 1223.2,
+    "y": 1153.0,
+    "off_plane_mm": 52.6
+   },
+   {
+    "id": "cord",
+    "t": "Dense surface vein beside the hemorrhage",
+    "x": 1304.7,
+    "y": 473.8,
+    "off_plane_mm": 27.6
+   }
+  ]
+ },
+ {
+  "file": "img/ct2_ax_ts.webp",
+  "study": "ct2",
+  "series": "ct2",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   -28.4
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem1",
+    "t": "The same hemorrhage, a little larger",
+    "x": 565.4,
+    "y": 984.6,
+    "off_plane_mm": 69.4
+   }
+  ]
+ },
+ {
+  "file": "img/ct2_ax_torc.webp",
+  "study": "ct2",
+  "series": "ct2",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   -17.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem1",
+    "t": "The same hemorrhage, a little larger",
+    "x": 565.1,
+    "y": 971.7,
+    "off_plane_mm": 58.1
+   }
+  ]
+ },
+ {
+  "file": "img/ct2_ax_delta.webp",
+  "study": "ct2",
+  "series": "ct2",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   -19.9
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem1",
+    "t": "The same hemorrhage, a little larger",
+    "x": 565.2,
+    "y": 975.0,
+    "off_plane_mm": 61.0
+   }
+  ]
+ },
+ {
+  "file": "img/ct2_ax_bg.webp",
+  "study": "ct2",
+  "series": "ct2",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   6.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem1",
+    "t": "The same hemorrhage, a little larger",
+    "x": 564.7,
+    "y": 945.7,
+    "off_plane_mm": 35.4
+   }
+  ]
+ },
+ {
+  "file": "img/ct2_ax_lv.webp",
+  "study": "ct2",
+  "series": "ct2",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   17.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem1",
+    "t": "The same hemorrhage, a little larger",
+    "x": 564.5,
+    "y": 933.2,
+    "off_plane_mm": 24.5
+   }
+  ]
+ },
+ {
+  "file": "img/ct2_ax_low.webp",
+  "study": "ct2",
+  "series": "ct2",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   30.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem1",
+    "t": "The same hemorrhage, a little larger",
+    "x": 564.2,
+    "y": 918.5,
+    "off_plane_mm": 11.6
+   }
+  ]
+ },
+ {
+  "file": "img/ct2_ax_hem.webp",
+  "study": "ct2",
+  "series": "ct2",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   41.7
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem1",
+    "t": "The same hemorrhage, a little larger",
+    "x": 564.0,
+    "y": 905.2,
+    "off_plane_mm": -0.1
+   }
+  ]
+ },
+ {
+  "file": "img/ct2_ax_hem2.webp",
+  "study": "ct2",
+  "series": "ct2",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   47.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem1",
+    "t": "The same hemorrhage, a little larger",
+    "x": 563.9,
+    "y": 899.2,
+    "off_plane_mm": -5.3
+   }
+  ]
+ },
+ {
+  "file": "img/ct2_ax_cord.webp",
+  "study": "ct2",
+  "series": "ct2",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   47.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem1",
+    "t": "The same hemorrhage, a little larger",
+    "x": 563.9,
+    "y": 899.2,
+    "off_plane_mm": -5.2
+   }
+  ]
+ },
+ {
+  "file": "img/ct2_ax_top.webp",
+  "study": "ct2",
+  "series": "ct2",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   61.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem1",
+    "t": "The same hemorrhage, a little larger",
+    "x": 563.6,
+    "y": 883.4,
+    "off_plane_mm": -19.1
+   }
+  ]
+ },
+ {
+  "file": "img/ct2_cor_hem.webp",
+  "study": "ct2",
+  "series": "ct2",
+  "plane": "cor",
+  "w": 1720,
+  "h": 1520,
+  "mm_per_px": 0.1,
+  "center": [
+   0.0,
+   -20.9,
+   18.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem1",
+    "t": "The same hemorrhage, a little larger",
+    "x": 659.4,
+    "y": 519.6,
+    "off_plane_mm": 2.1
+   }
+  ]
+ },
+ {
+  "file": "img/ct2_cor_delta.webp",
+  "study": "ct2",
+  "series": "ct2",
+  "plane": "cor",
+  "w": 1720,
+  "h": 1520,
+  "mm_per_px": 0.1,
+  "center": [
+   0.0,
+   -68.0,
+   18.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem1",
+    "t": "The same hemorrhage, a little larger",
+    "x": 686.4,
+    "y": 455.7,
+    "off_plane_mm": -44.6
+   }
+  ]
+ },
+ {
+  "file": "img/ct2_sag_mid.webp",
+  "study": "ct2",
+  "series": "ct2",
+  "plane": "sag",
+  "w": 1818,
+  "h": 1509,
+  "mm_per_px": 0.11,
+  "center": [
+   0.5,
+   -18.0,
+   16.0
+  ],
+  "window": [
+   40,
+   80
+  ],
+  "findings": [
+   {
+    "id": "hem1",
+    "t": "The same hemorrhage, a little larger",
+    "x": 955.8,
+    "y": 521.5,
+    "off_plane_mm": 19.7
+   }
+  ]
+ },
+ {
+  "file": "img/ct_zoom_delta.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1600,
+  "h": 1400,
+  "mm_per_px": 0.03,
+  "center": [
+   0.0,
+   -85.1,
+   -10.5
+  ],
+  "window": [
+   55,
+   70
+  ],
+  "findings": [
+   {
+    "id": "sss",
+    "t": "Superior sagittal sinus: a white triangle at the back",
+    "x": 779.5,
+    "y": 1069.8,
+    "off_plane_mm": 0.0
+   }
+  ]
+ },
+ {
+  "file": "img/ct_zoom_ts.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1600,
+  "h": 1375,
+  "mm_per_px": 0.08,
+  "center": [
+   0.0,
+   -64.0,
+   -22.0
+  ],
+  "window": [
+   55,
+   70
+  ],
+  "findings": [
+   {
+    "id": "rts",
+    "t": "Right transverse sinus dense",
+    "x": 170.0,
+    "y": 615.2,
+    "off_plane_mm": -0.0
+   }
+  ]
+ },
+ {
+  "file": "img/ct_zoom_cord.webp",
+  "study": "ct",
+  "series": "ct",
+  "plane": "ax",
+  "w": 1600,
+  "h": 1389,
+  "mm_per_px": 0.0475,
+  "center": [
+   21.9,
+   -50.5,
+   51.3
+  ],
+  "window": [
+   55,
+   70
+  ],
+  "findings": [
+   {
+    "id": "cord",
+    "t": "Dense surface vein beside the hemorrhage",
+    "x": 706.3,
+    "y": 859.7,
+    "off_plane_mm": 0.0
+   }
+  ]
+ },
+ {
+  "file": "img/ctv_ax_ts.webp",
+  "study": "ctv",
+  "series": "ctv",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   -28.4
+  ],
+  "window": [
+   110,
+   260
+  ],
+  "findings": [
+   {
+    "id": "delta",
+    "t": "Bright walls around a dark center",
+    "x": 695.7,
+    "y": 1557.0,
+    "off_plane_mm": 8.5
+   },
+   {
+    "id": "rtsv",
+    "t": "Right transverse sinus does not fill",
+    "x": 291.1,
+    "y": 1229.8,
+    "off_plane_mm": -0.0
+   },
+   {
+    "id": "coll",
+    "t": "Wide, winding surface veins on the right",
+    "x": 538.0,
+    "y": 706.5,
+    "off_plane_mm": 84.0
+   },
+   {
+    "id": "lts",
+    "t": "Left transverse sinus, open",
+    "x": 1032.5,
+    "y": 1368.8,
+    "off_plane_mm": -3.7
+   },
+   {
+    "id": "front",
+    "t": "Front third of the superior sagittal sinus, open",
+    "x": 765.5,
+    "y": 392.6,
+    "off_plane_mm": 77.2
+   },
+   {
+    "id": "deep",
+    "t": "Straight sinus and deep veins, open",
+    "x": 711.6,
+    "y": 1254.3,
+    "off_plane_mm": 24.5
+   }
+  ]
+ },
+ {
+  "file": "img/ctv_ax_torc.webp",
+  "study": "ctv",
+  "series": "ctv",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   -17.0
+  ],
+  "window": [
+   110,
+   260
+  ],
+  "findings": [
+   {
+    "id": "delta",
+    "t": "Bright walls around a dark center",
+    "x": 695.5,
+    "y": 1544.1,
+    "off_plane_mm": -2.8
+   },
+   {
+    "id": "rtsv",
+    "t": "Right transverse sinus does not fill",
+    "x": 290.9,
+    "y": 1216.9,
+    "off_plane_mm": -11.3
+   },
+   {
+    "id": "coll",
+    "t": "Wide, winding surface veins on the right",
+    "x": 537.8,
+    "y": 693.6,
+    "off_plane_mm": 72.7
+   },
+   {
+    "id": "lts",
+    "t": "Left transverse sinus, open",
+    "x": 1032.3,
+    "y": 1355.9,
+    "off_plane_mm": -14.9
+   },
+   {
+    "id": "front",
+    "t": "Front third of the superior sagittal sinus, open",
+    "x": 765.3,
+    "y": 379.7,
+    "off_plane_mm": 65.9
+   },
+   {
+    "id": "deep",
+    "t": "Straight sinus and deep veins, open",
+    "x": 711.4,
+    "y": 1241.4,
+    "off_plane_mm": 13.2
+   }
+  ]
+ },
+ {
+  "file": "img/ctv_ax_delta.webp",
+  "study": "ctv",
+  "series": "ctv",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   -19.9
+  ],
+  "window": [
+   110,
+   260
+  ],
+  "findings": [
+   {
+    "id": "delta",
+    "t": "Bright walls around a dark center",
+    "x": 695.5,
+    "y": 1547.3,
+    "off_plane_mm": 0.0
+   },
+   {
+    "id": "rtsv",
+    "t": "Right transverse sinus does not fill",
+    "x": 290.9,
+    "y": 1220.1,
+    "off_plane_mm": -8.5
+   },
+   {
+    "id": "coll",
+    "t": "Wide, winding surface veins on the right",
+    "x": 537.9,
+    "y": 696.9,
+    "off_plane_mm": 75.6
+   },
+   {
+    "id": "lts",
+    "t": "Left transverse sinus, open",
+    "x": 1032.3,
+    "y": 1359.1,
+    "off_plane_mm": -12.1
+   },
+   {
+    "id": "front",
+    "t": "Front third of the superior sagittal sinus, open",
+    "x": 765.4,
+    "y": 382.9,
+    "off_plane_mm": 68.7
+   },
+   {
+    "id": "deep",
+    "t": "Straight sinus and deep veins, open",
+    "x": 711.5,
+    "y": 1244.6,
+    "off_plane_mm": 16.0
+   }
+  ]
+ },
+ {
+  "file": "img/ctv_ax_bg.webp",
+  "study": "ctv",
+  "series": "ctv",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   6.0
+  ],
+  "window": [
+   110,
+   260
+  ],
+  "findings": [
+   {
+    "id": "delta",
+    "t": "Bright walls around a dark center",
+    "x": 695.0,
+    "y": 1518.0,
+    "off_plane_mm": -25.6
+   },
+   {
+    "id": "rtsv",
+    "t": "Right transverse sinus does not fill",
+    "x": 290.4,
+    "y": 1190.8,
+    "off_plane_mm": -34.1
+   },
+   {
+    "id": "coll",
+    "t": "Wide, winding surface veins on the right",
+    "x": 537.4,
+    "y": 667.6,
+    "off_plane_mm": 49.9
+   },
+   {
+    "id": "lts",
+    "t": "Left transverse sinus, open",
+    "x": 1031.8,
+    "y": 1329.8,
+    "off_plane_mm": -37.7
+   },
+   {
+    "id": "front",
+    "t": "Front third of the superior sagittal sinus, open",
+    "x": 764.8,
+    "y": 353.6,
+    "off_plane_mm": 43.1
+   },
+   {
+    "id": "deep",
+    "t": "Straight sinus and deep veins, open",
+    "x": 710.9,
+    "y": 1215.3,
+    "off_plane_mm": -9.6
+   }
+  ]
+ },
+ {
+  "file": "img/ctv_ax_lv.webp",
+  "study": "ctv",
+  "series": "ctv",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   17.0
+  ],
+  "window": [
+   110,
+   260
+  ],
+  "findings": [
+   {
+    "id": "delta",
+    "t": "Bright walls around a dark center",
+    "x": 694.8,
+    "y": 1505.5,
+    "off_plane_mm": -36.5
+   },
+   {
+    "id": "rtsv",
+    "t": "Right transverse sinus does not fill",
+    "x": 290.2,
+    "y": 1178.4,
+    "off_plane_mm": -45.0
+   },
+   {
+    "id": "coll",
+    "t": "Wide, winding surface veins on the right",
+    "x": 537.1,
+    "y": 655.1,
+    "off_plane_mm": 39.0
+   },
+   {
+    "id": "lts",
+    "t": "Left transverse sinus, open",
+    "x": 1031.6,
+    "y": 1317.3,
+    "off_plane_mm": -48.6
+   },
+   {
+    "id": "front",
+    "t": "Front third of the superior sagittal sinus, open",
+    "x": 764.6,
+    "y": 341.2,
+    "off_plane_mm": 32.2
+   },
+   {
+    "id": "deep",
+    "t": "Straight sinus and deep veins, open",
+    "x": 710.7,
+    "y": 1202.9,
+    "off_plane_mm": -20.5
+   }
+  ]
+ },
+ {
+  "file": "img/ctv_ax_low.webp",
+  "study": "ctv",
+  "series": "ctv",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   30.0
+  ],
+  "window": [
+   110,
+   260
+  ],
+  "findings": [
+   {
+    "id": "delta",
+    "t": "Bright walls around a dark center",
+    "x": 694.5,
+    "y": 1490.8,
+    "off_plane_mm": -49.4
+   },
+   {
+    "id": "rtsv",
+    "t": "Right transverse sinus does not fill",
+    "x": 289.9,
+    "y": 1163.6,
+    "off_plane_mm": -57.9
+   },
+   {
+    "id": "coll",
+    "t": "Wide, winding surface veins on the right",
+    "x": 536.9,
+    "y": 640.4,
+    "off_plane_mm": 26.2
+   },
+   {
+    "id": "lts",
+    "t": "Left transverse sinus, open",
+    "x": 1031.3,
+    "y": 1302.6,
+    "off_plane_mm": -61.5
+   },
+   {
+    "id": "front",
+    "t": "Front third of the superior sagittal sinus, open",
+    "x": 764.4,
+    "y": 326.4,
+    "off_plane_mm": 19.4
+   },
+   {
+    "id": "deep",
+    "t": "Straight sinus and deep veins, open",
+    "x": 710.5,
+    "y": 1188.1,
+    "off_plane_mm": -33.4
+   }
+  ]
+ },
+ {
+  "file": "img/ctv_ax_hem.webp",
+  "study": "ctv",
+  "series": "ctv",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   41.7
+  ],
+  "window": [
+   110,
+   260
+  ],
+  "findings": [
+   {
+    "id": "delta",
+    "t": "Bright walls around a dark center",
+    "x": 694.3,
+    "y": 1477.5,
+    "off_plane_mm": -61.0
+   },
+   {
+    "id": "rtsv",
+    "t": "Right transverse sinus does not fill",
+    "x": 289.7,
+    "y": 1150.3,
+    "off_plane_mm": -69.5
+   },
+   {
+    "id": "coll",
+    "t": "Wide, winding surface veins on the right",
+    "x": 536.6,
+    "y": 627.1,
+    "off_plane_mm": 14.5
+   },
+   {
+    "id": "lts",
+    "t": "Left transverse sinus, open",
+    "x": 1031.1,
+    "y": 1289.3,
+    "off_plane_mm": -73.1
+   },
+   {
+    "id": "front",
+    "t": "Front third of the superior sagittal sinus, open",
+    "x": 764.1,
+    "y": 313.1,
+    "off_plane_mm": 7.7
+   },
+   {
+    "id": "deep",
+    "t": "Straight sinus and deep veins, open",
+    "x": 710.2,
+    "y": 1174.8,
+    "off_plane_mm": -45.0
+   }
+  ]
+ },
+ {
+  "file": "img/ctv_ax_hem2.webp",
+  "study": "ctv",
+  "series": "ctv",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   47.0
+  ],
+  "window": [
+   110,
+   260
+  ],
+  "findings": [
+   {
+    "id": "delta",
+    "t": "Bright walls around a dark center",
+    "x": 694.2,
+    "y": 1471.5,
+    "off_plane_mm": -66.2
+   },
+   {
+    "id": "rtsv",
+    "t": "Right transverse sinus does not fill",
+    "x": 289.6,
+    "y": 1144.4,
+    "off_plane_mm": -74.7
+   },
+   {
+    "id": "coll",
+    "t": "Wide, winding surface veins on the right",
+    "x": 536.5,
+    "y": 621.1,
+    "off_plane_mm": 9.3
+   },
+   {
+    "id": "lts",
+    "t": "Left transverse sinus, open",
+    "x": 1031.0,
+    "y": 1283.3,
+    "off_plane_mm": -78.3
+   },
+   {
+    "id": "front",
+    "t": "Front third of the superior sagittal sinus, open",
+    "x": 764.0,
+    "y": 307.2,
+    "off_plane_mm": 2.5
+   },
+   {
+    "id": "deep",
+    "t": "Straight sinus and deep veins, open",
+    "x": 710.1,
+    "y": 1168.9,
+    "off_plane_mm": -50.2
+   }
+  ]
+ },
+ {
+  "file": "img/ctv_ax_cord.webp",
+  "study": "ctv",
+  "series": "ctv",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   47.0
+  ],
+  "window": [
+   110,
+   260
+  ],
+  "findings": [
+   {
+    "id": "delta",
+    "t": "Bright walls around a dark center",
+    "x": 694.2,
+    "y": 1471.6,
+    "off_plane_mm": -66.2
+   },
+   {
+    "id": "rtsv",
+    "t": "Right transverse sinus does not fill",
+    "x": 289.6,
+    "y": 1144.4,
+    "off_plane_mm": -74.7
+   },
+   {
+    "id": "coll",
+    "t": "Wide, winding surface veins on the right",
+    "x": 536.5,
+    "y": 621.1,
+    "off_plane_mm": 9.3
+   },
+   {
+    "id": "lts",
+    "t": "Left transverse sinus, open",
+    "x": 1031.0,
+    "y": 1283.4,
+    "off_plane_mm": -78.3
+   },
+   {
+    "id": "front",
+    "t": "Front third of the superior sagittal sinus, open",
+    "x": 764.0,
+    "y": 307.2,
+    "off_plane_mm": 2.5
+   },
+   {
+    "id": "deep",
+    "t": "Straight sinus and deep veins, open",
+    "x": 710.1,
+    "y": 1168.9,
+    "off_plane_mm": -50.2
+   }
+  ]
+ },
+ {
+  "file": "img/ctv_ax_top.webp",
+  "study": "ctv",
+  "series": "ctv",
+  "plane": "ax",
+  "w": 1467,
+  "h": 1767,
+  "mm_per_px": 0.12,
+  "center": [
+   0.0,
+   -17.0,
+   61.0
+  ],
+  "window": [
+   110,
+   260
+  ],
+  "findings": [
+   {
+    "id": "delta",
+    "t": "Bright walls around a dark center",
+    "x": 693.9,
+    "y": 1455.7,
+    "off_plane_mm": -80.1
+   },
+   {
+    "id": "rtsv",
+    "t": "Right transverse sinus does not fill",
+    "x": 289.3,
+    "y": 1128.5,
+    "off_plane_mm": -88.6
+   },
+   {
+    "id": "coll",
+    "t": "Wide, winding surface veins on the right",
+    "x": 536.3,
+    "y": 605.3,
+    "off_plane_mm": -4.6
+   },
+   {
+    "id": "lts",
+    "t": "Left transverse sinus, open",
+    "x": 1030.7,
+    "y": 1267.5,
+    "off_plane_mm": -92.2
+   },
+   {
+    "id": "front",
+    "t": "Front third of the superior sagittal sinus, open",
+    "x": 763.7,
+    "y": 291.3,
+    "off_plane_mm": -11.4
+   },
+   {
+    "id": "deep",
+    "t": "Straight sinus and deep veins, open",
+    "x": 709.8,
+    "y": 1153.0,
+    "off_plane_mm": -64.1
+   }
+  ]
+ },
+ {
+  "file": "img/ctv_zoom_delta.webp",
+  "study": "ctv",
+  "series": "ctv",
+  "plane": "ax",
+  "w": 1600,
+  "h": 1400,
+  "mm_per_px": 0.03,
+  "center": [
+   0.0,
+   -85.1,
+   -10.5
+  ],
+  "window": [
+   110,
+   220
+  ],
+  "findings": [
+   {
+    "id": "delta",
+    "t": "Bright walls around a dark center",
+    "x": 779.5,
+    "y": 1069.8,
+    "off_plane_mm": 0.0
+   }
+  ]
+ },
+ {
+  "file": "img/ctv_zoom_delta_cor.webp",
+  "study": "ctv",
+  "series": "ctv",
+  "plane": "cor",
+  "w": 1600,
+  "h": 1400,
+  "mm_per_px": 0.04,
+  "center": [
+   1.0,
+   -66.0,
+   52.0
+  ],
+  "window": [
+   110,
+   220
+  ],
+  "findings": []
+ },
+ {
+  "file": "img/ctv_zoom_ts.webp",
+  "study": "ctv",
+  "series": "ctv",
+  "plane": "ax",
+  "w": 1600,
+  "h": 1375,
+  "mm_per_px": 0.08,
+  "center": [
+   0.0,
+   -64.0,
+   -22.0
+  ],
+  "window": [
+   110,
+   260
+  ],
+  "findings": [
+   {
+    "id": "rtsv",
+    "t": "Right transverse sinus does not fill",
+    "x": 170.0,
+    "y": 615.2,
+    "off_plane_mm": -0.0
+   },
+   {
+    "id": "lts",
+    "t": "Left transverse sinus, open",
+    "x": 1282.1,
+    "y": 823.6,
+    "off_plane_mm": -3.7
+   }
+  ]
+ },
+ {
+  "file": "img/ctv_sag_mid.webp",
+  "study": "ctv",
+  "series": "ctv",
+  "plane": "sag",
+  "w": 1818,
+  "h": 1509,
+  "mm_per_px": 0.11,
+  "center": [
+   0.5,
+   -18.0,
+   16.0
+  ],
+  "window": [
+   110,
+   260
+  ],
+  "findings": [
+   {
+    "id": "front",
+    "t": "Front third of the superior sagittal sinus, open",
+    "x": 309.9,
+    "y": 450.8,
+    "off_plane_mm": -4.4
+   },
+   {
+    "id": "deep",
+    "t": "Straight sinus and deep veins, open",
+    "x": 1250.0,
+    "y": 930.2,
+    "off_plane_mm": 2.1
+   }
+  ]
+ },
+ {
+  "file": "img/ctv_cor_delta.webp",
+  "study": "ctv",
+  "series": "ctv",
+  "plane": "cor",
+  "w": 1720,
+  "h": 1520,
+  "mm_per_px": 0.1,
+  "center": [
+   0.0,
+   -68.0,
+   18.0
+  ],
+  "window": [
+   110,
+   260
+  ],
+  "findings": [
+   {
+    "id": "delta",
+    "t": "Bright walls around a dark center",
+    "x": 842.8,
+    "y": 1065.1,
+    "off_plane_mm": 24.1
+   },
+   {
+    "id": "rtsv",
+    "t": "Right transverse sinus does not fill",
+    "x": 357.2,
+    "y": 1150.3,
+    "off_plane_mm": -15.1
+   },
+   {
+    "id": "coll",
+    "t": "Wide, winding surface veins on the right",
+    "x": 653.6,
+    "y": 309.9,
+    "off_plane_mm": -77.9
+   },
+   {
+    "id": "lts",
+    "t": "Left transverse sinus, open",
+    "x": 1246.9,
+    "y": 1186.5,
+    "off_plane_mm": 1.5
+   },
+   {
+    "id": "front",
+    "t": "Front third of the superior sagittal sinus, open",
+    "x": 926.6,
+    "y": 377.9,
+    "off_plane_mm": -115.6
+   },
+   {
+    "id": "deep",
+    "t": "Straight sinus and deep veins, open",
+    "x": 861.9,
+    "y": 905.3,
+    "off_plane_mm": -12.2
+   }
+  ]
+ },
+ {
+  "file": "img/ctv_mip_side.webp",
+  "study": "ctv",
+  "series": "rot",
+  "plane": "sag",
+  "w": 1818,
+  "h": 1509,
+  "mm_per_px": 0.11,
+  "center": [
+   0.0,
+   -18.0,
+   16.0
+  ],
+  "window": [
+   95,
+   170
+  ],
+  "findings": [],
+  "note": "bone removed, all veins and arteries from the side"
+ },
+ {
+  "file": "img/ctv_mip_sag.webp",
+  "study": "ctv",
+  "series": "rot",
+  "plane": "sag",
+  "w": 1818,
+  "h": 1509,
+  "mm_per_px": 0.11,
+  "center": [
+   0.0,
+   -18.0,
+   16.0
+  ],
+  "window": [
+   95,
+   170
+  ],
+  "findings": [],
+  "note": "bone removed, midline, 30 mm slab"
+ },
+ {
+  "file": "img/ctv_mip_front.webp",
+  "study": "ctv",
+  "series": "rot",
+  "plane": "cor",
+  "w": 1720,
+  "h": 1600,
+  "mm_per_px": 0.1,
+  "center": [
+   0.0,
+   -18.0,
+   14.0
+  ],
+  "window": [
+   95,
+   170
+  ],
+  "findings": [],
+  "note": "bone removed, from the front"
+ },
+ {
+  "file": "img/ctv_mip_top.webp",
+  "study": "ctv",
+  "series": "rot",
+  "plane": "ax",
+  "w": 1600,
+  "h": 1960,
+  "mm_per_px": 0.1,
+  "center": [
+   0.0,
+   -17.0,
+   10.0
+  ],
+  "window": [
+   95,
+   170
+  ],
+  "findings": [],
+  "note": "bone removed, from above"
+ },
+ {
+  "file": "img/ctv_mip_ts.webp",
+  "study": "ctv",
+  "series": "rot",
+  "plane": "ax",
+  "w": 1667,
+  "h": 1378,
+  "mm_per_px": 0.09,
+  "center": [
+   0.0,
+   -50.0,
+   -18.0
+  ],
+  "window": [
+   95,
+   170
+  ],
+  "findings": [],
+  "note": "bone removed, transverse sinuses, 26 mm slab"
+ },
+ {
+  "file": "img/rot/ctv_{angle}.webp",
+  "study": "ctv",
+  "series": "rot",
+  "frames": 36,
+  "step_deg": 10,
+  "w": 2059,
+  "h": 1400,
+  "mm_per_px": 0.1093,
+  "window": [
+   95,
+   165
+  ],
+  "findings": [],
+  "note": "bone removed; angle 000 = from the front (patient right on screen left), increasing angle brings her LEFT side to the front (090 = seen from her left, 180 = from behind, 270 = seen from her right)"
+ }
+]
